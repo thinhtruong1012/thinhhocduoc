@@ -1,0 +1,1818 @@
+{
+  "id": "de14",
+  "nhan": "Đề 1",
+  "monHoc": "Ký sinh trùng",
+  "tieuDe": "Đại cương về Ký sinh trùng",
+  "nguonFile": "Đại cương về KST.pdf",
+  "soCauGoc": 70,
+  "soCauDaChuyen": 70,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Câu 1",
+      "noiDung": "Đặc điểm chung của mối liên hệ ‘Hội sinh’:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Một bên có lợi, một bên không ảnh hưởng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cả 2 bên cùng có lợi"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Một bên có lợi, một bên có hại"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả 2 bên cùng có hại"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Theo bài giảng Đại cương KST (Slide 12): Hội sinh (+ / 0) là mối liên hệ trong đó một bên có lợi, bên kia không có lợi cũng không bị hại.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Câu 2",
+      "noiDung": "Đặc điểm chung về hình thể giun ký sinh.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Con đực nhỏ hơn con cái, con đực đuôi thẳng, con cái đuôi cong."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Con đực lớn hơn con cái, con đực đuôi cong, con cái đuôi thẳng."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Con đực lớn hơn con cái, con đực đuôi thẳng, con cái đuôi cong."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Con đực nhỏ hơn con cái, con đực đuôi cong, con cái đuôi thẳng."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Ở giun tròn ký sinh, con đực thường nhỏ hơn con cái, đuôi con đực cong (có gai giao hợp) còn đuôi con cái thẳng.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Câu 3",
+      "noiDung": "Ký sinh trùng vĩnh viễn là ký sinh trùng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suốt đời sống trên và trong ký chủ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suốt đời sống trong ký chủ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chỉ bám vào vật chủ khi cần thức ăn (KST ký sinh tạm thời)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suốt đời sống trên ký chủ"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Slide 11 & KST 2024: KST vĩnh viễn (ký sinh liên tục) suốt đời sống trên và/hoặc trong ký chủ; còn KST tạm thời chỉ bám vào ký chủ khi cần thức ăn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Câu 4",
+      "noiDung": "Nội ký sinh trùng là sinh vật sống ở:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Da"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nội tạng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Móng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tóc"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 14: Nội KST sống ở các cơ quan sâu (nội tạng, ống tiêu hóa, máu…); Ngoại KST sống ở da, tóc, móng và các xoang tự nhiên.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Câu 5",
+      "noiDung": "Đặc điểm hình thể của ký sinh trùng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có hình thể giống nhau ở tất cả các giai đoạn phát triển"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có kích thước giống nhau ở tất cả các giai đoạn phát triển"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tất cả đều có kích thước rất nhỏ, phải quan sát bằng kính hiển vi."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hình thể và kích thước thay đổi tuỳ theo loài và giai đoạn phát triển"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 17 & 24: KST rất đa dạng (đơn bào rất nhỏ đến giun sán lớn), hình thể và kích thước thay đổi tùy loài và từng giai đoạn phát triển.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Câu 6",
+      "noiDung": "Trong bệnh ký sinh trùng nói chung tăng loại tế bào máu nào dưới đây",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng bạch cầu đa nhân trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng lympho bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng bạch cầu toan tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng bạch cầu kiềm tính"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 37 & 55: Biến đổi huyết học đặc trưng trong bệnh KST nói chung là gia tăng bạch cầu toan tính (ưa acid) theo biểu đồ Lavier.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Câu 7",
+      "noiDung": "Đặc điểm của bệnh ký sinh trùng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có triệu chứng đặc trưng và dễ nhận biết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh chỉ xảy ra ở các vùng dân cư đông đúc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh có thời hạn, chỉ khu trú thành vùng dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gây bệnh lâu dài, âm thầm, có thời hạn, tính vùng và tính xã hội"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 47: Bệnh KST thường diễn biến âm thầm, lâu dài, có thời hạn, phổ biến theo vùng và mang tính xã hội.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Câu 9",
+      "noiDung": "Ký sinh trùng có tính đặc hiệu hẹp về ký chủ và hẹp về nơi ký sinh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ascaris lumbricoides"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Toxoplasma gondii"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trichinella spiralis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giardia lamblia"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Slide 22: Giun đũa người (Ascaris lumbricoides) đặc hiệu hẹp về ký chủ (người) và hẹp về nơi ký sinh (ruột non).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Câu 10",
+      "noiDung": "Ký sinh trùng có tính đặc hiệu rộng về ký chủ và hẹp về nơi ký sinh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ascaris lumbricoides"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Toxoplasma gondii"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Enterobius vermicularis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giardia lamblia"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Ascaris lumbricoides và Enterobius vermicularis hẹp cả ký chủ lẫn nơi ký sinh; Toxoplasma gondii rộng cả hai; Giardia lamblia ký sinh trên nhiều loài động vật và người (ký chủ rộng) nhưng khu trú chủ yếu ở tá tràng/ruột non (nơi ký sinh hẹp).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Câu 11",
+      "noiDung": "Ruồi có thể là ký chủ trung gian vận chuyển mầm bệnh trong các bệnh sau đây, trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh giun đũa, giun móc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh do Giardia lamblia"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh do Trichomonas vaginalis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh do Entamoeba histolytica !"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Trichomonas vaginalis không tạo bào nang và lây chủ yếu qua tiếp xúc trực tiếp/đường tình dục, không lây qua thức ăn do ruồi vận chuyển.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Câu 12",
+      "noiDung": "Đáp ứng miễn dịch của ký chủ với ký sinh trùng có các đặc điểm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chỉ tạo được đề kháng chống bội nhiễm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không hoàn toàn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sự đề kháng sẽ biến mất khi ký sinh trùng bị loại trừ hoàn toàn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả ba đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 45, 48 & KST 2024: Đáp ứng miễn dịch với KST không hoàn toàn (tiền miễn nhiễm), chỉ tạo đề kháng chống bội nhiễm và biến mất khi KST bị loại trừ hoàn toàn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Câu 13",
+      "noiDung": "Chu trình trực tiếp và ngắn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ascaris lumbricoides"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Toxoplasma gondii"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Enterobius vermicularis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trichuris trichiura"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 27: Chu trình trực tiếp ngắn gồm trùng roi, amip và giun kim (Enterobius vermicularis). Giun đũa và giun tóc là trực tiếp dài; Toxoplasma gondii là gián tiếp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Câu 14",
+      "noiDung": "Ký sinh trùng vừa ký sinh rộng vừa ký chủ rộng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ascaris lumbricoides"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Toxoplasma gondii"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Enterobius vermicularis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trichuris trichiura"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 22: Toxoplasma gondii đặc hiệu rộng về ký chủ và rộng về nơi ký sinh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Câu 15",
+      "noiDung": "“ Ruồi chuyển mầm bệnh lây nhiễm vào thức ăn”, ruồi là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ký sinh trùng truyền bệnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký sinh trùng gây bệnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trung gian truyền bệnh cơ học"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ký sinh trùng tạm thời"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 31: Ruồi nhà dính mầm bệnh mang vào thức ăn mà mầm bệnh không biến đổi sinh học trong ruồi là trung gian truyền bệnh cơ học.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Câu 16",
+      "noiDung": "Nguyên nhân gây bệnh cơ hội",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sinh vật ký sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sinh vật hoại sinh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sinh vật cộng sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sinh vật hội sinh"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 16: KST cơ hội xuất phát từ sinh vật nội hoại sinh chuyển sang gây bệnh khi cơ thể suy giảm miễn dịch (ví dụ Candida albicans).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Câu 17",
+      "noiDung": "Ký chủ phụ là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ký chủ chứa ký sinh trùng ở dạng bào nang"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký chủ chứa ký sinh trùng với tần suất thấp"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ký chủ chứa ký sinh trùng ở giai đoạn trưởng thành"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A và B đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Ký chủ phụ là ký chủ mà ký sinh trùng có thể ký sinh nhưng với tần suất thấp hơn so với ký chủ chính/thường gặp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Câu 18",
+      "noiDung": "Người chứa ký sinh trùng nhưng không có biểu hiện bệnh lý được gọi là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ký chủ vĩnh viễn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký chủ chính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Người lành mang mầm bệnh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ký chủ chờ thời"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 31: Người mang KST nhưng không biểu hiện triệu chứng lâm sàng được gọi là người lành mang mầm bệnh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Câu 28",
+      "noiDung": "Với các loại amip, ruồi là 1 vecteur (trung gian truyền bệnh sinh học):",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Sai. Slide 31: Với amip và các đơn bào đường ruột, ruồi chỉ là trung gian truyền bệnh cơ học (không có sự biến đổi sinh học của amip trong cơ thể ruồi).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Câu 29",
+      "noiDung": "Thảm kháng nguyên và sự thay đổi kháng nguyên bề mặt của ký sinh trùng đưa đến hậu quả là rất khó đạt được một vaccine.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Đúng. Slide 46: Khả năng thay đổi và che giấu kháng nguyên bề mặt giúp KST né tránh đáp ứng miễn dịch, khiến việc phát triển vaccine rất khó khăn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Câu 30",
+      "noiDung": "Một loại ký sinh trùng chỉ sống ở 1 cơ quan nhất định của ký chủ, ký sinh trùng này:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có tính đặc thù về nơi ký sinh hẹp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có tính đặc thù về ký chủ hẹp"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có tính đặc thù về nơi ký sinh rộng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có tính đặc thù về ký chủ rộng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Slide 22: KST chỉ sống khu trú ở một cơ quan nhất định của ký chủ gọi là có tính đặc thù (đặc hiệu) về nơi ký sinh hẹp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Câu 31",
+      "noiDung": "Ký sinh trùng có đặc điểm hình thể nào sau đây",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có hình thể giống nhau ở tất cả các giai đoạn phát triển"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tất cả đều có kích thước rất nhỏ, chỉ nhìn thấy được ở kính hiển vi"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hình thể và kích thước KST khác nhau tuỳ loài và giai đoạn phát triển"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trọn chu trình phát triển, hình thể và kích thước của 1 loài KST không đổi"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 17 & 24: Hình thể và kích thước của KST thay đổi tùy loài và tùy giai đoạn phát triển.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Câu 32",
+      "noiDung": "“Muỗi đưa phôi giun chỉ vào máu người khi chích hút máu”, muỗi là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ký sinh trùng gây bệnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký sinh trùng truyền bệnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nội Ký sinh trùng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trung gian truyền bệnh"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Muỗi vừa chích hút máu ký sinh tạm thời vừa truyền mầm bệnh giun chỉ nên là ký sinh trùng truyền bệnh (Slide 14 & đối chiếu Câu 57, 74, 79; lưu ý theo Slide 31 muỗi đồng thời là trung gian truyền bệnh sinh học).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Câu 33",
+      "noiDung": "Đặc điểm chung của mối liên hệ “ Ký sinh”",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Một sinh vật có lợi, một sinh vật không bị ảnh hưởng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cả hai cùng có lợi"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Một sinh vật có lợi, một sinh vật bị hại"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả hai cùng bị hại"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 12: Ký sinh (+ / -) là mối liên hệ trong đó sinh vật ký sinh có lợi còn ký chủ bị hại.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Câu 34",
+      "noiDung": "Sự phát triển của giun lạc chủ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phát triển thành giun trưởng thành"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Trứng giun không nở được và bị thoái hóa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trứng giun không nở được và theo phân ra ngoài"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chỉ là ấu trùng, không phát triển thành giun trưởng thành"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 15 & 41: Khi ký sinh lạc chủ (ví dụ giun đũa chó mèo, giun móc chó ở người), KST dừng ở giai đoạn ấu trùng di động, không phát triển thành giun trưởng thành.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Câu 35",
+      "noiDung": "“Rận sống ký sinh ở người và thú”, tức là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đặc hiệu hẹp về nơi ký sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đặc hiệu hẹp về ký chủ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đặc hiệu rộng về nơi ký sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đặc hiệu rộng về ký chủ"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 22: Sống ký sinh trên nhiều loài ký chủ khác nhau (người và thú) là đặc hiệu rộng về ký chủ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Câu 36",
+      "noiDung": "Đặc điểm ký sinh trùng ngoại hoại sinh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thức ăn là chất hữu cơ phân hủy"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Gây bệnh cơ hội"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sống trong tự nhiên"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 13 & 16: Sinh vật ngoại hoại sinh sống trong tự nhiên, sử dụng chất hữu cơ bị phân hủy và có thể trở thành tác nhân gây bệnh cơ hội/ngẫu nhiên (ví dụ Aspergillus, giun lươn).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Câu 37",
+      "noiDung": "Xét nghiệm gián tiếp",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tìm ký sinh trùng trưởng thành"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tìm ấu trùng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dựa vào phản ứng đặc hiệu của kháng nguyên và kháng thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tìm trứng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 50 & 58: Xét nghiệm gián tiếp (miễn dịch chẩn đoán) dựa vào phản ứng đặc hiệu giữa kháng nguyên và kháng thể; còn tìm con trưởng thành, ấu trùng, trứng là xét nghiệm trực tiếp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Câu 38",
+      "noiDung": "Hô hấp gián tiếp là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sử dụng oxy từ không khí"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không sử dụng oxy"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sử dụng oxy từ sự phân giải các chất"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A và C đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Hô hấp gián tiếp là hình thức KST không lấy trực tiếp O2 từ không khí mà sử dụng oxy sinh ra từ sự phân giải các chất hữu cơ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Câu 39",
+      "noiDung": "Đặc điểm của ký sinh trùng gây bệnh:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chỉ tải, chở mầm bệnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sống liên tục trên ký chủ và trực tiếp gây bệnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sống liên tục trên ký chủ và vận chuyển mầm bệnh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chỉ lấy thức ăn từ ký chủ và vận chuyển mầm bệnh"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "KST gây bệnh sống liên tục trên/trong cơ thể ký chủ và trực tiếp gây ra các tổn thương, triệu chứng bệnh lý.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Câu 40",
+      "noiDung": "Biến đổi huyết học thường gặp khi nhiễm giun sán",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu toan tính tăng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng tiểu cầu dễ gây huyết cầu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu kiềm tính tăng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Slide 37, 39 & 55: Tăng bạch cầu toan tính (theo biểu đồ Lavier) là biến đổi huyết học đặc trưng và thường gặp nhất khi nhiễm giun sán nói chung (thiếu máu chỉ gặp rõ ở một số loài như giun móc, sán dải cá).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Câu 41",
+      "noiDung": "Xét nghiệm gián tiếp bệnh ký sinh trùng gồm các phương pháp sau, trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tập trung KST bằng phương pháp thích hợp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phản ứng miễn dịch men (ELISA)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch điện di, phản ứng ngưng kết hồng cầu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gây bệnh KST thực nghiệm ở thú"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Tập trung KST để soi tìm trứng/ấu trùng/bào nang thuộc phương pháp xét nghiệm trực tiếp, không phải xét nghiệm gián tiếp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Câu 42",
+      "noiDung": "Vật chủ chính mang ký sinh trùng ở giai đoạn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trưởng thành hoặc sinh sản vô tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ấu trùng hoặc sinh sản vô tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trưởng thành hoặc sinh sản hữu tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ấu trùng hoặc sinh sản hữu tính"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 25 & 31: Ký chủ chính (ký chủ vĩnh viễn) là ký chủ mang KST ở giai đoạn trưởng thành hoặc sinh sản hữu tính.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Câu 43",
+      "noiDung": "Ý nào sau đây sai",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Dạng lây truyền là thoa trùng hoặc bào nang"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đa phần đơn bào có đời sống yếm khí"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thể hoạt động có sức đề kháng tốt hơn bào nang"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đa số đơn bào có đời sống tự do"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Sai vì thể bào nang có vách dày nên chịu đựng ngoại cảnh và có sức đề kháng tốt hơn nhiều so với thể hoạt động.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Câu 44",
+      "noiDung": "Đặc điểm của chu trình gián tiếp",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "KST rời ký chủ có khả năng lây nhiễm ngay"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có hiện diện của ký chủ trung gian"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "KST rời ký chủ phải phát triển ở ngoại cảnh một thời gian"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A và C đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 28–30: Chu trình gián tiếp cần từ 2 ký chủ trở lên, tức bắt buộc có sự hiện diện của ký chủ trung gian.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Câu 45",
+      "noiDung": "Định nghĩa “ Vật chủ”",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vật chủ của KST là người và thú"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là sinh vật bị sinh vật khác ký sinh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Là người và thú mang KST ở giai đoạn trưởng thành"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Là người bị KST ăn bám"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Vật chủ (ký chủ) là sinh vật bị sinh vật khác sống ký sinh trên hoặc trong cơ thể.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Câu 46",
+      "noiDung": "Lựa chọn nào không phải là hình thức sinh sản của ký sinh trùng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đẻ ra trứng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đẻ ra phôi bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nẩy chồi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đẻ ra phôi"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Phôi bào là giai đoạn phân cắt tế bào bên trong trứng, không phải là một hình thức sinh sản của KST (các hình thức đúng: đẻ trứng, đẻ phôi/ấu trùng, nẩy chồi, cắt đôi).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Câu 47",
+      "noiDung": "Số lượng ký chủ trong chu kỳ phát triển phức tạp",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Một ký chủ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "0 ký chủ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hai ký chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "> 2 ký chủ"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 28–29: Chu kỳ phát triển phức tạp (gián tiếp) cần từ 2 ký chủ trở lên (≥ 2 ký chủ, gồm 1 ký chủ chính và 1 hoặc 2 ký chủ trung gian; trong đề ghi '> 2 ký chủ').",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Câu 48",
+      "noiDung": "Đặc điểm chu trình phát triển trực tiếp, ngắn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là chu trình phát triển phức tạp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "KST rời cơ thể ký chủ cũ có thể lây nhiễm ngay cho ký chủ mới."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "KST phải phát triển trong ký chủ trung gian mới có khả năng nhiễm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "KST rời cơ thể ký chủ phải phát triển ngoài ngoại cảnh một thời gian mới có khả năng lây nhiễm"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 27 & KST 2024: Chu trình trực tiếp ngắn không cần qua ngoại cảnh để biến đổi sinh học, KST rời ký chủ cũ có thể lây nhiễm ngay cho ký chủ mới.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Câu 49",
+      "noiDung": "Vị trí ký sinh trùng của ngoại ký sinh trùng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Da, tóc, móng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Xoang tự nhiên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nội tạng, máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A và B đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 14 & KST 2024: Ngoại KST sống ở da, tóc, móng và các xoang tự nhiên (tai, mũi, âm đạo).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Câu 50",
+      "noiDung": "Ý nào sau đây sai với ký sinh trùng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hình thể thay đổi theo loài và giai đoạn phát triển"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sinh sản vô tính nên nhanh và nhiều"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có khả năng truyền bệnh hoặc gây bệnh cho ký chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ăn bám cơ thể ký chủ"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 17: KST không chỉ sinh sản vô tính mà có cả sinh sản vô tính (cắt đôi, nẩy chồi) và sinh sản hữu tính tùy loài/giai đoạn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Câu 51",
+      "noiDung": "Xét nghiệm trực tiếp, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Con trưởng thành"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng nguyên – Kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ấu trùng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trứng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 50 & 58: Phản ứng kháng nguyên – kháng thể là xét nghiệm gián tiếp (miễn dịch chẩn đoán), không phải xét nghiệm trực tiếp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Câu 52",
+      "noiDung": "Bộ phận sinh sản của đơn bào",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thể bắt màu giống chất nhiễm sắc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhân"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nội nguyên sinh chất"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ngoại nguyên sinh chất"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Ở đơn bào, nhân mang vật chất di truyền và đảm nhiệm chức năng phân chia, sinh sản.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Câu 53",
+      "noiDung": "Trong cơ thể người, ấu trùng ký sinh ở:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ vân"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ruột non"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ruột già"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Máu"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Trong chu trình giun xoắn (Trichinella spiralis), giun trưởng thành ký sinh ở ruột non còn ấu trùng di chuyển và ký sinh, hóa kén trong cơ vân (KST 2024).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Câu 54",
+      "noiDung": "Người bị nhiễm giun đường ruột có thể do:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đi chân đất, không đeo găng tay khi tiếp xúc với đất, phân."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ăn cá gỏi."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ăn rau, quả tươi không rửa sạch hoặc uống nước lã."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B và C đúng"
+        }
+      ],
+      "dapAnDung": [
+        "A",
+        "C"
+      ],
+      "giaiThich": "Slide 32–33: Giun đường ruột lây qua da khi đi chân đất/tiếp xúc đất phân (giun móc, giun lươn — ý A) và qua đường tiêu hóa khi ăn rau quả sống, uống nước lã (giun đũa, giun tóc — ý C). Ăn cá gỏi (ý B) gây nhiễm sán lá gan nhỏ/sán dải cá. Lưu ý: đề gốc in đáp án D là 'B và C đúng' (nhiều khả năng in nhầm từ 'A và C đúng').",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Câu 55",
+      "noiDung": "Định bệnh giun, phương pháp thông thường và chính xác nhất là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các thử nghiệm miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tìm trứng trong phân"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dựa vào các triệu chứng lâm sàng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tìm ấu trùng trong đàm"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 51–52: Xét nghiệm phân trực tiếp tìm trứng giun là phương pháp thông thường và chính xác nhất để định bệnh giun đường ruột.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Câu 56",
+      "noiDung": "Đặc điểm chu trình phát triển trực tiếp, ngắn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có sự hiện diện của ký chủ trung gian"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký sinh trùng rời ký chủ có khả năng lây nhiễm ngay"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ký sinh trùng rời ký chủ phải phát triển ở ngoại cảnh một thời gian"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B và C đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 27 & KST 2024: Chu trình trực tiếp ngắn chỉ cần 1 ký chủ và KST rời ký chủ có khả năng lây nhiễm ngay.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Câu 57",
+      "noiDung": "Đặc điểm của ký sinh trùng truyền bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chỉ tải, chở mầm bệnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sống liên tục trên ký chủ và trực tiếp gây bệnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sống liên tục trên ký chủ và vận chuyển mầm bệnh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chỉ lấy thức ăn từ ký chủ và vận chuyển mầm bệnh"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Ký sinh trùng truyền bệnh (như muỗi, bọ chét…) tìm đến ký chủ để lấy thức ăn (chích hút máu) đồng thời vận chuyển mầm bệnh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Câu 58",
+      "noiDung": "Ký sinh trùng sống ký sinh ở nhiều cơ quan khác nhau trong cơ thể, tức là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đặc hiệu hẹp về nơi ký sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đặc hiệu rộng về nơi ký sinh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đặc hiệu hẹp về ký chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đặc hiệu rộng về ký chủ"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 22: Sống ký sinh được ở nhiều cơ quan khác nhau trong cơ thể là đặc hiệu rộng về nơi ký sinh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Câu 59",
+      "noiDung": "Ký sinh trùng sống ký sinh ở nhiều loài ký chủ, tức là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đặc hiệu hẹp về nơi ký sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đặc hiệu rộng về nơi ký sinh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đặc hiệu hẹp về ký chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đặc hiệu rộng về ký chủ"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 22: Sống ký sinh trên nhiều loài ký chủ khác nhau là đặc hiệu rộng về ký chủ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Câu 60",
+      "noiDung": "Đặc điểm sinh sản của ký sinh trùng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rất sớm, rất nhanh, rất nhiều"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sinh sản vô tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Rất sớm, rất nhanh nhưng với số lượng ít"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sinh sản hữu tính"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "KST có đặc điểm sinh sản rất sớm, rất nhanh và với số lượng rất nhiều để bù đắp tỷ lệ hao hụt cao ngoài tự nhiên và duy trì nòi giống.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Câu 61",
+      "noiDung": "Vật chủ chính mang ký sinh trùng ở giai đoạn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ấu trùng trưởng thành"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Trưởng thành"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ấu trùng non"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trứng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 25 & 31: Vật chủ chính (ký chủ vĩnh viễn) mang KST ở giai đoạn trưởng thành hoặc sinh sản hữu tính.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Câu 62",
+      "noiDung": "Bệnh ký sinh trùng nói chung gây tăng loại tế bào máu nào",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu đa nhân trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu đa nhân kiềm tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu đa nhân toan tính"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 37 & 55: Bệnh KST nói chung gây tăng bạch cầu đa nhân toan tính (ưa acid).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Câu 63",
+      "noiDung": "Mối quan hệ giữa mối ăn gỗ và trùng roi có trong ruột mối",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ký sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoại sinh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cộng sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hội sinh"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 12 & KST 2024: Trùng roi tiết cellulase giúp mối tiêu hóa gỗ, còn mối cung cấp nơi ở và thức ăn — cả hai bên cùng có lợi (Cộng sinh).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Câu 64",
+      "noiDung": "Ký sinh trùng tạm thời",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suốt đời sống trên hoặc trong ký chủ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suốt đời sống trên ký chủ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chỉ bám vào vật chủ khi cần thức ăn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suốt đời sống trong ký chủ"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 11 & KST 2024: KST tạm thời (ký sinh không liên tục) chỉ bám vào vật chủ khi cần thức ăn (ví dụ muỗi).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Câu 65",
+      "noiDung": "Tại sao giun đực thường có đuôi cong",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bảo vệ gai giao hợp không bị gẫy"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Che dấu lỗ sinh dục"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Che dấu bộ phận tấn công"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không lý giải được"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Đuôi cong của giun đực giúp bám giữ con cái khi giao phối và bảo vệ gai giao hợp mảnh không bị gãy.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Câu 66",
+      "noiDung": "“ Cái ghẻ ký sinh đào hang dưới da của ký chủ”, cái ghẻ là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nội ký sinh trùng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký sinh trùng truyền bệnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ngoại ký sinh trùng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trung gian truyền bệnh"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 14: Ngoại KST sống ở da và các xoang tự nhiên (ví dụ cái ghẻ, nấm da).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Câu 67",
+      "noiDung": "Phương pháp Graham: Cần lấy mẫu vào lúc …(x) … bằng cách dán băng keo trong lên hậu môn người bệnh để lấy …(y) …",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "(x) Tối, khi đi ngủ, (y) con trưởng thành"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "(x) Tối, khi đi ngủ, (y) trứng giun"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "(x) Sáng, trước khi đi vệ sinh cá nhân, (y) trứng giun"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "(x) Sáng, trước khi đi vệ sinh cá nhân, (y) con trưởng thành"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Tổng hợp KST: Phương pháp dán băng keo trong (Graham) thực hiện vào buổi sáng trước khi đi vệ sinh/tắm rửa để lấy trứng giun kim bám quanh nếp hậu môn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Câu 68",
+      "noiDung": "Đặc điểm chu trình phát triển trực tiếp, dài:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là chu trình phát triển phức tạp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "KST rời cơ thể ký chủ cũ có thể lây nhiễm ngay cho ký chủ mới."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "KST phải phát triển trong ký chủ trung gian mới có khả năng nhiễm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "KST rời cơ thể ký chủ phải phát triển ngoài ngoại cảnh một thời gian mới có khả năng lây nhiễm"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide 27 & KST 2024: Chu trình trực tiếp dài chỉ cần 1 ký chủ nhưng KST sau khi rời ký chủ phải phát triển ngoài ngoại cảnh một thời gian mới có khả năng lây nhiễm (giun đũa, giun tóc, giun móc, giun lươn).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Câu 69",
+      "noiDung": "Đặc điểm chu trình phát triển trực tiếp, dài:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có sự hiện diện của ký chủ trung gian"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký sinh trùng rời ký chủ có khả năng lây nhiễm ngay."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ký sinh trùng rời ký chủ phải phát triển ở ngoại cảnh một thời gian"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B và C đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Slide 27 & KST 2024: Chu trình trực tiếp dài đòi hỏi KST phải phát triển ở ngoại cảnh một thời gian trước khi có khả năng lây nhiễm.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Câu 70",
+      "noiDung": "Trung gian truyền bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mang ký sinh trùng ở giai đoạn chưa trưởng thành"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tải, chở ký sinh trùng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mang ký sinh trùng ở giai đoạn trưởng thành"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bị ký sinh"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trung gian truyền bệnh là sinh vật tải, chở/truyền KST từ nguồn bệnh sang ký chủ mới (A là ký chủ trung gian, C là ký chủ chính).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 61,
+      "nhanGoc": "Câu 71",
+      "noiDung": "Trung gian truyền bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là sinh vật tải, chở mầm bệnh cơ học"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là các sinh vật có khả năng truyền mầm bệnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ký sinh trùng gây ra triệu chứng bệnh lý đặc trưng cho vật chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ký sinh trùng mang mầm bệnh lây truyền từ vật chủ cũ sang vật chủ mới"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trung gian truyền bệnh bao gồm cả trung gian truyền bệnh cơ học và sinh học, tức là các sinh vật có khả năng truyền mầm bệnh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 62,
+      "nhanGoc": "Câu 72",
+      "noiDung": "Trung gian truyền bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là sinh vật tải, chở ký sinh trùng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là sinh vật cần thiết cho sự phát triển của ký sinh trùng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Là sinh vật mang ký sinh trùng ở giai đoạn trưởng thành"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Là sinh vật mang ký sinh trùng ở giai đoạn chưa trưởng thành"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Trung gian truyền bệnh là sinh vật tải, chở ký sinh trùng từ nguồn lây sang ký chủ mới.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 63,
+      "nhanGoc": "Câu 73",
+      "noiDung": "Đặc điểm của trung gian truyền bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chỉ tải/chở mầm bệnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sống liên tục trên ký chủ và trực tiếp gây bệnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sống liên tục trên ký chủ và vận chuyển mầm bệnh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chỉ lấy thức ăn từ ký chủ và vận chuyển mầm bệnh"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Đối chiếu với KST gây bệnh (ý B) và KST truyền bệnh (ý D): trung gian truyền bệnh có đặc điểm chỉ tải/chở mầm bệnh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 64,
+      "nhanGoc": "Câu 74",
+      "noiDung": "Ký sinh trùng truyền bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trung gian truyền bệnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là các sinh vật có khả năng tải/ chở mầm bệnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ký sinh trùng gây ra triệu chứng bệnh lý đặc trưng cho vật chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ký sinh trùng mang mầm bệnh lây truyền từ vật chủ cũ sang vật chủ mới"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Ký sinh trùng truyền bệnh là ký sinh trùng mang mầm bệnh lây truyền từ vật chủ cũ sang vật chủ mới.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 65,
+      "nhanGoc": "Câu 75",
+      "noiDung": "Ký sinh trùng truyền bệnh thường gây tác hại",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vận chuyển mầm bệnh vào cơ thể ký chủ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Gây kích thích, ngứa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gây ô nhiễm môi trường"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chiếm thức ăn của ký chủ"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Tác hại quan trọng nhất của ký sinh trùng truyền bệnh là vận chuyển mầm bệnh xâm nhập vào cơ thể ký chủ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 66,
+      "nhanGoc": "Câu 76",
+      "noiDung": "“ Muỗi chích hút máu người”, muỗi là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ký sinh trùng tạm thời"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký sinh trùng tình cờ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trung gian truyền bệnh cơ học"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ký sinh trùng vĩnh viễn"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Slide 11 & KST 2024: Muỗi chỉ bám vào ký chủ khi cần hút máu làm thức ăn rồi rời đi → ký sinh trùng tạm thời.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 67,
+      "nhanGoc": "Câu 77",
+      "noiDung": "Ký sinh trùng gây ra các triệu chứng bệnh lý được gọi là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ký sinh trùng truyền bệnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký sinh trùng chính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ký sinh trùng gây bệnh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trung gian truyền bệnh"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Ký sinh trùng trực tiếp gây ra các triệu chứng bệnh lý cho ký chủ được gọi là ký sinh trùng gây bệnh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 68,
+      "nhanGoc": "Câu 78",
+      "noiDung": "Đặc điểm chu trình phát triển trực tiếp, ngắn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trứng giun kim mới sinh chứa phôi nên có khả năng lây nhiễm ngay"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Trứng giun móc nở trong ngoại cảnh tạo ấu trùng có khả năng xuyên da ký chủ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trứng giun đũa phải phát triển trong ngoại cảnh một thời gian mới có khả năng lây nhiễm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giun lươn chuyển từ dạng ký sinh thành dạng tự do sống trong ngoại cảnh đến khi gặp đúng ký chủ"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Slide 27: Giun kim thuộc chu trình trực tiếp ngắn vì trứng giun kim chứa phôi có thể lây nhiễm ngay; B, C, D đều thuộc chu trình trực tiếp dài.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 69,
+      "nhanGoc": "Câu 79",
+      "noiDung": "Hình thức dinh dưỡng chủ yếu của ký sinh trùng truyền bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sử dụng chất bã thải của ký chủ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chích hút dịch cây"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chiếm thức ăn của ký chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chích hút máu"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Các ký sinh trùng truyền bệnh (muỗi, bọ chét, rận, ve…) dinh dưỡng chủ yếu bằng hình thức chích hút máu ký chủ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 70,
+      "nhanGoc": "Câu 80",
+      "noiDung": "Cơ sở của xét nghiệm gián tiếp",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phản ứng của cơ thể ký chủ khi bị ký sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phản ứng kháng nguyên – kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sự hiện diện của ký sinh trùng trong bệnh phẩm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sự thay đổi công thức máu của ký chủ"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 50 & 58: Xét nghiệm gián tiếp (miễn dịch chẩn đoán) dựa trên phản ứng đặc hiệu kháng nguyên – kháng thể. (Lưu ý: đề gốc in nhầm ký hiệu phương án thứ 3 là 'B.' thay vì 'C.')",
+      "canKiemTra": false
+    }
+  ]
+}

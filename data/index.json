@@ -141,5 +141,16 @@
     "soCau": 184,
     "soCauCoDapAn": 171,
     "soCauCanKiemTra": 13
+  },
+  {
+    "id": "de14",
+    "file": "data/de14.json",
+    "nhan": "Đề 1",
+    "monHoc": "Ký sinh trùng",
+    "tieuDe": "Đại cương về Ký sinh trùng",
+    "nguonFile": "Đại cương về KST.pdf",
+    "soCau": 70,
+    "soCauCoDapAn": 70,
+    "soCauCanKiemTra": 0
   }
 ]
