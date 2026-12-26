@@ -1,7 +1,8 @@
 /* ============================================================
  * Ôn Thi Trắc Nghiệm – Pure HTML / CSS / JS + Supabase Cloud
- * Hỗ trợ tài khoản riêng (Tên đăng nhập + Mật khẩu),
- * Ghi nhớ đăng nhập, Đồng bộ cloud & Chế độ Khách.
+ * - Tài khoản riêng (Tên đăng nhập + Mật khẩu), Ghi nhớ đăng nhập
+ * - Chia môn học riêng cho từng tài khoản (Tạo / Sửa / Xoá / Xếp đề)
+ * - Đồng bộ cloud Supabase + RLS cách ly tuyệt đối + Chế độ Khách
  * ============================================================ */
 
 const REMEMBER_KEY = "tn_remember_me";
@@ -9,10 +10,13 @@ const GUEST_FLAG_KEY = "tn_guest_mode";
 const ACTIVE_SESSION_KEY = "tn_active_exam_v2";
 const USERNAME_RE = /^[a-z0-9_.-]{3,30}$/;
 
+const SUBJECT_ICONS = ["🧬", "💊", "🧪", "🦠", "🩺", "❤️", "🧠", "📚", "📝", "⭐"];
+const SUBJECT_COLORS = ["#0f766e", "#1d4ed8", "#4f46e5", "#be123c", "#b45309", "#047857"];
+
 const SUPA_CFG = window.SUPABASE_CONFIG || {};
 const EMAIL_DOMAIN = SUPA_CFG.emailDomain || "users.thinhhocduoc.app";
 
-/* ---------- Remember-me storage adapter for Supabase Auth ---------- */
+/* ---------- Remember-me storage adapter ---------- */
 function shouldRememberMe() {
   try {
     return localStorage.getItem(REMEMBER_KEY) !== "0";
@@ -69,22 +73,30 @@ const sb =
     : null;
 
 const state = {
-  user: null, // { id, username, displayName } | null (Guest mode)
+  user: null, // { id, username, displayName } | null
   guestMode: false,
   manifest: [],
   manifestLoaded: false,
   examCache: {},
+  subjects: [], // [{ id, slug, name, description, icon, color, sort_order, is_default }]
+  examAssignments: {}, // examId -> subjectId
+  currentSubjectId: null, // active subject when inside #view-subject
+  quizReturnView: "view-home", // "view-subject" | "view-home"
   cloudProgressMap: {}, // examId -> session
   cloudHistory: [], // array of history entries
-  pendingUpserts: {}, // examId -> session | null (null = delete)
+  pendingUpserts: {}, // examId -> session | null
   syncTimerId: null,
-  syncStatus: "local", // "local" | "syncing" | "synced" | "offline"
+  syncStatus: "local",
   currentExam: null,
   session: null,
   lastResult: null,
   timerId: null,
   paletteFilter: "all",
   reviewFilter: "all",
+  editingSubjectId: null,
+  modalIcon: SUBJECT_ICONS[0],
+  modalColor: SUBJECT_COLORS[0],
+  movingExamId: null,
 };
 
 const $ = (id) => document.getElementById(id);
@@ -96,6 +108,26 @@ function escapeHtml(str) {
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
+}
+
+function slugifyVi(str) {
+  return String(str || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/Đ/g, "D")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "") || "mon-hoc";
+}
+
+function hexToRgba(hex, alpha) {
+  const h = String(hex || "#0f766e").replace("#", "");
+  if (h.length !== 6) return `rgba(15, 118, 110, ${alpha})`;
+  const r = parseInt(h.slice(0, 2), 16);
+  const g = parseInt(h.slice(2, 4), 16);
+  const b = parseInt(h.slice(4, 6), 16);
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
 }
 
 function formatTime(sec) {
@@ -124,6 +156,12 @@ function showView(viewId) {
   document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
   $(viewId).classList.add("active");
   window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function setBackdropVisible(id, visible) {
+  const el = $(id);
+  el.classList.toggle("hidden", !visible);
+  el.setAttribute("aria-hidden", visible ? "false" : "true");
 }
 
 function isMultiAnswer(q) {
@@ -184,6 +222,14 @@ function historyKey() {
   return `${storageScopePrefix()}history_v1`;
 }
 
+function subjectsKey() {
+  return `${storageScopePrefix()}subjects_v1`;
+}
+
+function assignmentsKey() {
+  return `${storageScopePrefix()}assignments_v1`;
+}
+
 function getActiveExamKey() {
   return `${storageScopePrefix()}${ACTIVE_SESSION_KEY}`;
 }
@@ -226,12 +272,99 @@ function setSyncStatus(status) {
   updateAccountBar();
 }
 
+/* ---------- Subject Helpers ---------- */
+function getDefaultSubject(fallbackMonHoc) {
+  if (!state.subjects.length) return null;
+  if (fallbackMonHoc) {
+    const slug = slugifyVi(fallbackMonHoc);
+    const match = state.subjects.find((s) => s.slug === slug);
+    if (match) return match;
+  }
+  return state.subjects.find((s) => s.is_default) || state.subjects[0];
+}
+
+function getSubjectById(id) {
+  return state.subjects.find((s) => s.id === id) || null;
+}
+
+function getExamSubjectId(examId) {
+  const assigned = state.examAssignments[examId];
+  if (assigned && getSubjectById(assigned)) return assigned;
+  const meta = state.manifest.find((m) => m.id === examId);
+  const def = getDefaultSubject(meta?.monHoc);
+  return def ? def.id : null;
+}
+
+function getExamsForSubject(subjectId) {
+  return state.manifest.filter((m) => getExamSubjectId(m.id) === subjectId);
+}
+
+function makeLocalDefaultSubjects() {
+  const seen = new Set();
+  const list = [];
+  state.manifest.forEach((m) => {
+    const name = m.monHoc || "Sinh lý bệnh - Miễn dịch";
+    const slug = slugifyVi(name);
+    if (seen.has(slug)) return;
+    seen.add(slug);
+    list.push({
+      id: `local-${slug}`,
+      slug,
+      name,
+      description: "Các đề trắc nghiệm mặc định",
+      icon: "🧬",
+      color: "#0f766e",
+      sort_order: list.length,
+      is_default: list.length === 0,
+    });
+  });
+  if (!list.length) {
+    list.push({
+      id: "local-default",
+      slug: "sinh-ly-benh-mien-dich",
+      name: "Sinh lý bệnh - Miễn dịch",
+      description: "",
+      icon: "🧬",
+      color: "#0f766e",
+      sort_order: 0,
+      is_default: true,
+    });
+  }
+  return list;
+}
+
+function loadGuestSubjects() {
+  const saved = readJSON(subjectsKey(), null);
+  if (Array.isArray(saved) && saved.length) {
+    state.subjects = saved;
+  } else {
+    state.subjects = makeLocalDefaultSubjects();
+    writeJSON(subjectsKey(), state.subjects);
+  }
+  state.examAssignments = readJSON(assignmentsKey(), {});
+}
+
+function persistSubjectsCache() {
+  writeJSON(subjectsKey(), state.subjects);
+  writeJSON(assignmentsKey(), state.examAssignments);
+}
+
+function generateUniqueSlug(name, excludeId = null) {
+  const base = slugifyVi(name);
+  let candidate = base;
+  let i = 2;
+  while (state.subjects.some((s) => s.slug === candidate && s.id !== excludeId)) {
+    candidate = `${base}-${i++}`;
+  }
+  return candidate;
+}
+
 /* ---------- Cloud Sync (Supabase) ---------- */
 async function loadUserCloudData(userId) {
   if (!sb || !userId) return;
   setSyncStatus("syncing");
   try {
-    // Load profile
+    // 1. Profile
     const { data: prof } = await sb
       .from("profiles")
       .select("username, display_name")
@@ -243,7 +376,52 @@ async function loadUserCloudData(userId) {
       state.user.displayName = prof.display_name || prof.username;
     }
 
-    // Load saved progress
+    // 2. Subjects
+    const { data: subjRows, error: subjErr } = await sb
+      .from("user_subjects")
+      .select("id, slug, name, description, icon, color, sort_order, is_default, created_at")
+      .eq("user_id", userId)
+      .order("sort_order", { ascending: true })
+      .order("created_at", { ascending: true });
+
+    if (subjErr) throw subjErr;
+
+    if (!subjRows || subjRows.length === 0) {
+      // Auto-seed default subject(s) for new user from manifest
+      const seeds = makeLocalDefaultSubjects().map((s, idx) => ({
+        user_id: userId,
+        slug: s.slug,
+        name: s.name,
+        description: s.description,
+        icon: s.icon,
+        color: s.color,
+        sort_order: idx,
+        is_default: idx === 0,
+      }));
+      const { data: inserted, error: seedErr } = await sb
+        .from("user_subjects")
+        .insert(seeds)
+        .select("id, slug, name, description, icon, color, sort_order, is_default, created_at");
+      if (seedErr) throw seedErr;
+      state.subjects = inserted || [];
+    } else {
+      state.subjects = subjRows;
+    }
+
+    // 3. Exam assignments
+    const { data: assignRows, error: assignErr } = await sb
+      .from("user_exam_assignments")
+      .select("exam_id, subject_id")
+      .eq("user_id", userId);
+
+    if (assignErr) throw assignErr;
+    state.examAssignments = {};
+    (assignRows || []).forEach((r) => {
+      if (r.subject_id) state.examAssignments[r.exam_id] = r.subject_id;
+    });
+    persistSubjectsCache();
+
+    // 4. Progress
     const { data: progRows, error: progErr } = await sb
       .from("quiz_progress")
       .select("exam_id, session_data, updated_at")
@@ -258,7 +436,7 @@ async function loadUserCloudData(userId) {
       }
     });
 
-    // Load history
+    // 5. History
     const { data: histRows, error: histErr } = await sb
       .from("quiz_history")
       .select("*")
@@ -286,7 +464,8 @@ async function loadUserCloudData(userId) {
     writeJSON(historyKey(), state.cloudHistory);
     setSyncStatus("synced");
   } catch {
-    // Fallback to user-scoped local cache if temporarily offline
+    state.subjects = readJSON(subjectsKey(), null) || makeLocalDefaultSubjects();
+    state.examAssignments = readJSON(assignmentsKey(), {});
     state.cloudHistory = readJSON(historyKey(), []);
     setSyncStatus("offline");
   }
@@ -454,6 +633,7 @@ async function enterSignedInUser(supaUser) {
   const fallbackUsername =
     meta.username || (supaUser.email || "").split("@")[0] || "hocvien";
   state.guestMode = false;
+  state.currentSubjectId = null;
   try { sessionStorage.removeItem(GUEST_FLAG_KEY); } catch {}
   state.user = {
     id: supaUser.id,
@@ -469,6 +649,7 @@ async function enterSignedInUser(supaUser) {
 
   const activeId = getActiveExam();
   if (activeId && getProgress(activeId)) {
+    state.quizReturnView = "view-home";
     startExam(activeId);
   }
 }
@@ -476,6 +657,7 @@ async function enterSignedInUser(supaUser) {
 async function enterGuestMode() {
   state.user = null;
   state.guestMode = true;
+  state.currentSubjectId = null;
   state.cloudProgressMap = {};
   state.cloudHistory = [];
   state.pendingUpserts = {};
@@ -483,11 +665,13 @@ async function enterGuestMode() {
   try { sessionStorage.setItem(GUEST_FLAG_KEY, "1"); } catch {}
 
   await ensureManifest();
+  loadGuestSubjects();
   renderHome();
   showView("view-home");
 
   const activeId = getActiveExam();
   if (activeId && getProgress(activeId)) {
+    state.quizReturnView = "view-home";
     startExam(activeId);
   }
 }
@@ -627,8 +811,10 @@ async function handleAccountAction() {
     try {
       await sb.auth.signOut();
     } catch {}
-    // Ensure both storages are clear of auth remnants
     state.user = null;
+    state.subjects = [];
+    state.examAssignments = {};
+    state.currentSubjectId = null;
     state.cloudProgressMap = {};
     state.cloudHistory = [];
     state.pendingUpserts = {};
@@ -673,81 +859,659 @@ async function loadExam(examId) {
   return data;
 }
 
-/* ---------- Home View ---------- */
+/* ---------- Shared Exam Card Renderer ---------- */
+function renderExamCardHtml(m, hist, showSubjectTag = false) {
+  const attempts = hist.filter((h) => h.examId === m.id && !h.isRetryWrong);
+  const best = attempts.length
+    ? Math.max(...attempts.map((a) => Number(a.score) || 0)).toFixed(1) + " / 10"
+    : "Chưa làm";
+  const lastTs = hist.find((h) => h.examId === m.id)?.timestamp || null;
+  const lastStr = lastTs ? formatDateTime(lastTs) : "Chưa làm";
+  const prog = getProgress(m.id);
+  const answeredCount = prog ? Object.keys(prog.answers || {}).length : 0;
+  const hasProg = prog && answeredCount > 0;
+  const totalProg = prog?.indices?.length || m.soCau;
+
+  const warnBadge = m.soCauCanKiemTra > 0
+    ? `<span class="badge badge-warn">${m.soCauCanKiemTra} cần kiểm tra</span>`
+    : "";
+
+  const resumeHtml = hasProg
+    ? `<div class="resume-strip">Đang làm dở: ${answeredCount}/${totalProg} câu • Bấm để làm tiếp</div>`
+    : "";
+
+  const subj = getSubjectById(getExamSubjectId(m.id));
+  const subjLabel = showSubjectTag && subj ? `${subj.icon} ${subj.name}` : "";
+
+  return `
+    <div class="exam-card-wrap" role="listitem">
+      <button class="exam-card" type="button" data-exam-id="${escapeHtml(m.id)}">
+        <div class="exam-card-top">
+          <span class="exam-label-pill">${escapeHtml(m.nhan)}</span>
+          ${warnBadge}
+        </div>
+        <h3 class="exam-title">${escapeHtml(m.tieuDe)}</h3>
+        <div class="exam-meta-grid">
+          <div class="exam-meta-item">
+            <span class="mk">Số câu</span>
+            <span class="mv">${m.soCau} câu</span>
+          </div>
+          <div class="exam-meta-item">
+            <span class="mk">Điểm cao nhất</span>
+            <span class="mv">${escapeHtml(best)}</span>
+          </div>
+          <div class="exam-meta-item">
+            <span class="mk">Gần nhất</span>
+            <span class="mv">${escapeHtml(lastStr === "Chưa làm" ? "Chưa làm" : lastStr.split(" ")[0])}</span>
+          </div>
+        </div>
+        ${resumeHtml}
+      </button>
+      <div class="exam-card-footer">
+        <span class="exam-subj-tag">${escapeHtml(subjLabel || (subj ? subj.name : m.monHoc))}</span>
+        <button class="mini-action-btn btn-move-exam" type="button" data-move-exam-id="${escapeHtml(m.id)}">
+          Chuyển môn
+        </button>
+      </div>
+    </div>
+  `;
+}
+
+function bindExamCardEvents(container, returnView) {
+  container.querySelectorAll(".exam-card").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.quizReturnView = returnView;
+      startExam(btn.dataset.examId);
+    });
+  });
+  container.querySelectorAll(".btn-move-exam").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openMoveExamModal(btn.dataset.moveExamId);
+    });
+  });
+}
+
+/* ---------- Home View: Subject Cards Hub ---------- */
 function renderHome() {
   updateAccountBar();
   const query = ($("search-input").value || "").trim().toLowerCase();
   const hist = getHistory();
 
-  const totalQuestions = state.manifest.reduce((s, m) => s + (m.soCau || 0), 0);
+  $("stat-total-subjects").textContent = state.subjects.length;
   $("stat-total-exams").textContent = state.manifest.length;
-  $("stat-total-questions").textContent = totalQuestions;
   $("stat-attempted").textContent = hist.length;
 
-  const list = state.manifest.filter((m) => {
+  const filteredSubjects = state.subjects.filter((s) => {
     if (!query) return true;
-    const hay = `${m.nhan} ${m.tieuDe} ${m.monHoc}`.toLowerCase();
-    return hay.includes(query);
+    return `${s.name} ${s.description || ""}`.toLowerCase().includes(query);
   });
 
-  const grid = $("exam-grid");
-  if (!list.length) {
-    grid.innerHTML = `<div class="empty-state">Không tìm thấy đề phù hợp.</div>`;
+  const grid = $("subject-grid");
+  if (!filteredSubjects.length) {
+    grid.innerHTML = `<div class="empty-state">Không có môn học khớp từ khoá.</div>`;
+  } else {
+    grid.innerHTML = filteredSubjects
+      .map((s) => {
+        const exams = getExamsForSubject(s.id);
+        const totalQs = exams.reduce((sum, m) => sum + (m.soCau || 0), 0);
+        const doneCount = exams.filter((m) =>
+          hist.some((h) => h.examId === m.id && !h.isRetryWrong),
+        ).length;
+        const pct = exams.length ? Math.round((doneCount / exams.length) * 100) : 0;
+        const inProgCount = exams.filter((m) => {
+          const p = getProgress(m.id);
+          return p && Object.keys(p.answers || {}).length > 0;
+        }).length;
+
+        const descHtml = s.description
+          ? `<p class="subject-card-desc">${escapeHtml(s.description)}</p>`
+          : `<p class="subject-card-desc">${exams.length ? `${exams.length} đề ôn tập` : "Chưa có đề nào"}</p>`;
+
+        const inProgHtml = inProgCount > 0
+          ? `<div class="resume-strip">${inProgCount} đề đang làm dở</div>`
+          : "";
+
+        return `
+          <div
+            class="subject-card"
+            role="listitem"
+            tabindex="0"
+            data-subject-id="${escapeHtml(s.id)}"
+            style="--subj-color:${escapeHtml(s.color)}; --subj-tint:${hexToRgba(s.color, 0.13)};"
+          >
+            <div class="subject-card-head">
+              <div class="subject-card-main">
+                <div class="subject-icon-box" aria-hidden="true">${escapeHtml(s.icon)}</div>
+                <div class="subject-card-titles">
+                  <h3 class="subject-card-name">${escapeHtml(s.name)}</h3>
+                  ${descHtml}
+                </div>
+              </div>
+              <div class="subject-card-actions">
+                <button class="mini-action-btn btn-subj-edit" type="button" data-subj-id="${escapeHtml(s.id)}" aria-label="Sửa môn">
+                  Sửa
+                </button>
+                <button class="mini-action-btn danger btn-subj-del" type="button" data-subj-id="${escapeHtml(s.id)}" aria-label="Xoá môn">
+                  Xoá
+                </button>
+              </div>
+            </div>
+
+            <div class="subject-stats-row">
+              <div>
+                <span class="mk">Số đề</span>
+                <span class="mv">${exams.length} đề</span>
+              </div>
+              <div>
+                <span class="mk">Câu hỏi</span>
+                <span class="mv">${totalQs} câu</span>
+              </div>
+              <div>
+                <span class="mk">Đã làm</span>
+                <span class="mv">${doneCount}/${exams.length} đề</span>
+              </div>
+            </div>
+
+            <div class="subject-progress-track">
+              <div class="subject-progress-fill" style="width:${pct}%"></div>
+            </div>
+            ${inProgHtml}
+          </div>
+        `;
+      })
+      .join("");
+
+    grid.querySelectorAll(".subject-card").forEach((card) => {
+      card.addEventListener("click", () => openSubjectView(card.dataset.subjectId));
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openSubjectView(card.dataset.subjectId);
+        }
+      });
+    });
+
+    grid.querySelectorAll(".btn-subj-edit").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        openSubjectModal(btn.dataset.subjId);
+      });
+    });
+
+    grid.querySelectorAll(".btn-subj-del").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        deleteSubjectById(btn.dataset.subjId);
+      });
+    });
+  }
+
+  // Search matching exams directly
+  const searchSec = $("search-exams-section");
+  const searchGrid = $("search-exam-grid");
+  if (query) {
+    const matchedExams = state.manifest.filter((m) =>
+      `${m.nhan} ${m.tieuDe} ${m.monHoc}`.toLowerCase().includes(query),
+    );
+    if (matchedExams.length) {
+      searchSec.classList.remove("hidden");
+      searchGrid.innerHTML = matchedExams
+        .map((m) => renderExamCardHtml(m, hist, true))
+        .join("");
+      bindExamCardEvents(searchGrid, "view-home");
+    } else {
+      searchSec.classList.add("hidden");
+    }
+  } else {
+    searchSec.classList.add("hidden");
+  }
+}
+
+/* ---------- Subject View: Exams Inside One Subject ---------- */
+function openSubjectView(subjectId) {
+  const subj = getSubjectById(subjectId);
+  if (!subj) {
+    renderHome();
+    showView("view-home");
+    return;
+  }
+  state.currentSubjectId = subjectId;
+  $("subject-search-input").value = "";
+  renderSubjectView();
+  showView("view-subject");
+}
+
+function renderSubjectView() {
+  const subj = getSubjectById(state.currentSubjectId);
+  if (!subj) {
+    renderHome();
+    showView("view-home");
+    return;
+  }
+  const hist = getHistory();
+  const exams = getExamsForSubject(subj.id);
+  const query = ($("subject-search-input").value || "").trim().toLowerCase();
+
+  $("subject-header").style.setProperty("--subj-color", subj.color || "#0f766e");
+  $("subject-hero-icon").textContent = subj.icon || "📘";
+  $("subject-hero-name").textContent = subj.name;
+  $("subject-hero-desc").textContent = subj.description || "";
+  $("subject-hero-desc").classList.toggle("hidden", !subj.description);
+
+  const totalQs = exams.reduce((sum, m) => sum + (m.soCau || 0), 0);
+  const bestScores = [];
+  let doneCount = 0;
+  exams.forEach((m) => {
+    const att = hist.filter((h) => h.examId === m.id && !h.isRetryWrong);
+    if (att.length) {
+      doneCount += 1;
+      bestScores.push(Math.max(...att.map((a) => Number(a.score) || 0)));
+    }
+  });
+  const avg = bestScores.length
+    ? (bestScores.reduce((a, b) => a + b, 0) / bestScores.length).toFixed(1)
+    : "—";
+
+  $("subj-stat-exams").textContent = exams.length;
+  $("subj-stat-qs").textContent = totalQs;
+  $("subj-stat-done").textContent = `${doneCount}/${exams.length}`;
+  $("subj-stat-avg").textContent = avg;
+
+  const filtered = exams.filter((m) => {
+    if (!query) return true;
+    return `${m.nhan} ${m.tieuDe}`.toLowerCase().includes(query);
+  });
+
+  const grid = $("subject-exam-grid");
+  if (!exams.length) {
+    grid.innerHTML = `
+      <div class="empty-state" style="grid-column: 1 / -1;">
+        <p style="margin:0 0 12px;">Chưa có đề nào trong môn <strong>${escapeHtml(subj.name)}</strong>.</p>
+        <button id="btn-empty-assign" class="btn btn-primary" type="button">+ Chọn đề đưa vào môn này</button>
+      </div>
+    `;
+    $("btn-empty-assign").addEventListener("click", () => openAssignModal(subj.id));
     return;
   }
 
-  grid.innerHTML = list
+  if (!filtered.length) {
+    grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không tìm thấy đề phù hợp.</div>`;
+    return;
+  }
+
+  grid.innerHTML = filtered.map((m) => renderExamCardHtml(m, hist, false)).join("");
+  bindExamCardEvents(grid, "view-subject");
+}
+
+/* ---------- Modal: Create / Edit / Delete Subject ---------- */
+function renderSubjectPickers() {
+  $("subj-icon-picker").innerHTML = SUBJECT_ICONS.map(
+    (ic) => `<button class="icon-opt ${ic === state.modalIcon ? "active" : ""}" type="button" data-icon="${ic}">${ic}</button>`,
+  ).join("");
+  $("subj-icon-picker").querySelectorAll(".icon-opt").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.modalIcon = btn.dataset.icon;
+      renderSubjectPickers();
+    });
+  });
+
+  $("subj-color-picker").innerHTML = SUBJECT_COLORS.map(
+    (col) => `<button class="color-opt ${col === state.modalColor ? "active" : ""}" type="button" data-color="${col}" style="background:${col}" aria-label="Màu ${col}"></button>`,
+  ).join("");
+  $("subj-color-picker").querySelectorAll(".color-opt").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.modalColor = btn.dataset.color;
+      renderSubjectPickers();
+    });
+  });
+}
+
+function openSubjectModal(subjectId = null) {
+  state.editingSubjectId = subjectId;
+  $("subj-form-error").classList.add("hidden");
+  if (subjectId) {
+    const s = getSubjectById(subjectId);
+    if (!s) return;
+    $("subject-modal-title").textContent = "Sửa môn học";
+    $("subj-name-input").value = s.name;
+    $("subj-desc-input").value = s.description || "";
+    state.modalIcon = s.icon || SUBJECT_ICONS[0];
+    state.modalColor = s.color || SUBJECT_COLORS[0];
+    $("btn-delete-subject-modal").classList.toggle("hidden", state.subjects.length <= 1);
+  } else {
+    $("subject-modal-title").textContent = "Tạo môn học mới";
+    $("subj-name-input").value = "";
+    $("subj-desc-input").value = "";
+    state.modalIcon = SUBJECT_ICONS[state.subjects.length % SUBJECT_ICONS.length];
+    state.modalColor = SUBJECT_COLORS[state.subjects.length % SUBJECT_COLORS.length];
+    $("btn-delete-subject-modal").classList.add("hidden");
+  }
+  renderSubjectPickers();
+  setBackdropVisible("subject-modal-backdrop", true);
+  setTimeout(() => $("subj-name-input").focus(), 60);
+}
+
+function closeSubjectModal() {
+  setBackdropVisible("subject-modal-backdrop", false);
+  state.editingSubjectId = null;
+}
+
+async function handleSubjectFormSubmit(e) {
+  e.preventDefault();
+  $("subj-form-error").classList.add("hidden");
+  const name = ($("subj-name-input").value || "").trim();
+  const description = ($("subj-desc-input").value || "").trim();
+  if (!name) {
+    const er = $("subj-form-error");
+    er.textContent = "Vui lòng nhập tên môn học.";
+    er.classList.remove("hidden");
+    return;
+  }
+
+  const btn = $("btn-save-subject");
+  btn.disabled = true;
+  try {
+    if (state.editingSubjectId) {
+      const target = getSubjectById(state.editingSubjectId);
+      if (!target) return;
+      const newSlug = generateUniqueSlug(name, target.id);
+      const updates = {
+        name,
+        slug: newSlug,
+        description,
+        icon: state.modalIcon,
+        color: state.modalColor,
+        updated_at: new Date().toISOString(),
+      };
+      if (state.user && sb) {
+        setSyncStatus("syncing");
+        const { error } = await sb
+          .from("user_subjects")
+          .update(updates)
+          .eq("id", target.id)
+          .eq("user_id", state.user.id);
+        if (error) throw error;
+        setSyncStatus("synced");
+      }
+      Object.assign(target, updates);
+      persistSubjectsCache();
+      showToast("Đã cập nhật môn học");
+    } else {
+      const newSlug = generateUniqueSlug(name);
+      const newOrder = state.subjects.length;
+      if (state.user && sb) {
+        setSyncStatus("syncing");
+        const { data, error } = await sb
+          .from("user_subjects")
+          .insert({
+            user_id: state.user.id,
+            slug: newSlug,
+            name,
+            description,
+            icon: state.modalIcon,
+            color: state.modalColor,
+            sort_order: newOrder,
+            is_default: state.subjects.length === 0,
+          })
+          .select("id, slug, name, description, icon, color, sort_order, is_default, created_at")
+          .single();
+        if (error) throw error;
+        state.subjects.push(data);
+        setSyncStatus("synced");
+      } else {
+        state.subjects.push({
+          id: `local-${Date.now()}`,
+          slug: newSlug,
+          name,
+          description,
+          icon: state.modalIcon,
+          color: state.modalColor,
+          sort_order: newOrder,
+          is_default: state.subjects.length === 0,
+        });
+      }
+      persistSubjectsCache();
+      showToast(`Đã tạo môn "${name}"`);
+    }
+
+    closeSubjectModal();
+    renderHome();
+    if ($("view-subject").classList.contains("active")) {
+      renderSubjectView();
+    }
+  } catch (err) {
+    const er = $("subj-form-error");
+    er.textContent = err?.message || "Không lưu được môn học. Vui lòng thử lại.";
+    er.classList.remove("hidden");
+    setSyncStatus("offline");
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+async function deleteSubjectById(subjectId) {
+  if (state.subjects.length <= 1) {
+    showToast("Cần giữ lại ít nhất 1 môn học");
+    return;
+  }
+  const target = getSubjectById(subjectId);
+  if (!target) return;
+  const fallback = state.subjects.find((s) => s.id !== subjectId && s.is_default)
+    || state.subjects.find((s) => s.id !== subjectId);
+  const examsInSubj = getExamsForSubject(subjectId);
+  const msg = examsInSubj.length
+    ? `Xoá môn "${target.name}"? ${examsInSubj.length} đề trong môn này sẽ được chuyển về "${fallback.name}" (không mất đề).`
+    : `Xoá môn "${target.name}"?`;
+  if (!confirm(msg)) return;
+
+  try {
+    if (state.user && sb) {
+      setSyncStatus("syncing");
+      // Reassign exams in DB safely before deleting subject
+      if (examsInSubj.length) {
+        const rows = examsInSubj.map((m) => ({
+          user_id: state.user.id,
+          exam_id: m.id,
+          subject_id: fallback.id,
+          updated_at: new Date().toISOString(),
+        }));
+        const { error: uErr } = await sb
+          .from("user_exam_assignments")
+          .upsert(rows, { onConflict: "user_id,exam_id" });
+        if (uErr) throw uErr;
+      }
+      const { error: dErr } = await sb
+        .from("user_subjects")
+        .delete()
+        .eq("id", subjectId)
+        .eq("user_id", state.user.id);
+      if (dErr) throw dErr;
+      setSyncStatus("synced");
+    }
+
+    examsInSubj.forEach((m) => {
+      state.examAssignments[m.id] = fallback.id;
+    });
+    state.subjects = state.subjects.filter((s) => s.id !== subjectId);
+    if (target.is_default && state.subjects.length) {
+      state.subjects[0].is_default = true;
+    }
+    persistSubjectsCache();
+    closeSubjectModal();
+
+    if (state.currentSubjectId === subjectId) {
+      state.currentSubjectId = null;
+      renderHome();
+      showView("view-home");
+    } else {
+      renderHome();
+      if ($("view-subject").classList.contains("active")) renderSubjectView();
+    }
+    showToast(`Đã xoá môn "${target.name}"`);
+  } catch {
+    showToast("Không xoá được môn lúc này. Vui lòng thử lại.");
+    setSyncStatus("offline");
+  }
+}
+
+/* ---------- Modal: Assign Exams to Subject ---------- */
+function openAssignModal(subjectId) {
+  const subj = getSubjectById(subjectId);
+  if (!subj) return;
+  state.currentSubjectId = subjectId;
+  $("assign-modal-title").textContent = `Xếp đề vào "${subj.name}"`;
+
+  $("assign-list").innerHTML = state.manifest
     .map((m) => {
-      const attempts = hist.filter((h) => h.examId === m.id && !h.isRetryWrong);
-      const best = attempts.length
-        ? Math.max(...attempts.map((a) => Number(a.score) || 0)).toFixed(1) + " / 10"
-        : "Chưa làm";
-      const lastTs = hist.find((h) => h.examId === m.id)?.timestamp || null;
-      const lastStr = lastTs ? formatDateTime(lastTs) : "Chưa làm";
-      const prog = getProgress(m.id);
-      const answeredCount = prog ? Object.keys(prog.answers || {}).length : 0;
-      const hasProg = prog && answeredCount > 0;
-      const totalProg = prog?.indices?.length || m.soCau;
-
-      const warnBadge = m.soCauCanKiemTra > 0
-        ? `<span class="badge badge-warn">${m.soCauCanKiemTra} cần kiểm tra</span>`
-        : "";
-
-      const resumeHtml = hasProg
-        ? `<div class="resume-strip">Đang làm dở: ${answeredCount}/${totalProg} câu • Bấm để làm tiếp</div>`
-        : "";
-
+      const curSubjId = getExamSubjectId(m.id);
+      const curSubj = getSubjectById(curSubjId);
+      const checked = curSubjId === subjectId ? "checked" : "";
+      const whereTxt = curSubj ? `${curSubj.icon} ${curSubj.name}` : "Chưa xếp";
       return `
-        <button class="exam-card" type="button" role="listitem" data-exam-id="${escapeHtml(m.id)}">
-          <div class="exam-card-top">
-            <span class="exam-label-pill">${escapeHtml(m.nhan)}</span>
-            ${warnBadge}
+        <label class="assign-row">
+          <input type="checkbox" data-exam-id="${escapeHtml(m.id)}" ${checked} />
+          <div class="assign-row-body">
+            <div class="assign-row-title">${escapeHtml(m.nhan)} — ${escapeHtml(m.tieuDe)}</div>
+            <div class="assign-row-meta">${m.soCau} câu • Hiện thuộc: ${escapeHtml(whereTxt)}</div>
           </div>
-          <h2 class="exam-title">${escapeHtml(m.tieuDe)}</h2>
-          <p class="exam-subject">${escapeHtml(m.monHoc)}</p>
-          <div class="exam-meta-grid">
-            <div class="exam-meta-item">
-              <span class="mk">Số câu</span>
-              <span class="mv">${m.soCau} câu</span>
-            </div>
-            <div class="exam-meta-item">
-              <span class="mk">Điểm cao nhất</span>
-              <span class="mv">${escapeHtml(best)}</span>
-            </div>
-            <div class="exam-meta-item">
-              <span class="mk">Gần nhất</span>
-              <span class="mv">${escapeHtml(lastStr === "Chưa làm" ? "Chưa làm" : lastStr.split(" ")[0])}</span>
-            </div>
-          </div>
-          ${resumeHtml}
+        </label>
+      `;
+    })
+    .join("");
+
+  setBackdropVisible("assign-modal-backdrop", true);
+}
+
+function closeAssignModal() {
+  setBackdropVisible("assign-modal-backdrop", false);
+}
+
+async function saveAssignChanges() {
+  const subjectId = state.currentSubjectId;
+  const subj = getSubjectById(subjectId);
+  if (!subj) return;
+  const fallback = state.subjects.find((s) => s.id !== subjectId && s.is_default)
+    || state.subjects.find((s) => s.id !== subjectId)
+    || subj;
+
+  const updates = [];
+  $("assign-list").querySelectorAll("input[type='checkbox']").forEach((cb) => {
+    const examId = cb.dataset.examId;
+    const prevId = getExamSubjectId(examId);
+    if (cb.checked && prevId !== subjectId) {
+      updates.push({ examId, subjectId });
+    } else if (!cb.checked && prevId === subjectId && fallback.id !== subjectId) {
+      updates.push({ examId, subjectId: fallback.id });
+    }
+  });
+
+  if (!updates.length) {
+    closeAssignModal();
+    return;
+  }
+
+  const btn = $("btn-save-assign");
+  btn.disabled = true;
+  try {
+    if (state.user && sb) {
+      setSyncStatus("syncing");
+      const rows = updates.map((u) => ({
+        user_id: state.user.id,
+        exam_id: u.examId,
+        subject_id: u.subjectId,
+        updated_at: new Date().toISOString(),
+      }));
+      const { error } = await sb
+        .from("user_exam_assignments")
+        .upsert(rows, { onConflict: "user_id,exam_id" });
+      if (error) throw error;
+      setSyncStatus("synced");
+    }
+
+    updates.forEach((u) => {
+      state.examAssignments[u.examId] = u.subjectId;
+    });
+    persistSubjectsCache();
+    closeAssignModal();
+    renderSubjectView();
+    renderHome();
+    showToast(`Đã cập nhật ${updates.length} đề`);
+  } catch {
+    showToast("Không lưu được sắp xếp. Vui lòng thử lại.");
+    setSyncStatus("offline");
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+/* ---------- Modal: Quick Move Single Exam ---------- */
+function openMoveExamModal(examId) {
+  const m = state.manifest.find((x) => x.id === examId);
+  if (!m) return;
+  state.movingExamId = examId;
+  const curSubjId = getExamSubjectId(examId);
+  $("move-exam-title").textContent = `Chuyển môn: ${m.nhan}`;
+
+  $("move-subject-list").innerHTML = state.subjects
+    .map((s) => {
+      const isCur = s.id === curSubjId;
+      return `
+        <button class="move-row ${isCur ? "current" : ""}" type="button" data-target-subj="${escapeHtml(s.id)}">
+          <span class="move-row-left">
+            <span aria-hidden="true">${escapeHtml(s.icon)}</span>
+            <span>${escapeHtml(s.name)}</span>
+          </span>
+          <span>${isCur ? "Đang ở đây" : "Chọn"}</span>
         </button>
       `;
     })
     .join("");
 
-  grid.querySelectorAll(".exam-card").forEach((btn) => {
-    btn.addEventListener("click", () => startExam(btn.dataset.examId));
+  $("move-subject-list").querySelectorAll(".move-row").forEach((btn) => {
+    btn.addEventListener("click", () => moveExamToSubject(examId, btn.dataset.targetSubj));
   });
+
+  setBackdropVisible("move-exam-backdrop", true);
+}
+
+function closeMoveExamModal() {
+  setBackdropVisible("move-exam-backdrop", false);
+  state.movingExamId = null;
+}
+
+async function moveExamToSubject(examId, targetSubjId) {
+  const target = getSubjectById(targetSubjId);
+  if (!target) return;
+  if (getExamSubjectId(examId) === targetSubjId) {
+    closeMoveExamModal();
+    return;
+  }
+  try {
+    if (state.user && sb) {
+      setSyncStatus("syncing");
+      const { error } = await sb.from("user_exam_assignments").upsert(
+        {
+          user_id: state.user.id,
+          exam_id: examId,
+          subject_id: targetSubjId,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: "user_id,exam_id" },
+      );
+      if (error) throw error;
+      setSyncStatus("synced");
+    }
+    state.examAssignments[examId] = targetSubjId;
+    persistSubjectsCache();
+    closeMoveExamModal();
+    renderHome();
+    if ($("view-subject").classList.contains("active")) renderSubjectView();
+    showToast(`Đã chuyển sang "${target.name}"`);
+  } catch {
+    showToast("Không chuyển môn được. Vui lòng thử lại.");
+    setSyncStatus("offline");
+  }
 }
 
 /* ---------- Timer ---------- */
@@ -994,11 +1758,11 @@ function checkMultiCurrent() {
 /* ---------- Palette Sheet ---------- */
 function openPalette() {
   renderPalette();
-  $("palette-backdrop").classList.remove("hidden");
+  setBackdropVisible("palette-backdrop", true);
 }
 
 function closePalette() {
-  $("palette-backdrop").classList.add("hidden");
+  setBackdropVisible("palette-backdrop", false);
 }
 
 function renderPalette() {
@@ -1259,9 +2023,21 @@ function renderHistoryList(container, hist) {
     .join("");
 }
 
+/* ---------- Navigation Back Helper ---------- */
+function returnFromQuizOrResult() {
+  setActiveExam(null);
+  if (state.quizReturnView === "view-subject" && state.currentSubjectId && getSubjectById(state.currentSubjectId)) {
+    renderSubjectView();
+    showView("view-subject");
+  } else {
+    renderHome();
+    showView("view-home");
+  }
+}
+
 /* ---------- Events ---------- */
 function bindEvents() {
-  // Auth events
+  // Auth
   $("auth-tab-login").addEventListener("click", () => switchAuthTab("login"));
   $("auth-tab-signup").addEventListener("click", () => switchAuthTab("signup"));
   $("form-login").addEventListener("submit", handleLoginSubmit);
@@ -1278,8 +2054,9 @@ function bindEvents() {
     });
   });
 
-  // Home events
+  // Home
   $("search-input").addEventListener("input", renderHome);
+  $("btn-create-subject").addEventListener("click", () => openSubjectModal(null));
 
   $("btn-open-history").addEventListener("click", () => {
     renderHistoryList($("global-history-list"), getHistory());
@@ -1310,14 +2087,45 @@ function bindEvents() {
     showToast("Đã xoá lịch sử làm bài");
   });
 
-  // Quiz events
+  // Subject View
+  $("btn-subject-back").addEventListener("click", () => {
+    state.currentSubjectId = null;
+    renderHome();
+    showView("view-home");
+  });
+  $("btn-subject-edit").addEventListener("click", () => openSubjectModal(state.currentSubjectId));
+  $("btn-subject-assign").addEventListener("click", () => openAssignModal(state.currentSubjectId));
+  $("subject-search-input").addEventListener("input", renderSubjectView);
+
+  // Subject Modal
+  $("btn-close-subject-modal").addEventListener("click", closeSubjectModal);
+  $("subject-modal-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("subject-modal-backdrop")) closeSubjectModal();
+  });
+  $("form-subject").addEventListener("submit", handleSubjectFormSubmit);
+  $("btn-delete-subject-modal").addEventListener("click", () => {
+    if (state.editingSubjectId) deleteSubjectById(state.editingSubjectId);
+  });
+
+  // Assign Modal
+  $("btn-close-assign-modal").addEventListener("click", closeAssignModal);
+  $("assign-modal-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("assign-modal-backdrop")) closeAssignModal();
+  });
+  $("btn-save-assign").addEventListener("click", saveAssignChanges);
+
+  // Move Exam Modal
+  $("btn-close-move-modal").addEventListener("click", closeMoveExamModal);
+  $("move-exam-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("move-exam-backdrop")) closeMoveExamModal();
+  });
+
+  // Quiz
   $("btn-quiz-back").addEventListener("click", async () => {
     saveProgress();
     await flushProgressNow();
     stopTimer();
-    setActiveExam(null);
-    renderHome();
-    showView("view-home");
+    returnFromQuizOrResult();
   });
 
   $("btn-quiz-reset").addEventListener("click", async () => {
@@ -1409,20 +2217,23 @@ function bindEvents() {
     });
   });
 
-  const goHomeFromResult = () => {
+  $("btn-result-home").addEventListener("click", returnFromQuizOrResult);
+  $("btn-go-home").addEventListener("click", () => {
     setActiveExam(null);
+    state.currentSubjectId = null;
     renderHome();
     showView("view-home");
-  };
-  $("btn-result-home").addEventListener("click", goHomeFromResult);
-  $("btn-go-home").addEventListener("click", goHomeFromResult);
+  });
 
   document.addEventListener("keydown", (e) => {
-    if (!$("view-quiz").classList.contains("active")) return;
-    if (!$("palette-backdrop").classList.contains("hidden")) {
-      if (e.key === "Escape") closePalette();
-      return;
+    if (e.key === "Escape") {
+      if (!$("subject-modal-backdrop").classList.contains("hidden")) return closeSubjectModal();
+      if (!$("assign-modal-backdrop").classList.contains("hidden")) return closeAssignModal();
+      if (!$("move-exam-backdrop").classList.contains("hidden")) return closeMoveExamModal();
+      if (!$("palette-backdrop").classList.contains("hidden")) return closePalette();
     }
+    if (!$("view-quiz").classList.contains("active")) return;
+    if (!$("palette-backdrop").classList.contains("hidden")) return;
     if (e.key === "ArrowLeft") $("btn-prev").click();
     else if (e.key === "ArrowRight") $("btn-next").click();
   });
@@ -1440,7 +2251,6 @@ function bindEvents() {
 (async function init() {
   bindEvents();
 
-  // Check existing Supabase session first (remember-me auto-login)
   if (sb) {
     try {
       const { data } = await sb.auth.getSession();
@@ -1451,7 +2261,6 @@ function bindEvents() {
     } catch {}
   }
 
-  // Otherwise check if user chose Guest mode in this tab
   const wasGuest = (() => {
     try { return sessionStorage.getItem(GUEST_FLAG_KEY) === "1"; } catch { return false; }
   })();
@@ -1460,6 +2269,5 @@ function bindEvents() {
     return;
   }
 
-  // Default: show Đăng nhập / Đăng ký screen
   showAuthScreen();
 })();

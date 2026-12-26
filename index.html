@@ -19,7 +19,7 @@
           <div class="auth-brand">
             <div class="auth-logo" aria-hidden="true">💊</div>
             <h1 class="auth-title">Ôn Thi Trắc Nghiệm</h1>
-            <p class="auth-subtitle">Sinh lý bệnh – Miễn dịch • Lưu tiến độ riêng theo tài khoản</p>
+            <p class="auth-subtitle">Quản lý môn học &amp; lưu tiến độ riêng theo tài khoản</p>
           </div>
 
           <div id="auth-loading" class="auth-loading">
@@ -37,7 +37,6 @@
               </button>
             </div>
 
-            <!-- Form Đăng nhập -->
             <form id="form-login" class="auth-form" novalidate>
               <div class="field-group">
                 <label for="login-username">Tên đăng nhập</label>
@@ -63,7 +62,7 @@
                     autocomplete="current-password"
                     required
                   />
-                  <button class="pw-toggle" type="button" data-target="login-password" aria-label="Hiện mật khẩu">
+                  <button class="pw-toggle" type="button" data-target="login-password" aria-label="Hiện hoặc ẩn ký tự">
                     Hiện
                   </button>
                 </div>
@@ -81,7 +80,6 @@
               </button>
             </form>
 
-            <!-- Form Đăng ký -->
             <form id="form-signup" class="auth-form hidden" novalidate>
               <div class="field-group">
                 <label for="signup-display">Tên hiển thị</label>
@@ -121,7 +119,7 @@
                     autocomplete="new-password"
                     required
                   />
-                  <button class="pw-toggle" type="button" data-target="signup-password" aria-label="Hiện mật khẩu">
+                  <button class="pw-toggle" type="button" data-target="signup-password" aria-label="Hiện hoặc ẩn ký tự">
                     Hiện
                   </button>
                 </div>
@@ -137,7 +135,7 @@
                     autocomplete="new-password"
                     required
                   />
-                  <button class="pw-toggle" type="button" data-target="signup-password2" aria-label="Hiện mật khẩu">
+                  <button class="pw-toggle" type="button" data-target="signup-password2" aria-label="Hiện hoặc ẩn ký tự">
                     Hiện
                   </button>
                 </div>
@@ -168,8 +166,8 @@
       </div>
     </section>
 
-    <!-- ========== TRANG CHỦ ========== -->
-    <section id="view-home" class="view" aria-label="Danh sách đề thi">
+    <!-- ========== TRANG CHỦ: DANH SÁCH MÔN HỌC ========== -->
+    <section id="view-home" class="view" aria-label="Danh sách môn học">
       <header class="home-header">
         <div class="container">
           <div class="account-bar">
@@ -185,7 +183,7 @@
           <div class="home-topbar">
             <div>
               <h1 class="brand-title">Ôn Thi Trắc Nghiệm</h1>
-              <p class="brand-subtitle">Sinh lý bệnh – Miễn dịch • Chạy trên điện thoại &amp; máy tính</p>
+              <p class="brand-subtitle">Tự tạo &amp; sắp xếp môn học riêng của bạn</p>
             </div>
             <button id="btn-open-history" class="btn btn-outline-light" type="button">
               Lịch sử
@@ -194,12 +192,12 @@
 
           <div class="stats-row" id="home-stats">
             <div class="stat-chip">
-              <span class="stat-val" id="stat-total-exams">0</span>
-              <span class="stat-lbl">Đề thi</span>
+              <span class="stat-val" id="stat-total-subjects">0</span>
+              <span class="stat-lbl">Số môn</span>
             </div>
             <div class="stat-chip">
-              <span class="stat-val" id="stat-total-questions">0</span>
-              <span class="stat-lbl">Câu hỏi</span>
+              <span class="stat-val" id="stat-total-exams">0</span>
+              <span class="stat-lbl">Đề thi</span>
             </div>
             <div class="stat-chip">
               <span class="stat-val" id="stat-attempted">0</span>
@@ -210,17 +208,95 @@
       </header>
 
       <main class="container home-main">
-        <div class="search-bar">
-          <input
-            id="search-input"
-            type="search"
-            placeholder="Tìm đề (ví dụ: Đề 3, viêm, miễn dịch, thận...)"
-            autocomplete="off"
-          />
+        <div class="home-toolbar">
+          <div class="search-bar">
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Tìm môn học hoặc đề thi…"
+              autocomplete="off"
+            />
+          </div>
+          <button id="btn-create-subject" class="btn btn-primary btn-create-subject" type="button">
+            + Tạo môn mới
+          </button>
         </div>
 
         <div id="load-error" class="alert-box alert-warn hidden"></div>
-        <div id="exam-grid" class="exam-grid" role="list"></div>
+
+        <div class="section-label-row">
+          <h2 class="section-label">Các môn học của bạn</h2>
+          <span class="section-sub-hint">Chạm vào môn để xem đề</span>
+        </div>
+
+        <div id="subject-grid" class="subject-grid" role="list"></div>
+
+        <div id="search-exams-section" class="search-exams-section hidden">
+          <div class="section-label-row">
+            <h2 class="section-label">Đề thi khớp tìm kiếm</h2>
+          </div>
+          <div id="search-exam-grid" class="exam-grid" role="list"></div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ========== TRANG MÔN HỌC: DANH SÁCH ĐỀ TRONG MÔN ========== -->
+    <section id="view-subject" class="view" aria-label="Danh sách đề trong môn học">
+      <header class="subject-header" id="subject-header">
+        <div class="container subject-header-inner">
+          <button id="btn-subject-back" class="icon-btn icon-btn-light" type="button">
+            ← Các môn học
+          </button>
+          <div class="subject-header-actions">
+            <button id="btn-subject-assign" class="btn btn-outline-light btn-sm" type="button">
+              + Xếp đề
+            </button>
+            <button id="btn-subject-edit" class="btn btn-outline-light btn-sm" type="button">
+              Sửa
+            </button>
+          </div>
+        </div>
+
+        <div class="container subject-hero-body">
+          <div class="subject-hero-icon" id="subject-hero-icon" aria-hidden="true">🧬</div>
+          <div class="subject-hero-text">
+            <h1 id="subject-hero-name" class="subject-hero-name">Sinh lý bệnh - Miễn dịch</h1>
+            <p id="subject-hero-desc" class="subject-hero-desc"></p>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="stats-row stats-row-4">
+            <div class="stat-chip">
+              <span class="stat-val" id="subj-stat-exams">0</span>
+              <span class="stat-lbl">Số đề</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-val" id="subj-stat-qs">0</span>
+              <span class="stat-lbl">Câu hỏi</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-val" id="subj-stat-done">0/0</span>
+              <span class="stat-lbl">Đã làm</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-val" id="subj-stat-avg">—</span>
+              <span class="stat-lbl">Điểm TB</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="container home-main">
+        <div class="search-bar">
+          <input
+            id="subject-search-input"
+            type="search"
+            placeholder="Tìm đề trong môn này…"
+            autocomplete="off"
+          />
+        </div>
+        <div id="subject-exam-grid" class="exam-grid" role="list"></div>
       </main>
     </section>
 
@@ -228,8 +304,8 @@
     <section id="view-quiz" class="view" aria-label="Làm bài trắc nghiệm">
       <header class="quiz-header">
         <div class="container quiz-header-inner">
-          <button id="btn-quiz-back" class="icon-btn" type="button" aria-label="Về trang chủ">
-            ← Trang chủ
+          <button id="btn-quiz-back" class="icon-btn" type="button" aria-label="Quay lại">
+            ← Quay lại
           </button>
           <div class="quiz-title-wrap">
             <div id="quiz-exam-label" class="quiz-exam-label">Đề 1</div>
@@ -313,7 +389,7 @@
     <section id="view-result" class="view" aria-label="Kết quả làm bài">
       <header class="simple-header">
         <div class="container simple-header-inner">
-          <button id="btn-result-home" class="icon-btn" type="button">← Trang chủ</button>
+          <button id="btn-result-home" class="icon-btn" type="button">← Quay lại</button>
           <h2 class="simple-title">Kết quả</h2>
           <span class="header-spacer"></span>
         </div>
@@ -355,7 +431,7 @@
               Làm lại cả đề
             </button>
             <button id="btn-go-home" class="btn btn-secondary" type="button">
-              Về trang chủ
+              Về danh sách môn
             </button>
           </div>
         </div>
@@ -427,6 +503,91 @@
             Nộp bài &amp; Xem kết quả
           </button>
         </div>
+      </div>
+    </div>
+
+    <!-- ========== MODAL TẠO / SỬA MÔN HỌC ========== -->
+    <div id="subject-modal-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel" role="dialog" aria-modal="true" aria-label="Tạo hoặc sửa môn học">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3 id="subject-modal-title">Tạo môn học mới</h3>
+          <button id="btn-close-subject-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+
+        <form id="form-subject" class="modal-form" novalidate>
+          <div class="field-group">
+            <label for="subj-name-input">Tên môn học</label>
+            <input
+              id="subj-name-input"
+              type="text"
+              placeholder="Ví dụ: Miễn dịch học, Hoá sinh, Dược lý…"
+              maxlength="60"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="subj-desc-input">Mô tả ngắn (không bắt buộc)</label>
+            <input
+              id="subj-desc-input"
+              type="text"
+              placeholder="Ví dụ: Ôn thi giữa kỳ HK4"
+              maxlength="100"
+            />
+          </div>
+
+          <div class="field-group">
+            <label>Biểu tượng</label>
+            <div id="subj-icon-picker" class="icon-picker"></div>
+          </div>
+
+          <div class="field-group">
+            <label>Màu chủ đề</label>
+            <div id="subj-color-picker" class="color-picker"></div>
+          </div>
+
+          <div id="subj-form-error" class="alert-box alert-bad hidden" role="alert"></div>
+
+          <div class="modal-actions">
+            <button id="btn-delete-subject-modal" class="btn btn-danger-outline hidden" type="button">
+              Xoá môn
+            </button>
+            <button id="btn-save-subject" class="btn btn-primary" type="submit">
+              Lưu môn học
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ========== MODAL XẾP ĐỀ VÀO MÔN ========== -->
+    <div id="assign-modal-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel" role="dialog" aria-modal="true" aria-label="Xếp đề vào môn học">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3 id="assign-modal-title">Xếp đề vào môn</h3>
+          <button id="btn-close-assign-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+        <p class="modal-hint">Tích chọn các đề bạn muốn đưa vào môn này. Bỏ tích sẽ chuyển đề về môn mặc định.</p>
+        <div id="assign-list" class="assign-list"></div>
+        <div class="sheet-footer">
+          <button id="btn-save-assign" class="btn btn-primary btn-block" type="button">
+            Lưu sắp xếp
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== MODAL CHUYỂN MÔN NHANH CHO 1 ĐỀ ========== -->
+    <div id="move-exam-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel" role="dialog" aria-modal="true" aria-label="Chuyển đề sang môn khác">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3 id="move-exam-title">Chuyển môn cho đề</h3>
+          <button id="btn-close-move-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+        <div id="move-subject-list" class="move-list"></div>
       </div>
     </div>
 
