@@ -4,8 +4,8 @@
   "monHoc": "Sinh lý bệnh - Miễn dịch",
   "tieuDe": "Bài 4: Viêm cấp tính",
   "nguonFile": "Bài-4.pdf",
-  "soCauGoc": 58,
-  "soCauDaChuyen": 58,
+  "soCauGoc": 59,
+  "soCauDaChuyen": 59,
   "cauHoi": [
     {
       "soCau": 1,
@@ -333,7 +333,7 @@
     {
       "soCau": 12,
       "nhanGoc": "Phần 1 - Câu 13",
-      "noiDung": "Câu 13: Phát biểu nào không có trong quá trình điều hòa viêm?",
+      "noiDung": "Phát biểu nào không có trong quá trình điều hòa viêm?",
       "luaChon": [
         {
           "kyHieu": "A",
@@ -359,7 +359,7 @@
     {
       "soCau": 13,
       "nhanGoc": "Phần 1 - Câu 14",
-      "noiDung": "Câu 14: Hiện tượng nào không nằm trong viêm cấp?",
+      "noiDung": "Hiện tượng nào không nằm trong viêm cấp?",
       "luaChon": [
         {
           "kyHieu": "A",
@@ -389,7 +389,7 @@
     {
       "soCau": 14,
       "nhanGoc": "Phần 1 - Câu 15",
-      "noiDung": "Câu 15: Chọn phát biểu đúng?",
+      "noiDung": "Chọn phát biểu đúng?",
       "luaChon": [
         {
           "kyHieu": "A",
@@ -652,8 +652,18 @@
         },
         {
           "kyHieu": "D",
-          "noiDung": "Leucotrient không những có tác dụng như histamin mà còn là chất hóa hướng động Câu 5: Thuốc kháng viêm không steroid không có đặc điểm nào sau đây:"
-        },
+          "noiDung": "Leucotrient không những có tác dụng như histamin mà còn là chất hóa hướng động"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Thuốc kháng viêm không steroid không có đặc điểm nào sau đây:",
+      "luaChon": [
         {
           "kyHieu": "A",
           "noiDung": "Chỉ tác động lên bạch cầu trung tính"
@@ -671,13 +681,12 @@
           "noiDung": "Không loại trừ được tác nhân gây viêm"
         }
       ],
-      "dapAnDung": "cần kiểm tra",
+      "dapAnDung": "B",
       "giaiThich": "",
-      "canKiemTra": true,
-      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (B, C)"
+      "canKiemTra": false
     },
     {
-      "soCau": 24,
+      "soCau": 25,
       "nhanGoc": "Phần 2 - Câu 6",
       "noiDung": "Cho một số phát biểu về hiện tượng thực bào:\n1. Được mô tả bởi Metchnikoff\n2. Đại thực bào là tế bào xuất hiện đầu tiên tại ổ viêm\n3. Bạch cầu đa nhân trung tính không thể thực bào trong suốt quá trình viêm\n4. Hiện tượng sốt nhẹ giúp tối ưu hóa sự thực bào\n5. Đại thực bào mất khả năng thực bào khi ổ viêm bị nhiễm toan\nSố phát biểu sai là:",
       "luaChon": [
@@ -703,7 +712,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 25,
+      "soCau": 26,
       "nhanGoc": "Phần 2 - Câu 7",
       "noiDung": "Bạch cầu có thể thoát mạch là nhờ:",
       "luaChon": [
@@ -729,7 +738,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 26,
+      "soCau": 27,
       "nhanGoc": "Phần 2 - Câu 8",
       "noiDung": "Chọn phát biểu đúng:",
       "luaChon": [
@@ -755,7 +764,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 27,
+      "soCau": 28,
       "nhanGoc": "Phần 2 - Câu 9",
       "noiDung": "Chất nào sau đây không phải chất hóa hướng động",
       "luaChon": [
@@ -781,7 +790,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 28,
+      "soCau": 29,
       "nhanGoc": "Phần 2 - Câu 10",
       "noiDung": "Phát biểu nào sau đây sai khi nói về dịch viêm:",
       "luaChon": [
@@ -807,7 +816,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 29,
+      "soCau": 30,
       "nhanGoc": "Phần 2 - Câu 11",
       "noiDung": "Cho các phát biểu về tế bào mast:\n1. Có chứa các hạt ái kiềm tương tự như bạch cầu ái kiềm\n2. Khi bị kích thích sẽ phóng hạt để giải phóng các hóa chất trung gian như histamin, serotonin…\n3. Không chỉ có khả năng giải phóng các chất sẵn có mà còn có thể tổng hợp được prostagladin, leucotriene\n4. Trên bề mặt đa phần là các thụ thể FcεRII nên có ái lực cao với IgE\n5. Phần lớn tồn tại ở trong mô trong khi bạch cầu ái kiềm chủ yếu có ở trong máu.\nSố phát biểu sai là:",
       "luaChon": [
@@ -833,7 +842,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 30,
+      "soCau": 31,
       "nhanGoc": "Phần 2 - Câu 12",
       "noiDung": "Hiện tượng nào không có trong rối loạn vận mạch:",
       "luaChon": [
@@ -859,7 +868,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 31,
+      "soCau": 32,
       "nhanGoc": "Phần 2 - Câu 13",
       "noiDung": "Yếu tố nào sau đây ít ảnh hưởng đến quá trình hàn gắn vết thương sau viêm?",
       "luaChon": [
@@ -889,7 +898,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 32,
+      "soCau": 33,
       "nhanGoc": "Phần 2 - Câu 14",
       "noiDung": "Phát biểu nào sau đây là sai khi nói về viêm:",
       "luaChon": [
@@ -915,7 +924,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 33,
+      "soCau": 34,
       "nhanGoc": "Phần 2 - Câu 15",
       "noiDung": "Phù viêm có tác động tốt đối với viêm vì những lý do sau, ngoại trừ:",
       "luaChon": [
@@ -941,7 +950,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 34,
+      "soCau": 35,
       "nhanGoc": "Phần 2 - Câu 16",
       "noiDung": "Trong rối loạn vận mạch, nguyên nhân gây tình trạng ứ máu thường không phải do:",
       "luaChon": [
@@ -967,7 +976,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 35,
+      "soCau": 36,
       "nhanGoc": "Phần 2 - Câu 17",
       "noiDung": "Tế bào nào sau đây thường đóng vai trò chủ đạo trong thời gian đầu của phản ứng viêm:",
       "luaChon": [
@@ -993,7 +1002,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 36,
+      "soCau": 37,
       "nhanGoc": "Phần 2 - Câu 18",
       "noiDung": "Tình trạng 32, do các nguyên nhân sau đây, ngoại trừ:",
       "luaChon": [
@@ -1023,7 +1032,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 37,
+      "soCau": 38,
       "nhanGoc": "Phần 2 - Câu 19",
       "noiDung": "Các Prostagladin (PG) và các leucotriene (LT) đều có khả năng tăng tính thấm thành mạch mạnh, ngoại trừ:",
       "luaChon": [
@@ -1049,7 +1058,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 38,
+      "soCau": 39,
       "nhanGoc": "Phần 2 - Câu 20",
       "noiDung": "Corticoids không có tác dụng nào sau đây:",
       "luaChon": [
@@ -1075,7 +1084,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 39,
+      "soCau": 40,
       "nhanGoc": "Phần 3 - Câu 1",
       "noiDung": "Tác nhân nội sinh nào sau đây gây ra viêm:",
       "luaChon": [
@@ -1101,7 +1110,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 40,
+      "soCau": 41,
       "nhanGoc": "Phần 3 - Câu 2",
       "noiDung": "Biểu hiện không có ở phản ứng viêm:",
       "luaChon": [
@@ -1127,7 +1136,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 41,
+      "soCau": 42,
       "nhanGoc": "Phần 3 - Câu 3",
       "noiDung": "Nhận xét nào sau đây là đúng:",
       "luaChon": [
@@ -1153,7 +1162,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 42,
+      "soCau": 43,
       "nhanGoc": "Phần 3 - Câu 4",
       "noiDung": "Kết quả nào sau đây không xảy ra sau quá trình viêm cấp:",
       "luaChon": [
@@ -1179,7 +1188,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 43,
+      "soCau": 44,
       "nhanGoc": "Phần 3 - Câu 5",
       "noiDung": "Hệ thống nào sau đây không phải là hệ thống protein huyết tương:",
       "luaChon": [
@@ -1205,7 +1214,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 44,
+      "soCau": 45,
       "nhanGoc": "Phần 3 - Câu 6",
       "noiDung": "Khi tế bài mast được kích thích, hóa chất nào sau đây được phóng thích ngay tức khắc:",
       "luaChon": [
@@ -1231,7 +1240,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 45,
+      "soCau": 46,
       "nhanGoc": "Phần 3 - Câu 7",
       "noiDung": "Tác nhân nào dưới đây không thể hoạt hóa bổ thể:",
       "luaChon": [
@@ -1257,7 +1266,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 46,
+      "soCau": 47,
       "nhanGoc": "Phần 3 - Câu 8",
       "noiDung": "Thành phần bổ thể nào sau đây gây opsonin hóa:",
       "luaChon": [
@@ -1279,7 +1288,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 47,
+      "soCau": 48,
       "nhanGoc": "Phần 3 - Câu 9",
       "noiDung": "Vai trò nào trong đáp ứng viêm không thuộc hệ thống đông máu:",
       "luaChon": [
@@ -1305,7 +1314,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 48,
+      "soCau": 49,
       "nhanGoc": "Phần 3 - Câu 10",
       "noiDung": "Tác dụng nào sau đây không phải của chất trung gian:",
       "luaChon": [
@@ -1331,7 +1340,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 49,
+      "soCau": 50,
       "nhanGoc": "Phần 3 - Câu 11",
       "noiDung": "Dịch viêm hình thành chủ yếu do cơ chế nào sau đây:",
       "luaChon": [
@@ -1357,7 +1366,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 50,
+      "soCau": 51,
       "nhanGoc": "Phần 3 - Câu 12",
       "noiDung": "Nguyên nhân nào sau đây không phải của ứ trệ tuần hoàn:",
       "luaChon": [
@@ -1383,7 +1392,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 51,
+      "soCau": 52,
       "nhanGoc": "Phần 3 - Câu 13",
       "noiDung": "Rối loạn vận mạch trong viêm cấp nào sau đây là đúng:",
       "luaChon": [
@@ -1409,7 +1418,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 52,
+      "soCau": 53,
       "nhanGoc": "Phần 3 - Câu 14",
       "noiDung": "Bạch cầu hướng tới ổ viêm do các hóa chất nào sau đây, ngoại trừ:",
       "luaChon": [
@@ -1435,7 +1444,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 53,
+      "soCau": 54,
       "nhanGoc": "Phần 3 - Câu 15",
       "noiDung": "Hóa chất nào sau đây gây tiêu hủy đối tượng thực bào, ngoại trừ:",
       "luaChon": [
@@ -1461,7 +1470,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 54,
+      "soCau": 55,
       "nhanGoc": "Phần 3 - Câu 16",
       "noiDung": "Thành phần bổ thê nào sau đây được gọi là phản vệ tố:",
       "luaChon": [
@@ -1487,7 +1496,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 55,
+      "soCau": 56,
       "nhanGoc": "Phần 3 - Câu 17",
       "noiDung": "Trong quá trình rối loạn vận mạch, hiện tượng nào sau đây xảy ra sớm nhất:",
       "luaChon": [
@@ -1513,7 +1522,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 56,
+      "soCau": 57,
       "nhanGoc": "Phần 3 - Câu 18",
       "noiDung": "Trong quá trình rối loạn vận mạch, hiện tượng nào sau đây xảy ra muộn nhất:",
       "luaChon": [
@@ -1539,7 +1548,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 57,
+      "soCau": 58,
       "nhanGoc": "Phần 3 - Câu 19",
       "noiDung": "Môi trường thực bào tối ưu, ngoại trừ:",
       "luaChon": [
@@ -1565,7 +1574,7 @@
       "canKiemTra": false
     },
     {
-      "soCau": 58,
+      "soCau": 59,
       "nhanGoc": "Phần 3 - Câu 20",
       "noiDung": "Nhận xét nào sau đây là chính xác",
       "luaChon": [
