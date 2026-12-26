@@ -13,6 +13,19 @@ const USERNAME_RE = /^[a-z0-9_.-]{3,30}$/;
 const SUBJECT_ICONS = ["🧬", "💊", "🧪", "🦠", "🩺", "❤️", "🧠", "📚", "📝", "⭐"];
 const SUBJECT_COLORS = ["#0f766e", "#1d4ed8", "#4f46e5", "#be123c", "#b45309", "#047857"];
 
+const BUILTIN_SUBJECT_STYLES = {
+  "sinh-ly-benh-mien-dich": {
+    icon: "🧬",
+    color: "#0f766e",
+    description: "Các đề trắc nghiệm Sinh lý bệnh - Miễn dịch",
+  },
+  "ky-sinh-trung": {
+    icon: "🦠",
+    color: "#047857",
+    description: "Các đề trắc nghiệm Ký sinh trùng",
+  },
+};
+
 const SUPA_CFG = window.SUPABASE_CONFIG || {};
 const EMAIL_DOMAIN = SUPA_CFG.emailDomain || "users.thinhhocduoc.app";
 
@@ -307,25 +320,27 @@ function makeLocalDefaultSubjects() {
     const slug = slugifyVi(name);
     if (seen.has(slug)) return;
     seen.add(slug);
+    const style = BUILTIN_SUBJECT_STYLES[slug];
     list.push({
       id: `local-${slug}`,
       slug,
       name,
-      description: "Các đề trắc nghiệm mặc định",
-      icon: "🧬",
-      color: "#0f766e",
+      description: style?.description || "Các đề trắc nghiệm mặc định",
+      icon: style?.icon || SUBJECT_ICONS[list.length % SUBJECT_ICONS.length],
+      color: style?.color || SUBJECT_COLORS[list.length % SUBJECT_COLORS.length],
       sort_order: list.length,
       is_default: list.length === 0,
     });
   });
   if (!list.length) {
+    const defStyle = BUILTIN_SUBJECT_STYLES["sinh-ly-benh-mien-dich"];
     list.push({
       id: "local-default",
       slug: "sinh-ly-benh-mien-dich",
       name: "Sinh lý bệnh - Miễn dịch",
-      description: "",
-      icon: "🧬",
-      color: "#0f766e",
+      description: defStyle?.description || "",
+      icon: defStyle?.icon || "🧬",
+      color: defStyle?.color || "#0f766e",
       sort_order: 0,
       is_default: true,
     });
@@ -333,15 +348,39 @@ function makeLocalDefaultSubjects() {
   return list;
 }
 
+function findMissingBuiltinSubjects(existingSubjects, examAssignments) {
+  const existingSlugs = new Set((existingSubjects || []).map((s) => s.slug));
+  const assigns = examAssignments || {};
+  return makeLocalDefaultSubjects().filter((defSubj) => {
+    if (existingSlugs.has(defSubj.slug)) return false;
+    const matchingExams = state.manifest.filter(
+      (m) => slugifyVi(m.monHoc || "Sinh lý bệnh - Miễn dịch") === defSubj.slug,
+    );
+    // Only auto-seed if at least one exam of this built-in subject is not explicitly reassigned
+    return matchingExams.some((m) => !assigns[m.id]);
+  });
+}
+
 function loadGuestSubjects() {
+  state.examAssignments = readJSON(assignmentsKey(), {});
   const saved = readJSON(subjectsKey(), null);
   if (Array.isArray(saved) && saved.length) {
     state.subjects = saved;
+    const missing = findMissingBuiltinSubjects(state.subjects, state.examAssignments);
+    if (missing.length) {
+      missing.forEach((s, idx) => {
+        state.subjects.push({
+          ...s,
+          sort_order: state.subjects.length + idx,
+          is_default: false,
+        });
+      });
+      writeJSON(subjectsKey(), state.subjects);
+    }
   } else {
     state.subjects = makeLocalDefaultSubjects();
     writeJSON(subjectsKey(), state.subjects);
   }
-  state.examAssignments = readJSON(assignmentsKey(), {});
 }
 
 function persistSubjectsCache() {
@@ -376,7 +415,19 @@ async function loadUserCloudData(userId) {
       state.user.displayName = prof.display_name || prof.username;
     }
 
-    // 2. Subjects
+    // 2. Exam assignments (fetch first so auto-seeding respects explicit reassignments)
+    const { data: assignRows, error: assignErr } = await sb
+      .from("user_exam_assignments")
+      .select("exam_id, subject_id")
+      .eq("user_id", userId);
+
+    if (assignErr) throw assignErr;
+    state.examAssignments = {};
+    (assignRows || []).forEach((r) => {
+      if (r.subject_id) state.examAssignments[r.exam_id] = r.subject_id;
+    });
+
+    // 3. Subjects
     const { data: subjRows, error: subjErr } = await sb
       .from("user_subjects")
       .select("id, slug, name, description, icon, color, sort_order, is_default, created_at")
@@ -406,19 +457,32 @@ async function loadUserCloudData(userId) {
       state.subjects = inserted || [];
     } else {
       state.subjects = subjRows;
+      const missing = findMissingBuiltinSubjects(state.subjects, state.examAssignments);
+      if (missing.length > 0) {
+        const startOrder = state.subjects.reduce((mx, s) => Math.max(mx, Number(s.sort_order) || 0), -1) + 1;
+        const extraSeeds = missing.map((s, idx) => ({
+          user_id: userId,
+          slug: s.slug,
+          name: s.name,
+          description: s.description,
+          icon: s.icon,
+          color: s.color,
+          sort_order: startOrder + idx,
+          is_default: false,
+        }));
+        const { data: extraInserted, error: extraErr } = await sb
+          .from("user_subjects")
+          .upsert(extraSeeds, { onConflict: "user_id,slug" })
+          .select("id, slug, name, description, icon, color, sort_order, is_default, created_at");
+        if (extraErr) throw extraErr;
+        if (extraInserted && extraInserted.length) {
+          const existingIds = new Set(state.subjects.map((s) => s.id));
+          extraInserted.forEach((row) => {
+            if (!existingIds.has(row.id)) state.subjects.push(row);
+          });
+        }
+      }
     }
-
-    // 3. Exam assignments
-    const { data: assignRows, error: assignErr } = await sb
-      .from("user_exam_assignments")
-      .select("exam_id, subject_id")
-      .eq("user_id", userId);
-
-    if (assignErr) throw assignErr;
-    state.examAssignments = {};
-    (assignRows || []).forEach((r) => {
-      if (r.subject_id) state.examAssignments[r.exam_id] = r.subject_id;
-    });
     persistSubjectsCache();
 
     // 4. Progress
@@ -464,8 +528,18 @@ async function loadUserCloudData(userId) {
     writeJSON(historyKey(), state.cloudHistory);
     setSyncStatus("synced");
   } catch {
-    state.subjects = readJSON(subjectsKey(), null) || makeLocalDefaultSubjects();
     state.examAssignments = readJSON(assignmentsKey(), {});
+    state.subjects = readJSON(subjectsKey(), null) || makeLocalDefaultSubjects();
+    const missing = findMissingBuiltinSubjects(state.subjects, state.examAssignments);
+    if (missing.length) {
+      missing.forEach((s, idx) => {
+        state.subjects.push({
+          ...s,
+          sort_order: state.subjects.length + idx,
+          is_default: false,
+        });
+      });
+    }
     state.cloudHistory = readJSON(historyKey(), []);
     setSyncStatus("offline");
   }
