@@ -1,0 +1,1585 @@
+{
+  "id": "de16",
+  "nhan": "Đề 15",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Trình diện kháng nguyên (File Word)",
+  "nguonFile": "Trình-diện-kháng-nguyên.docx",
+  "soCauGoc": 60,
+  "soCauDaChuyen": 60,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "m-Aminobenzen chỉ có tính đăc hiệu kháng nguyên, khi đơn độc dưa vào cơ thể không tạo được đáp ứng miễn dịch. Còn khi gắn thêm albumin trứng vào thì tạo Ovalbumin có nhận được thêm khả năng đáp ứng của cơ thể. Vậy m-Aminobenzen ở đây có vai trò là :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Immunogen"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tolerogen"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Alllergen"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hapten"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Kháng thể chủ yếu của các kháng nguyên loại không phụ thuộc Thymus là gì? Chúng có đặc điểm là gì?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgM- Được gắn với masto bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgG- Là kháng thể duy nhất qua được nhau thai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgG- Là lớp kháng thể chiếm tỷ lệ thấp nhất trong 5 lớp kháng thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgM- Có trên B lymphocyte"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Chọn phát biểu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cả 3 loại tế bào TDKN đều thuộc loại KN ngoại bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cả 3 loại tế bào TDKN đều có cách thức trình diện qua MHC- lớp II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhiệm vụ của các dendritic cells là khởi phát phản ứng miễn dịch bằng cách kích hoạt các tế bào lympho T trinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả 3 loại tế bào TDKN đều có ở các loại tế bào của Mô liên kết"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Các phân tử MHC trình diện các đoạn………………….. để tế bào lympho T đặc hiện nhận diện.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Peptide"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Polysaccarid"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lipid"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Trình diện kháng nguyên qua MHC thì quá trình thoái biến các Protein thành các mảnh peptide kích thước của ai dài hơn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "KN nội sinh dài hơn, là 13-14 aa"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "KN ngoại sinh dài hơn , là 9 aa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "KN ngoại sinh dài hơn, là 13-14 aa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "KN nội sinh dài hơn, là 9 aa"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Trình diện KN qua MHC-II, tại khoang phagolysosome có môi trường ntn để chuỗi bất biến Li tách ra?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Base"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Acid"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trung tính"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Tế bào biểu lộ lớp MHC ở cả 2 con đường trình diện kháng nguyên qua MHC-I và MHC-II là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TB tua gai"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "ĐTB có nhân"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TB nội mô"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả loại tế bào kể trên"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Đặc điểm đáp ứng miễn dịch đối với kháng ngyên phụ thuộc Thymus là có sự chuyển lớp kháng thể. Vậy sự chuyển lớp kháng thể này xảy ra ở",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chuỗi nặng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chuỗi nhẹ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cả 2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cái nào cũng ok"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Chọn phát biểu không đúng về sự kết hợp Đặc hiệu KN-KT:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "KT chỉ kết hợp đặc hiệu với KN tạo ra nó"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Một KT nhất định có thể kết hợp với một hay nhiều epitop có cấu trúc không gian tương tự"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Một epitop có thể kết hợp với một hay nhiều vị trí kết hợp KN của các phân tử KT khác nhau"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Một epitop chỉ có thể kết hợp với một duy nhất 1 trí kết hợp KN của 1 phân tử KT"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Kháng nguyên hoàn chỉnh phải có đủ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tính kháng nguyên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tính đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tính kháng nguyên + tính đặc hiệu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tính kháng nguyên + khả năng đáp ứng của cở thể + tính đặc hiệu KN"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Tế bào trình APC nào có thể bắt giữ KN virus?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "ĐTB"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TB tua gai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TB lympho B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A+B"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "B+C"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Dị ứng nguyên có ở biểu mô thường được bắt giữ bởi APC nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "ĐTB"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TB tua gai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TB B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Kết cấu phức hợp của MHC nào chỉ được tạo thành từ domen alpha",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC-I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MHC-II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MHC-III"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Ở lớp biểu mô có sự hiện tiện của loại tế bào trình diện kháng nguyên nào nhiều nhất?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "ĐTB"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TB dendritic"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TB B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều có"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Giá của KN là gì",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là tổng số epitop có trên bề mặt KN"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là tổng số loại epitop có trên bề mặt KN"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Là số lượng tối đa các epitop có khả năng kết hợp cùng 1 lúc với KT tương ứng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Là tổng số loại epitop cùng kết hợp với KT , thay đổi tùy thời điểm"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "MHC trong hình là?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC-I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MHC-II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cả 2 đều đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false,
+      "hinhAnh": "assets/images/de6_p3_cau16.png"
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "MHC trong trường hợp này là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC-I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MHC-II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cả 2 đều đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false,
+      "hinhAnh": "assets/images/de6_p3_cau17.png"
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Khi 1 KN được thoái giáng trong bào tương bởi phức hợp men tiêu đạm proteasomes thì trước đó KN đc trình diện bởi",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "HLA-I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HLA-II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "HLA-III"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Khi kháng nguyên nội bào được trình diện cho Tc CD8+ bởi MHC-I thì Tc này se tiết ra",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Perforins"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Granzymes"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cả 2 đều đúng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả 2 đều sai"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Để có thể giết tế bào đích, Tc CD8+ có thể làm gì sau khi được MHC-I trình diện KN?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tiết perforin gây lý giải TB nhiễm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kết hợp Fas với Fas Ligand để tạo tín hiệu cho quá trình apoptosis"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kết hợp CD28 với CD 28 Ligand để tạo tín hiệu cho quá trình apoptosis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tiết granulysin có khoang chống vi trùng."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A+B +D đúng"
+        },
+        {
+          "kyHieu": "F",
+          "noiDung": "A+C +D đúng"
+        },
+        {
+          "kyHieu": "G",
+          "noiDung": "B+C +D đúng"
+        },
+        {
+          "kyHieu": "H",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Định nghĩa nào sau đây của hapten là đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chỉ có tính đặt hiệu kháng nguyên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chỉ có tính sinh miễn dịch của kháng nguyên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có cả tính sinh miễn dịch và tính đặt hiệu kháng nguyên"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không có cả tính đặt hiệu kháng nguyên và tính sinh miễn dịch của kháng nguyên."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Kháng nguyên muốn tạo đáp ứng miễn dịch mạnh nhất cần thiết phải có tế bào nào:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào Th"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tế bào Tc"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Kháng nguyên vào cơ thể theo con đường nào thì sẻ tạo ra đáp ứng MD thấp hơn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tiêm dưới da"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiêm bắp"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiêm trong da"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tiêm tĩnh mạch"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Tế bào nào sẻ bắt giữ peptides , kháng nguyên virus , dị ứng nguyên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào tua gai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào B"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Tại đâu vi khuẩn được phân tách thành các mẫu peptides kháng nguyên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phagosome"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "lysosome"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phagolysosome"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bộ máy golgi"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Đối với kháng nguyên nội bào điều nào sau đây đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sẻ được đại thực bào bắt giử và trình diện cho tế bào TCD4+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sẻ được đại thực bào bắt giữ và được thoái giáng trong phaglysosome"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sẻ được tế bào tua bắt giữ và thoái giáng trong bào tương nhờ men tiêu đạm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sẻ được đại thực bào bắt giử và trình diện cho TCD8+"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "APC: ĐTB, DC, tb B chỉ có DC bắt giữa KN nội bào. Cả 3 đều bắt giữ KN ngoại bào",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Quá trình trình diện kháng nguyên nội bào có ý nào sau đây không đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trình diện trên nhóm phù hợp mô lớp II"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Epitop sẻ gắn với Phức hợp phù hợp mô ở lưới nội chất"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Được giáng phân bởi proteasomes ở tế bào chất"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phức hợp nhóm phù hợp mô + epitop sẻ được trình diện trên bề mặt tế bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Quá trình trình diện kháng nguyên ngoại bào có ý nào sau đây không đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC lớp II sẻ tách chuỗi Li để kết hợp với đoạn peptides KN"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá trình gắn kết peptides KN với MHC lớp II xảy ra ở bề mặt tế bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MHC lớp II duy chuyển đến bộ máy golgi trước khi đến Phagolysosmes"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Toàn bộ phức hợp MHC lớp II + Peptides KN sẻ đucợ trình diện trên bề mặt tế bào"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Ý nào sao đây không đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Virus , vi khuẩn chết , kháng nguyên hòa tan ….chỉ được thực bào vào các bọng phagosome"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào TCD8+ chỉ nhận điện nhóm phù hợp mô lớp I của APC"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MHC lớp ở lưới nội bào luôn liên kết với một chuỗi bất biến Li"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào T không thể phản ứng với kháng nguyên tự do"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Ý nào sau đây không đúng khi nói về tế bào đuôi gai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có 2 loại tế bào đuôi gai"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào đuôi gai chiếm phần lớn là tế bào đuôi gai cổ điển"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào đuôi gai củng là nguồn chủ yếu của INF-type I chống virus"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào đuôi gai cổ điển chủ yếu nằm ở máu."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Có bao nhiêu nhận định đúng sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào tua gai có vai trò quan trọng trong quá trình khởi phát đáp ứng miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào có khả năng bắt giử kháng nguyên hòa tan , độc tố , virus"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hapten là chất mà chỉ có tính sinh miễn dịch mà không có tính đặt hiệu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả các tế bào trong MDBS đều có thể là APC"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Ý nào sau đây không phải là các dạng của kháng nguyên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chất sinh miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hapten"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dị ứng nguyên"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chất sinh viêm"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Ý nào sau đây không đúng khi nói đến trình diện chéo:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xảy ra khi việc khơi động đáp ứng Tc gập khó khăn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Luôn xảy ra khi tế bào nhiễm vius hoặt tế bào ung thư"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào phải được bắt giữ bởi APC"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào APC trình diện chéo củng có thể trình diện cho MHC lớp I và II"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Trong quá trình trình diện kháng nguyên , Phức hợp phù hợp mô nào có sự glycosul hóa chuổi anpha:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Class I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Class II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cả hai"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không có phức hợp nào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Trình diện kháng nguyên ử nhóm phù hợp mô nào sẻ gây ra sự giải phóng perforin từ plympho T:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Class I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Class II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cả hai"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không phức hợp nào cả"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Ý nào sau đây nói về phân tử TAP trong quá trình trình diện nhóm phù hợp mô là không đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là phân tử trên màng bộ máy golgi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giúp epitop của kháng nguyên đến được với nhóm phù hợp mô trong lưới nội bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Xuất hiện trong quá trình trình diện phức hợp phù hợp mô lớp II"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Liên kết với MHC I bằng cầu nối Tapasin"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Ý nào đúng sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC locus nằm trên nhiễm sắc thể số 16"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Virus xâm nhập vào tế bào chất chỉ có cách duy nhất tận diệt nó là giết cả tế bào đó"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "KN nội sinh được thoái giáng trong tế bào chất bằng lyzosome"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào T không thể nhận ra các ion kim loại theo cách này"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Ý nào đúng sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC class II có mặt ở tất cả các tế bào có nhân"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Con đường trình diện kháng nguyên không phụ thuộc vào nguồn gốc của kháng nguyên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cấu trúc MHC ở các cá thể khác nhau trong cùng loài khác nhau"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Môi trường trong phagolysosome không có ảnh hưởng gì đến sự găn kết của MHC và mảnh kháng nguyên ngoại sinh"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Ý nào sau đây sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cùng một kháng nguyên nhưng vào các cá thể khác nhau sẻ gây ra các đáp ứng miễn dịch khác nhau"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng nguyên có cấu trúc càng phức tạp thì gây ra ĐƯMD càng mạnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào B hay T chỉ nhận diện một phần nhỏ trong cấu trúc kháng nguyên"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Một kháng nguyên chỉ gồm 1 epitop"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Ý nào sâu đây nói về APCs là đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là tất cả các tế bào có MHC"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các tế bào thuộc miễn dịch bẩm sinh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khi gập các ci sinh vật thi APC sẻ đáp ứng lại bằng cách tiết ra các lysozym"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "APC có khi có cả MHC I và MHC lớp II."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Loại tế bào nào sau đây là tế bào trình diện kháng nguyên chuyên nghiệp",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào tua gai"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đại thực bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "MHC lớp I có trên loại tế bào nào sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào nội mô"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào bạch cầu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "MHC lớp II có thể được tạo ra trên các loại tế bào khác ngoài DCs, tế bào B, ĐTB nhờ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IFN-γ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TNF"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL12"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Tỉ lệ anh chị em ruột có biểu hiện phân tử MHC giống nhau là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1/2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1/8"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "1/3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "1/4"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Tính đa hình của gene MHC KHÔNG có ý nghĩa tự nhiên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đảm bảo quần thể có thể chống lại sự đa dạng của kháng nguyên vi sinh vật"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tạo sự đa dạng về kiểu gen trong quần thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chống lại kháng nguyên lạ hay đột biến mới"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đào thải mảnh ghép lạ"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Lympho T nhận diện chủ yếu kháng nguyên protein:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Do lympho T không nhận diện được kháng nguyên loại khác"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Do peptides có đặc tính và cấu trúc phù hợp để gắn với phân tử MHC"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vì kháng nguyên protein có ái lực cao hơn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vì cấu tạo nhiệm vụ của tế bào T chỉ là nhận diện kháng nguyên protein"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "(1) 1 phân tử MHC có thể trình diện nhiều peptide một lúc và (2) Mỗi phân tử MHC có khả năng trình diện nhiều loại peptide",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "(1) đúng, (2) sai"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "(1) sai, (2) sai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "(1) sai, (2) đúng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "(1) đúng, (2) đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Nguồn gốc kháng nguyên trình diện trên MHC lớp I là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Protein được hình thành trong Phagosome"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Protein hình thành trong endosome/lysosome"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Protein có nguồn gốc ngoại bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Protein hình thành trong phagolysosome"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Tế bào tua gai trình diện kháng nguyên cho",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Naïve T lymphocyte"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào T hiệu quả"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đại thực bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "Hapten đơn độc không phải kháng nguyên hoàn chỉnh vì:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Không có tính sinh miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không có tính đặc hiệu kháng nguyên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không có cấu trúc protein"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không gắn được với kháng thể tương ứng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Ý nghĩa của chuỗi bất biến Li:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ngăn cản sự liên kết của peptide với rãnh trình diện kháng nguyên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Để tế bào T nhận diện dễ hơn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng biểu lộ phân tử MHC"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gắn peptide vào phân tử MHC"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Đại thực bào trình diện kháng nguyên cho:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "T CD4+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "T CD8+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "T reg"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tc"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Tế bào nào bắt giữ và trình diện kháng nguyên vi sinh vật xâm nhập qua hàng rào biểu mô:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "DCs"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Khi kháng nguyên xâm nhập qua da, chúng được tập hợp lại tại đâu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lách"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tuyến ức"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hạch bạch huyết"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mô liên kết"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Đại thực bào trình diện kháng nguyên cho lympho T để:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kích thích viêm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sản xuẩ kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khởi phát apoptosis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Khởi đầu phản ứng miễn dịch"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Rãnh trình diện kháng nguyên của HLA lớp I nằm ở",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giữa domain α1 và α2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giữa domain α1 và β1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giữa domain α1 và β2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giữa domain β1 và β2"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Trình diện chéo:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hỗ trợ trình diện kháng nguyên của những tế bào không có khả năng trình diện kháng nguyên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chỉ trình diện cho tế bào T CD8+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chỉ có tế bào tua gai có khả năng này"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trình diện kháng nguyên ngoại bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Nguyên nhân nào sau đây của việc tập trung kháng nguyên tại các cơ quan lympho ngoại biên là KHÔNG đúng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vì số lượng lympho T đặc hiệu cho 1 kháng nguyên là không lớn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giúp tế bào T dễ nhận diện kháng nguyên đặc hiệu hơn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vì số lượng kháng nguyên phải lớn mới kích hoạt được lympho T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vì lympho T cần phải đáp ứng nhanh chóng với kháng nguyên để bảo vệ cơ thể"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Đặc điểm nào sau đây KHÔNG phải của peptide gắn với MHC:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Được tạo ra qua quá trình xử lí kháng nguyên trong APCs"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Liên kết đặc hiệu với kháng nguyên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ái lực với MHC không cao"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mỗi lần MHC chỉ trình diện một peptide"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Thành phần nào sau đây không thuộc phức hợp peptide – MHC II",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chuỗi α"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chuỗi β"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Peptide"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "β2-microglobulin"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

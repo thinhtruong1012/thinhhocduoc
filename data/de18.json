@@ -1,0 +1,1568 @@
+{
+  "id": "de18",
+  "nhan": "Đề 17",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Quá mẫn cảm (File Word)",
+  "nguonFile": "Quá-mẫn-cảm.docx",
+  "soCauGoc": 60,
+  "soCauDaChuyen": 60,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Số phát biểu ĐÚNG nói về biểu hiện lâm sàng có thể có ở phản ứng dị ứng?\n[1] Sưng mí mắt và miệng nhưng không đỏ.\n[2] Nổi mày đay là do phù mạch.\n[3] Co thắt cơ Reisessen gây ra hen phế quản.\n[4] Ói,tiêuchảy",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Giai đoạn được gọi là quá mẫn cảm trong phản ứng dị ứng với Penicillin?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Khi Th2 và Tfh hỗ trợ lympho B biệt hóa thành tương bào để sản xuất ra kháng thể IgE."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Khi IgE gắn vào FcεRI trên tế bào mast."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khi dị ứng nguyên tiếp xúc lần hai với tế bào mast."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Khi tế bào mast phóng các hoạt chất trung gian kháng thể."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Số phát biểu ĐÚNG là\n[1] Sự hình thành viêm trong quá mẫn tức khắc xảy ra trong pha thì muộn.\n[2] Sự tổn thương mô trong phản ứng dị ứng do 1 số thuốc là do các dẫn xuất của phospholipid màng. ??\n[3] Hiện tượng nổi mày đay khi ăn hải sản ở 1 số bệnh nhân,đây là hình thái học của phản ứng quá mẫn tức khắc.\n[4] Khi tế bào mast tiếp xúc lần hai với dị ứng nguyên,sau khi hình thành liên kết chéo chúng sẽ giải phóng các hóa chất trung gian;trong đó có C5a yếu tố hóa hướng động thu hút bạch cầu hạt.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Chọn phát biểu SAI",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sự xuất hiện của bạch cầu ái toan là 1 yếu tố quan trọng để xác định được type quá mẫn."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Amine hoạt mạch là hóa chất trung gian có tác dụng co mạch và co thắt cơ trơn mạch máu trong phản dãn mạch ứng quá mẫn tức khắc."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sau khi tiêm vaccine cho bệnh nhân,nếu thấy bệnh nhân co giật,da lạnh,tái nhợt có thể nhận định bệnh nhân đã có biểu hiện lâm sàng của phản ứng quá mẫn tức khắc."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trong phản ứng dị ứng do thức ăn có sự tăng nhu động ruột."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Các yếu tố có thể nhận định bệnh nhân đang có phản ứng quá mẫn tức khắc,NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh nhân đột ngột hạ huyết áp kèm theo khó thở."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Số lượng bạch cầu ái toan tăng trong quá trình viêm."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh nhân hen suyễn."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh nhân cường giáp."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Số phát biểu ĐÚNG\n[1] Yếu tố gây ra bất tương dồng nhóm máu ở mẹ Rh(-) và bào thai Rh(+) ở lần mang thai thứ hai biết lần trước mẹ mang thai cũng là bào thai Rh(-);vì là do kháng nguyên Rheus có bản chất phụ thuộc tuyến ức.\n[2] Cơ chế tổn thương ở phản ứng quá mẫn gây độc phụ thuộc kháng thể có thể không gây tổn thương mô.\n[3] Bạch cầu hạt trung tính trong quá mẫn type 2 gây tổn thương mô là do tiết ra gốc neutrophil oxyd tự do.\n[4] Trong phản ứng viêm của quá mẫn type 2 sự thu hút bạch cầu là do các cytokin như NCF được tiết ra.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Các biểu hiện lâm sàng của quá mẫn type 2 không gây tổn thương mô,NGOẠI TRỪ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm thận hậu nhiễm Streptococci."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cường giáp."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bại liệt."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhược cơ."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Đặc điểm nào sau đây là ĐÚNG đối quá quá mẫn type 2?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hiện tượng thu hút bạch cầu hạt của phản ứng quá mẫn tức khắc và gây độc phụ thuộc kháng thể cùng do cytokin tiết ra."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các tế bào bạch cầu trung tính được hoạt hóa nhờ vào Fc của kháng thể hòa tan. ??"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hóa bổ thể chủ yếu theo con đường cổ điền để gây ra hiện tượng viêm."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh bướu cổ mắt lồi là biểu hiện của cơ chế tổn thương mô của quá mẫn type 2."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Biểu hiện lâm sàng có thể gặp ở quá mẫn type 3,NGOẠI TRỪ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phản ứng Arthus."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Viêm động mạch nút."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm khớp dạng thấp."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm cầu thận hậu nhiễm Streptococci."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Phản ứng thì muộn của dị ứng thường có tẩm nhuận,NGOẠI TRỪ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu trung tính."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào T."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu ái toan."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào NK."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Đặc điểm khác nhau trong phản ứng viêm trong quá mẫn type 4 và 3,NGOẠI TRỪ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu hạt trung tính ở quá mẫn type 4 có tiết gốc neutrophil oxyd tự do."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các yếu tố thu hút bạch cầu hạt."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có tiết ra cytokine."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có sự tham gia của Th1,Th17."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Số câu nhận định ĐÚNG là\n[1] Các phản ứng miễn dịch gây ra tổn thương mô được gọi là phản ứng quá mẫn cảm.\n[2] Các phản ứng quá mẫn cảm sẽ gây tổn thương mô.\n[3] Bệnh lý Lupus ban đỏ hệ thống theo cơ chế bệnh sinh được xác định là phản ứng quá mẫn type 3.\n[4] Đái tháo đường phụ thuộc vào insulin là phản ứng quá mẫn do tế bào T.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Hội chứng sock nhiễm khuẩn là 1 loại phản ứng quá mẫn có hiện tượng đáp ứng viêm như thế nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Do các cytokin tiết ra từ masto bào gây viêm cục bộ."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Do các hệ thống bổ thể hoạt hóa bạch cầu trung tính tiết ra neutrophil oxyd tự do gây viêm cục bộ."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Do các hệ thống bổ thể hoạt hóa bạch cầu trung tính tiết ra neutrophil oxyd tự do gây viêm toàn thân."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Do cytokin được tiết ra gây viêm toàn thân."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Cơ chế tổn thương trong quá mẫn type 2 gồm các cơ chế,NGOẠI TRỪ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào đích sẽ bị thực bào khi có kháng thể IgM hoặc IgG gắn lên."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa bạch cầu trung tính bằng cách tiết ra cytokine gây viêm tổn thương mô."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu trung tính gắn vào thụ thể Fc sẽ gây viêm."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cản trở chức năng của tế bào đích khi gắn lên các phân tử và thụ thể."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Số phát biểu ĐÚNG nói về xơ cứng rải rác?\n[1] Có sự hủy myelin ở hệ thần kinh ngoại biên.\n[2] Làm rối loạn cảm giác. [3] Thuộc quá mẫn type 2. [4] Có cơ chế tổn thương mô nhờ vào hệ thống bổ thể được hoạt hóa theo con đường cổ điển.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Số phát biểu ĐÚNG\n[1] Sưng đỏ môi khi ăn hải sản ở một số bệnh nhân là do phù mạch khoảng 24-48h sẽ giảm.\n[2] Ngộ độc thường xuân là do quá mẫn tức khắc.\n[3] Trong quá mẫn type 4 có sự tham gia của Th1 sản xuất ra IFN- gây ra viêm.\n[4] Dựa vào cơ chế tổn thương mô để chia ra các type của quá mẫn. ??",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3. D. 4."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Các hình thái nào sau đây là của phản ứng quá mẫn tức khắc?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sưng mí mắt,đỏ."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nổi mày đay."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ứ trệ tuần hoàn."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Chọn phát biểu ĐÚNG nhất",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đáp ứng viêm xảy ra trong quá mẫn type 3 là hệ thống bổ thể hoạt hóa theo con đường cổ điển."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tổn thương mô trong pahnr ứng quá mẫn type 2 là do thiếu tưới máu. → type 3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các dấu hiệu quan trọng của sốc phản vệ là đổ mồ hôi,khó thở,tim loạn nhịp."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm mũi dị ứng mãn tính là biểu hiện lâm sàng của quá mẫn type 4."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Đặc điểm giống nhau trong phản ứng viêm của quá mẫn type 4 và 3 là?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Yếu tố thu hút bạch cầu."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cách bạch cầu hạt gây tổn thương mô."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các Th1,Th17 tham gia."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đều hoạt hóa bổ thể theo con đường cổ điển."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Kháng nguyên đặc hiệu cho viêm động mạch nút trong phản ứng quá mẫn type 3?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "HBsAg."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nucleoproteins."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhiều loại kháng nguyên protein."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "DNA."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Phản ứng thì muộn trong quá mẫn type I xảy ra sau",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2 – 24 giờ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1 – 12 giờ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "1 – 24 giờ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "2 – 20 giờ"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "IgE được sản xuất ra trong phản ứng với dị ứng nguyên gắn với thụ thể Fc đặc hiệu cho chuỗi nặng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "α"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "γ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ɛ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "δ"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "Loại tế bào nào sau đây không liên quan đến quá mẫn type 1",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mast cell"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Neutrophils"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Basophil"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Keratinocyte"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Hóa chất trung gian gây quán mẫn muộn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Leukotrienes"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cytokines"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Prostaglandins"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Histamine"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Sự tăng tiết chất nhày trong dị ứng KHÔNG gây ra bởi",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Histamine"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-13"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B & C"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Phản ứng phản vệ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là phản ứng cục bộ tại một phần cơ thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đặc trưng bởi phù trên nhiều mô"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có hiện tượng hạ huyết áp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hoàn toàn không liên quan đến di truyền"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "Tác dụng nào sau đây KHÔNG phải tác dụng chính của epinephrine trong điều trị sốc phản vệ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ngăn co thắt cơ trơn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng cung lượng tim"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Co thắt mạch máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm tiết nhày"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Các phức hợp miễn dịch thường lắng đọng ở",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mạch máu đi qua nơi có áp lực lọc huyết tương cao"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cầu thận"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khớp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Chọn câu ĐÚNG",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh lý gây ra do trung gian kháng thể chủ yếu là bệnh tự miễn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể kháng liên cầu có thể gây ra quá mẫn type III"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh nhân mắc bệnh nhiễm khuẩn mạn dễ bị mắc các bệnh gây ra bởi lắng đọng phức hợp miễn dịch hơn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "Các cơ chế tổn thương mô qua trung gian kháng thể nào sau đây là SAI",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phức hợp miễn dịch lắng đọng thu hút bạch cầu gây viêm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Osonin hóa và thực bào hồng cầu, tiểu cầu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgM hoạt hóa hệ thống bổ thể theo con đường tắt cổ điển"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Kháng thể gắn vào thụ thể hormone ngăn cản thực hiện chức năng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Bệnh lý KHÔNG liên quan đến phức hợp miễn dịch",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm cầu thận hậu nhiễm strepto"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lupus ban đỏ hệ thống"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phản ứng Arthus"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh Crohn’s"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Liệu pháp chính trong điều trị các bệnh gây ra qua trung gian kháng thể",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kháng viêm và giảm thiểu hậu quả của chúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ngăn cản sự tạo thành tự kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiêm các kháng thể từ người lành"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thay đổi huyết áp để thay đổi sự tuần hoàn của kháng thể và phức hợp miễn dịch trong máu"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Phản ứng quá mẫn muộn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xảy ra sau 12 – 48 h"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Điển hình cho phản ứng qua trung gian tế bào T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dùng để xác định 1 người đã tiếp xúc và phản ứng với kháng nguyên chưa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B & C"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Cơ chế của quá mẫn type IV gây tổn thương da",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phản ứng viêm gây ra bởi cytokine do T CD4+ tiết ra"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giết tế bào đích bởi CTLs"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào T đặc hiệu cho tự kháng nguyên gây đáp ứng tự miễn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Chọn câu SAI",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá mẫn type I, II, III đều có liên quan đến kháng thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá mẫn type IV có phản ứng tăng dần theo thời gian"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá mẫn type III liên quan đến việc lắng đọng các phức hợp miễn dịch ở mô"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phản ứng quá mẫn liên qua đến bất thường trong đáp ứng với kháng nguyên lạ hoặc đáp ứng tự miễn chống lại tự kháng nguyên"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Bệnh lý KHÔNG liên quan đến quá mẫn type IV",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xơ cứng rải rác"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá mẫn tiếp xúc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm gan virus"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm động mạch nút"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Cơ chế hiệu quả của bệnh lý qua trung gian kháng thể",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Khởi phát viêm tại nơi lắng đọng phức hượp miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ngăn cản chức năng bình thường của tế bào (dẫn truyền tín hiệu hormone)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Opsonin hóa tế bào cho thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Sốc phản vệ chủ yếu gây tử vong nhanh do",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phù ở các mô liên kết lỏng lẻo"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hạ huyết áp"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăc nghẽn đường thở gây thiếu oxy"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phát ban"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Biểu hiện lâm sàng KHÔNG phải của quá mẫn type I",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tán huyết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mày đay"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm mũi dị ứng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sốc phản vệ"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Thuốc nào sau đây được dùng trong xử lí quá mẫn type I",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kháng histamine"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Enpinephrine"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Corticosteroid"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 4 - Câu 1",
+      "noiDung": "Kháng thể đóng vai trò quan trọng nhất trong quá mẫn type I là gì:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgA"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgM"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 4 - Câu 2",
+      "noiDung": "Tổn thương trong quá mẫn type I là do đâu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hóa chất trung gian"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa bổ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đại thực bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 4 - Câu 3",
+      "noiDung": "Những triệu chứng thường xuất hiện trong quá mẫn type I, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Khó thở"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nổi mề đay"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm khớp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trụy tim mạch"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 4 - Câu 4",
+      "noiDung": "Tình trạng co giật và loạn nhịp tim do quá mẫn type I là do đâu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu Oxy"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu chất dinh dưỡng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tình trạng căng thẳng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mất máu"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 4 - Câu 5",
+      "noiDung": "Quá mẫn nào sau đây mang tính chất toàn thân:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm khớp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Viêm mũi dị ứng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sốc phản vệ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm xoang"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 4 - Câu 6",
+      "noiDung": "Tế bào nào đóng vai trò quan trọng nhất trong quá mẫn type I:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mast cell"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu ái toan"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mono bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 4 - Câu 7",
+      "noiDung": "Lớp kháng thể đóng vai trò quan trọng trong quá mẫn type II là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG, IgM"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgA, IgE"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgD, IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgM, IgE"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 4 - Câu 8",
+      "noiDung": "Thành phần hay tế bào nào sau đây không đóng vai trò trong tổn thương ở quá mẫn type II:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bổ thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu ái kiềm"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 4 - Câu 9",
+      "noiDung": "Bệnh lý nào sau đây thường gặp nhất trong quá mẫn type II:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu máu tán huyêt"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sốc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sốt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Khó thở"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 4 - Câu 10",
+      "noiDung": "Cơ chế tổn thương trong quá mẫn type II:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hình thành phức hợp miễn dịch hòa tan"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hình thành phức hợp miễn dịch trên tế bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phức hợp miễn dịch lắng đọng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào T gây chết tế bào"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 4 - Câu 11",
+      "noiDung": "Lớp kháng thể đóng vai trò quan trọng trong quá mẫn type III là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG, IgM"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgA, IgE"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgD, IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgM, IgE"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 4 - Câu 12",
+      "noiDung": "Cơ chế tổn thương trong quá mẫn type III:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hình thành phức hợp miễn dịch hòa tan"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hình thành phức hợp miễn dịch trên tế bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng thể diệt tế bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào T gây chết tế bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 4 - Câu 13",
+      "noiDung": "Tế bào nào đóng vai trò quan trọng trong tổn thương của quá mẫn type III:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu ái toan,"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mast cell"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "bạch cầu ái kiềm"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 4 - Câu 14",
+      "noiDung": "Cách nào sau đây sẽ làm giảm phản ứng quá mẫn type III:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm bổ thể, tăng bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng bổ thể, giảm bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng bổ thể, tăng bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm bổ thể, giảm bạch cầu trung tính"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 4 - Câu 15",
+      "noiDung": "Tổn thương trong quá mẫn type III là do đâu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Protease phóng thích từ đại thực bao"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Protease phóng thích từ bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hóa chất trung gian phóng thích từ tế bào mast"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hóa chất trung gian phóng thích từ tế bào ái kiềm"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 4 - Câu 16",
+      "noiDung": "Tế bào nào sau đây đóng vai trò chính trong quá mẫn type IV:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đơn nhân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "BC trung tính"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 4 - Câu 17",
+      "noiDung": "Cơ chế gây tổn thương trong quá mẫn type IV:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu trung tính giải phóng hóa chất trung gian"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mast cell giải phóng hóa chất trung gian"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho bào T giải phóng cytokine"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào B giải phóng cytokine"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 4 - Câu 18",
+      "noiDung": "Dưới lớp tế bào T nào đóng vai trò quan trọng nhất trong quá mẫn type IV:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th1, Th2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th1, Th17"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tc, Tdth"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tc, Th17"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 4 - Câu 19",
+      "noiDung": "Các dạng quá mẫn muộn, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá mẫn do tiếp xúc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá mẫn dạng Tuberculin"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá mẫn dạng u hạt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Quá mẫn dạng nang"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 4 - Câu 20",
+      "noiDung": "Nhận xét đúng về sốc phản vệ, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá mẫn tức khắc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mang tính chất toàn thân"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Điều trị xong triệu chứng ban đầu có thể cho bệnh nhân về nhà ngay"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tiêm adrenaline là tiên pháp trong điều trị"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

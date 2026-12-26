@@ -1,0 +1,2138 @@
+{
+  "id": "de15",
+  "nhan": "Đề 14",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Miễn dịch bẩm sinh (File Word)",
+  "nguonFile": "Miễn-dịch-bẩm-sinh.docx",
+  "soCauGoc": 80,
+  "soCauDaChuyen": 80,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Thành phần dịch thể của miễn dịch bẩm sinh, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lysozym."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CRP."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bổ thể."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Globulin miễn dịch."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Hệ thống bổ thể hoạt hóa theo con đường, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đường cổ điển."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đường lectin."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đường tắt."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đường trung gian."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Điều gì sau đây là đúng về tế bào NK:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có trong tuần hoàn, chiếm tỉ lệ 10-15% lymphocyte."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kích thước nhỏ hơn Lymphocyte."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có dấu ấn đặc hiệu của lymphocyte B và T."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có khả năng tiêu diệt một số tế bào ác tính, tế bào nhiễm virus."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Điều nào sau đây không đúng về các receptor:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "NLRs nhận diện DAMPs và PAMPs trong bào tương."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "RLRs nhận diện RNA của virus trong bào tương -> IFN loại I."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CDSs nhận diện DNA của virus trong bào tương -> loại II."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CLRs trong màng bào tương liên quan đến thực bào nấm và vi khuẩn."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Kháng thể từ cơ thể mẹ chuyển qua màng rau thai vào cơ thể thai nhi tạo ra trong trạng thái miễn dịch gì ở cơ thể thai nhi và ở trẻ sơ sinh sau đó:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch chủ động."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch thụ động."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch tự nhiên."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch thu được."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Những tế bào nào trong những tế bào sau đây tham gia trực tiếp trong cơ chế đáp ứng MDBS:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho bào T."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho bào B."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu đa nhân trung tính."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào plasma."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Đại thực bào."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (C, E)"
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Bổ thể có khả năng :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kết hợp đặc hiệu với kháng nguyên."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Gắn với kháng thể khi kháng thể đã kết hợp với kháng nguyên."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gắn với kháng thể ngay cả khi kháng thể ở dạng tự do lưu hành trong huyết thanh."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gắn với kháng thể và làm tăng kháng nguyên kết hợp kháng nguyên của kháng thể đó."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Cả 4 câu đều sai."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Hoạt hóa theo con đường cổ điển",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "NHững tế bào nào sau đây sản xuất bổ thể :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào mast."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào plasma."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tế bào gan."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (B, E)"
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Những tế bào nào trong các tế bào sau đây có khả năng thực bào :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho T."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu đa nhân trung tính."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào plasma."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tế bào mast."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (A, C)"
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Sự opsonin hóa trong hiện tượng thực bào :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Làm tăng khả năng giết của tế bào thực bào."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Làm tăng khả năng thâu tóm của tế bào thực bào."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Làm tăng khả năng tiêu vật lạ của tế bào thực bào."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chọn A và B."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Chọn A và C."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Miễn dịch bẩm sinh có đặc điểm sau, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xuất hiện đầu tiên ở động vật có xương sống."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đáp ứng tức thì."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thành phần dịch thể là IFN, bổ thể, Protein C phản ứng,..."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thành phần tế bào là bạch cầu đơn nhân, bạch cầu hạt, tế bào mast."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Đáp ứng lần 2 như lần đầu."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Cơ chế hóa học, sinh học, cơ học là ba cơ chế của :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch bẩm sinh."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch thu được."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch chủ động."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch tế bào."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Miễn dịch dịch thể."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Interferon :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có bản chất là globulin huyết thanh nhưng không phải là kháng thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có khả năng hợp tác với kháng thể trong cơ chế gây tan tế bào đích"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có hoạt tính chống virut không đặc hiệu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có khả năng tiêu diệt các tế bào ung thư một cách không đặc hiệu"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Có thể gắn lên các tế bào ung thư, tạo điều kiện cho tế bào đại thực bào tiêu diệt."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Hoạt tính sinh học trong hệ thống bổ thể được hoạt tác, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng tuần hoàn tại chỗ và tăng tính thấm thành mạch."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Opsonin hóa."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chiêu mộ tế bào đơn nhân, tế bào đa nhân."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Làm thùng màng tế bào, màng vi khuẩn dẫn đến ly giải."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Cả A và D."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "chiêu mộ bạch cầu",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Vai trò của hệ thống đông máu , ngoại trừ :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hình thành cục máu đông làm ngừng chảy máu."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ngăn phát tán vi khuẩn."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giu vi khuẩn, vật lạ kể cả những nơi chưa được thực bào."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tạo khung cho sự sửa chữa và lành vết thương."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Giữ vi khuẩn và vật lạ ở nơi thực bào mạnh nhất",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Đặc điểm nào sau đây là của tế bào Mast :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có nguồn gốc từ tủy xương."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thường tập trung dưới niêm mạc đường tiêu hóa, hô hấp."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có IgE trên bề mặt."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả các câu trên."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Các đơn nhân thực bào, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có nguồn gốc từ tủy xương."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Khi lưu hành trong máu chúng được gọi là tế bào Kupffer, tế bào bạch tuột,.."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khi lưu hành trong tổ chức chúng được gọi là các tế bào đơn nhân."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tham gia thụ động vào cả MDĐH và MDKĐH."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Điều nào sau đây đúng với BCĐN :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu ái toan có vai trò đề kháng với KST, trong các phản ứng tại chỗ."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu ái kiềm tham gia các phản ứng phản vệ tương tự như tế bào Mast, tuy nhiên trên bề mặt của nó không có các thụ thể ái lực cao đối với globulin miễn dịch như tế bào Mast."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu đa nhân trung tính không tạo ra các gốc hóa học có tính giết vi khuẩn cao."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả A và B."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Tế bào mast chỉ giải phóng ra các amin hoạt mạch khi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có sự gia tăng tổng hợp IgE."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có sự kết hợp giữa IgE tự do với dị nguyên xâm nhập."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có sự kết hợp của IgE gắn trên bề mặt tế bào mast với dị nguyên xâm nhập."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có sự tác động của lymphokin do lympho T mẫn cảm sản xuất ra."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Điều nào sau đây không đúng về MDBS :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch bẩm sinh bảo vệ cơ thể qua nhiều tầng lớp, với nhiều thành phần dịch thể và tế bào."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch bẩm sinh nhận diên các cấu trúc của nhiều loại vi sinh vật bằng các thụ thể khác nhau."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch bẩm sinh và miễn dịch thích nghi có mối liên hệ khăng khít với nhau, hỗ trợ lần nhau."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phân biệt sự khác nhau giữa miễn dịch bẩm sinh và miễn dịch thích nghi ở điểm các yếu tố dịch thể và tế bào."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Chọn câu sai, Miễn dịch không đặc hiệu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có rất sớm từ đơn bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thời gian đáp ứng tức thì."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khi đáp ứng lại thì phản ứng vẫn như lúc đầu."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thành phần dịch thể gồm lysozyme, CRP, IFN,.."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Thành phần tế bào gồm đơn nhân thực bào, tế bào Mast, bổ thể, tế bào NK."
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Chọn câu sai,",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "PAMPs là các phân tử liên quan đến các tác nhân gây bệnh được MD nhận diện."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DAMPs là các phân tử phóng thích từ các tế bào tổn thương được MD bẩm sinh nhận diện."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các thụ thể miễn dịch giống nhau trong mọi tế bào do đó nhiều loại tế bào có thể nhận diện và đáp ứng cùng các tác nhân gây bệnh."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "100 loại receptors nhận diện khoảng 100 PAMPs và DAMPs."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Về lysozym, Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là một men có khả năng cắt cầu nối giữa phân tử N-acetyl glucosamin và N-acetyl muramin có trong cấu tạo của màng vi khuẩn."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có thể làm ly giải một số vi khuẩn gram dương và vi khuẩn gram âm một cách trực tiếp."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Là thành phần dịch thể của MDKDH."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có mặt trong nước mắt, dịch nước mũi, nước bọt và ngoài da."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Không li giải được vi khuẩn gram âm (chỉ li giải khi bổ thể làm thủng vỏ ngoài)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Về CRP, Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là một protein thuốc nhóm protein của pha cấp."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bình thường có trong huyết thanh ở mức độ thấp (<7mg/mL)."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Do tế bào gan sản xuất ra."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Dùng để chẩn đoán các tình trạng viêm nói chung, đặc biệt là trẻ sơ sinh và chu sinh."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "7mg/L -_-",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Tế bào Mast được chia làm mấy loại:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Thành phần chính của bạch cầu hạt đa nhân trong máu ngoại vi là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "BC đa nhân trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "BC đa nhân ái toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "BC ái kiềm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào Mast."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Về BC đa nhân trung tính, chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có nhiều chất có hóa ứng động đối với bạch cầu đa nhân trung tính như mảnh C5a, cytokine như IL-8, các peptit được tạp ra trong quá trình tiêu sợi huyết,.."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhân gồm 2 múi và trong bào tương gồm nhiều hạt bắt màu eosin."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chiếm tỉ lệ khoảng 2-3% của bạch cầu máu ngoại vi."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch chống lại các giun sán một cách không đặc hiệu."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Về BC đa nhân ái toan, chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ở trong máu với một tỉ lệ thấp khoảng 0,5%."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng cường phản ứng viêm."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khi được hoạt tác sẽ tạo ra hiện tượng thoát hạt làm giải phóng nhanh chóng các hoạt chất trong tế bào."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có thể giải phóng ra histaminase để bất hoạt histamin."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Về tế bào NK, Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có thể tiêu diệt tế bào đích theo cơ chế gây độc tế bào phụ thuộc kháng thể. (S)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không có các thụ thể kháng nguyên."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dấu ấn bề mặt để nhận dạng tế báo thường là CD56 hoặc CD16."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gián tiếp làm giảm phản ứng viêm."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chức năng chính của tế bào NK là nhận diện và tiêu hủy một số tế bào nhiễm siêu vi và tế bào ung thư một cách không đặc hiệu."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các phân tử phù hợp mô 1 ở tên tế bào có tác dụng bảo vệ tế bào khỏi sự tiêu diệt của tế bào NK."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các tế bào bạch cầu đa nhân có đời sống ngắn."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MD bẩm sinh đáp ứng cùng kiểu cách khi gặp lại cùng tác nhân gây bệnh."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hệ thống miễn dịch bẩm sinh nhận diện cấu trúc của nhiều loại vi sinh vật."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các thụ thể của miễn dịch bẩm sinh giống nhau ở mọi tế bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MD bẩm sinh có đáp ứng thì hai nhanh hơn, cường độ cao, hiệu quả hơn."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Chọn câu sai, Các hóa chất trong dịch tiết tự nhiên có tác dụng diệt khuẩn là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Acid béo trong tuyến bã."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Độ toan trong dịch vị"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "pH cao trong dịch âm đạo."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "lysozym trong nước mắt, nước bọt, dịch tiết mũi."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "pH thấp trong dịch âm đạo",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lớp biểu mô tạo hàng rào vật lý ngăn cản vi khuẩn xâm nhập."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lớp biểu mô tạo chất kháng khuẩn defensin."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lymphocyte trong lớp biểu mô tiêu diệt vi khuẩn và các tế bào nhiễm khuẩn."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Về tế bào Mast, Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có nguồn gốc tủy xương."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thường tập trung dưới niêm mạc đường tiêu hóa và hô hấp."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có IgE bề mặt."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gián tiếp giảm phản ứng viêm."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Về hệ thống bổ thể, Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là một hệ thống phức tạp gồm trên 30 loại protein."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Được hình thành tương đối chậm trong tiến hóa nhưng sớm hơn sự hình thành đáp ứng miễn dịch đặc hiệu."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Là các thành phần không chịu nhiệt có mặt trong huyếtthanh bình thường"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có tính đặc hiệu với kháng nguyên."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các thành phần bổ thể có mặt trong huyết thanh ở dạng không hoạt động."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa bổ thể theo con đường kinh điển là sự hoạt hóa dây chuyền từ yếu tố C1 đến C9."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các hạt kháng nguyên bao bọc bởi kháng thể dễ bị bắt giữ và nuốt bởi các thực bào, sự tăng khả năng bị thực bào này được gọi là sự opsonin hóa."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Yếu tố hóa hướng động là những chất có khả năng làm cho các bạch cầu di chuyển từ nơi có nồng đồ cao về nơi có nồng độ thấp của chất này."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Đi từ nơi có nồng độ thấp về nơi có nồng độ cao",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Có mấy con đường hoạt hóa bổ thể:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "5"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Đường tắt, đường cổ điển, đường lectin",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Về các tế bào trình diện kháng nguyên, Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Về phân loại, chúng thuộc loạt các tế bào miễn dịch không đặc hiệu."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có vai trò quan trọng để mở đầu cho một đáp ứng miễn dịch đặc hiệu."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các tế bào thuộc nhóm đơn nhân thực bào thâm gia vào trong đáp ứng miễn dịch cả phần cảm ứng và hành sự."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Được tạo ra từ tế bào gốc dòng Lympho."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Chọn câu sai về Interferon:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là một nhóm các polypeptid được sản xuất ra ở tế bào khi bị nhiễm siêu vi hay từ từ lympho bào T khi nhận diện kháng nguyên đặc hiệu."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Làm cản trở sự xâm nhập và nhân lên của các siêu vi."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các hoạt tính có tính chất đặc hiệu về kháng nguyên hay tác nhân gây bệnh."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có khả năng hoạt hóa đơn nhân thực bào, làm tăng biểu lộ kháng nguyên phù hợp mô."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bổ thể khi được hoạt tác có thể tăng tuần hoàn tại chỗ và tăng tính thấm thành mạch."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có 3 cơ chế tổng quát không chuyên biệt tham gia và MD không đặc hiệu."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khi dùng thuốc trụ sinh kéo dài có thể bị chứng loạn khuẩn."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Các đơn nhân thực bào chỉ tham gia vào đáp ứng miễn dịch đặc hiệu."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Đặc điểm của miễn dịch bẩm sinh là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cần có thời gian để đáp ứng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đáp ứng lần sau mạnh hơn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có từ khi xuất hiện động vật đa bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có miễn dịch thể dịch và miễn dịch tế bào"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "Nhận định đúng về miễn dịch bẩm sinh là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các cơ chế cơ học, hóa học và sinh học"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch bẩm sinh cũng gồm các là cơ chế chuyên biệt của miễn dịch bẩm sinh yếu tố tế bào và thể dịch chuyên biệt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch bẩm sinh chỉ bảo vệ cơ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch bẩm sinh và miễn dịch trước sự xâm nhập của cấu trúc lạ thích nghi hoạt động độc lập"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "Phát biểu nào sau đây là sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "PAMPs là kiểu mẫu phân tử liên quan"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DAMPs là kiểu mẫu phân tử liên đến tác nhân gây bệnh quan đến tổn thương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "PAMPs là phân tử của một loại VSV"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "DAMPs là tác nhân phóng thích cố định từ tế bào tổn thương"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "PAMPS là phân tử của nhiều loại VSV",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Chọn các phát biểu đúng:\n1. PRRs là thụ thể nhận diện mẫu\n2. PRRs có các dạng chính là hòa tan trong huyết tương, gắn trên màng tế bào và nằm trong tế bào chất như TLR, NLRs, CLRs...\n3. TLR là PRRs chỉ nhận biết thành phần lipid của vi khuẩn\n4. Khi bị kích thích, PRR giải phóng ra cytokine đáp ứng với các PAMPs",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1,2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "3,4 C. 1,3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "1,2,3"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Tìm số phát biểu đúng:\n1. Chỉ trong trường hợp tổn thương mô nặng, DAMPs mới được giải phóng và kích thích đáp ứng miễn dịch\n2. Cả khi tế bào bị apoptosis và necrosis đều có sự kết hợp giữa DAMPS và PRR gây ra đáp ứng miễn dịch ➔ Chỉ necrosis mới có sự kết hợp giữa DAMPS và PRR\n3. PPR hòa tan và PAMPs kết hợp gây nên sự ly giải tế bào → tiết cytokines\n4. RLRs nhận diện RNA của virus tạo đáp ứng tiết interferon type 2 → INF type I\n5. CDSs nhận diện DNA của virus tạo đáp ứng tiết interferon type 1",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "3"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Tế bào thuộc hệ thống miễn dịch bẩm sinh, trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu ái toan"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào Mast"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào TH1"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "Thành phần không thuộc hàng rào hóa học của miễn dịch bẩm sinh:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Acid béo trong tuyến bã"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lyzozyme trong nước mắt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chất kháng khuẩn do lớp biểu mô tạo ra"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IFN gamma của tế bào NK tiết ra"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Phản ứng không thuộc miễn dịch bẩm sinh là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm cấp tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sốt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm mạn tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào B tạo kháng thể"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Vai trò không phải của hệ thống đông máu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ngăn phát tán vi khuẩn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giữ vi khuẩn trong vùng thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tạo khung cho sự sửa chữa vết thương"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Làm ngăn máu chảy qua vùng mô tổn thương"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "Hệ thống protein huyết tương tham gia vào miễn dịch bẩm sinh, trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bổ thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kinin"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Globulin miễn dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Yếu tố đông máu"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Phát biểu nào sau đây là đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C3a là yếu tố thúc đẩy sự opsonin hóa"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "C5b là phản vệ tố"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C5b tham gia vào phức hợp tạo lỗ ly giải màng tế bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C5a là phản vệ tố có tác dụng lâu dài trong huyết tương"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Chọn phát biểu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CRP là chỉ số huyết thanh quan trọng trong lâm sàng giúp xác định có tồn tại phản ứng viêm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IFN là protein được tổng hợp bởi các tế bào nhiễm virus hoặc ung thư"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IFN được tiết ra có vai trò cản trở sự nhân lên của virus"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IFN giúp cơ thể ngăn ngừa hoàn toàn sự ung thư"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Tế bào thuộc hệ thống miễn dịch bẩm sinh có liên quan chặt chẽ với hệ miễn dịch thích nghi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào Mast"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào bạch cầu ái toan C. Tế bào đơn nhân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào bạch cầu trung tính"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Vai trò của tế bào đơn nhân, trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thực bào vi sinh vật và trình diện kháng nguyên cho tế bào lympho"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có thể lưu hành trong máu vag tồn tại trong các tổ chức với nhiều tên gọi khác nhau"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tham gia trong phản ứng phản vệ của cơ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có liên quan đến miễn dịch thích nghi"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Đặc điểm của tế bào NK, trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là một loại tế bào lympho"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có khả năng tiêu diệt các vi khuẩn ngoại bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không có sự trưởng thành trong bất cứ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không có dấu ấn đặc biệt của cơ quan trung ương nào lympho T và B"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Chọn phát biểu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào NK có khả năng diệt vi khuẩn trong tế bào nhiễm và giữ tế bào nguyên vẹn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào NK nhận diện đại thực bào chứa vi khuẩn thông qua phù hợp mô lớp I"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IFN gamma do NK tiết ra giúp thúc đẩy đại thực bào tiêu diệt vi khuẩn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào bình thường không bị NK tấn công do biểu hiện phù hợp mô lớp II lên bề mặt"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Hoạt động thuộc hệ thống miễn dịch bẩm sinh, trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chống lại tác nhân gây bệnh qua các hàng rào vật lí, hóa học, sinh học"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thực hiện phản ứng chống tác nhân gây bệnh trước khi hệ miễn dịch thích nghi phát huy tác dụng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các vi khuẩn xâm nhập vào trong tế bào và kích thích các sensors"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Opsonin hóa kháng nguyên nhờ vào các kháng thể"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Vai trò của IFN type I trong đáp ứng chống virus, trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ức chế sự tổng protein của virus"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thoái biến RNA của virus"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ức chế gen tổng hợp bộ máy chuyển hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ức chế sự sao chép hệ gen virus của virus"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Đặc điểm thể hiện sự lẩn tránh của tác nhân gây bệnh khỏi tác động của hệ miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vi khuẩn lao có polysacharide ức chế sự thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vi khuẩn viêm màng não kháng lại hệ miễn dịch bằng cách ngăn cản hoạt hóa bổ thể theo con đường tắt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vi khuẩn phong có màng lipid ngăn sự hợp nhất lyzosome và bóng thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Virus cúm tạo enzyme ức chế tế bào lympho"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Chọn phát biểu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch thích nghi và miễn dịch bẩm sinh hoạt động hoàn toàn độc lập với nhau"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chất tạo ra trong miễn dịch bẩm sinh là yếu tố cần thiết để hệ miễn dịch thích nghi được hoạt hóa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch bẩm sinh tác động tạm thời và ngưng hoạt động khi miễn dịch thích nghi phát huy tác dụng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch bẩm sinh được hình thành chỉ ở các động vất có xương sống"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 61,
+      "nhanGoc": "Phần 4 - Câu 1",
+      "noiDung": "Phát biểu nào sau đây đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C3a gia tăng phản ứng viêm, opsonin hóa và thúc đẩy thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vai trò chính của bổ thể là gia tăng phản ứng viêm và diệt khuẩn."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C5b mang vai trò là yếu tố hóa hướng động, thu hút bạch cầu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C3a, C5a là phản vệ tố, kích thích TB Eosinopil phóng hạt."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 62,
+      "nhanGoc": "Phần 4 - Câu 2",
+      "noiDung": "Điều nào sau đây là sai khi nói về TB Mast",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trong nhiều tổ chức, thường tập trung dướxi niêm mạc , đường tiêu hoá, hô hấp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có nguồn gốc từ tuỷ xương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE tiếp xúc với dị nguyên phóng hạt và tổng hợp hoá chất trung gian (histamin, serotonin, leucotrien,prostaglandin…)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có IgE trên bề mặt do có thụ thể Fαc R1"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Thụ thể FceR1 (hỏi k đáng -_-)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 63,
+      "nhanGoc": "Phần 4 - Câu 3",
+      "noiDung": "Phát biểu về TB NK nào dưới đây là đúng?\n1. Có khả năng tiêu diệt một số tế bào ác tính,tế bào ung thư, tế bào nhiễm virus.\n2. Có dấu ấn đặc hiệu của lymphocyte T.\n3. Đề kháng chống ký sinh trùng\n4. Bào tương có nhiều hạt chứa men tiêu đạm, men thuỷ phân\n5. Giống lymphocyte nhưng có hạt bé (SGL: small granular lymphocytes)\n6. Có trong tuần hoàn, chiếm 5-15% lymphocyte",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1,2,3,4,5,6"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1,2,4,5,6"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "2,3,5,6"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "1,6"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "1,2,6"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 64,
+      "nhanGoc": "Phần 4 - Câu 4",
+      "noiDung": "Hoạt động của hệ thống MD bẩm sinh là thải loại vi sinh vật qua phản ứng viêm cấp và cơ chế đề kháng chống virus, vậy đề kháng chống virus nhờ vào những gì?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "BCTT và IL-2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "BCAT và IL – 2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tb NK và IL – 12"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tb NK và IFN type I"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tb NK và IFN type II"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 65,
+      "nhanGoc": "Phần 4 - Câu 5",
+      "noiDung": "Điền vào chỗ trống VK lao có thành TB chứa ………1……. ức chế hợp chất …………2…………",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lipid (1) ; Phagosome (2)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Polysaccharide(1); Phagolysosome (2)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Catalase (1); Phagolysosome (2)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lipid (1); Phagolysosome (2)"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Polysaccharide(1) ;Phagosome (2)"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 66,
+      "nhanGoc": "Phần 4 - Câu 6",
+      "noiDung": "Hệ thống MD bẩm sinh thải loại Vi khuẩn ngoại bào và nấm bằng con đường nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phản ứng viêm cấp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các thực bào được hoạt hóa bởi Toll-like receptors, các sensors và cytokines"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Interferons type I và tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hoạt hóa lymphocyte T helper 1 và T helper 2"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 67,
+      "nhanGoc": "Phần 4 - Câu 7",
+      "noiDung": "Phát biểu nào sau đây là đúng với sự lẩn tránh của vi sinh vật với MD bẩm sinh?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Pneumococci có tạo lipopolysaccharide kháng peptide kháng khuẩn."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Pseudomonas có polysaccharide ức chế thực bào."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Listeria monocytogenes tạo protein cho phép thoát khỏi bọng thực bào và đi vào bào tương"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Staphylococci kháng lại hoạt hóa bổ thể theo đường tắt"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Neisseria meningitides, Streptococci tạo catalase ức chế thực bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 68,
+      "nhanGoc": "Phần 4 - Câu 8",
+      "noiDung": "Tính chất nào sau đây được cho là không chính xác đối với Macrophage?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có nguồn gốc từ tuỷ xương"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có khả năng thực bào mạnh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Liên quan chặt chẽ với MD thích nghi, sản xuất cytokin (IL-1, IL – 2, IL – 12, TNF)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Xử lý và trình diện kháng nguyên (thông qua nhóm phù hợp mô) cho lymphocyte T"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 69,
+      "nhanGoc": "Phần 4 - Câu 9",
+      "noiDung": "TB mast có IgE trên bề mặt do có thụ thể Fc R1, khi bị kích thích (IgE tiếp xúc với dị nguyên ) thì phóng ra và tổng hợp các hóa chất trung gian, phát biểu nào sau đây sai?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phóng hạt (khi đáp ứng tức thì ) ra trypase, cytokine ( IL -4, IL- 13, TNF α) , histamine, YTHHĐ BCTT, YTHHĐ BCAT"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tổng hợp ( khi đáp ứng chậm) ra LT, PGE , cytokines (IL 13, TNF α), VEGF, PDGF"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TNF α gây tăng tính thấm thành mạch và di trú bạch cầu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "YT HHĐ BC ái toan ức chế hiệu ứng mạch máu (S)"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "đáp ứng tức thì k có IL-13",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 70,
+      "nhanGoc": "Phần 4 - Câu 10",
+      "noiDung": "Khi gặp phản ứng viêm cấp, xét nghiệm thấy CRP (C-reactive protein) trong máu tăng nhanh, vì sao lại như vậy?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CRP gắn với phosphorylcholin trên VK gây sock phản vệ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CRP gắn với phosphorylcholin trên VK gây opsonin hoá"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hoá con đường bổ thể lectin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hoạt hoá con đường bổ thể tắt"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 71,
+      "nhanGoc": "Phần 4 - Câu 11",
+      "noiDung": "Chất gây : Dãn mạch, tăng tính thấm thành mạch, co cơ trơn, hóa hướng động, đau (phối hợp PG) là chất thuộc hệ thống protein huyết tương nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hệ thống đông máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hệ thống bổ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hệ thống Kinin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hệ thống Bradykinin"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 72,
+      "nhanGoc": "Phần 4 - Câu 12",
+      "noiDung": "Những phát biểu nào sau đây là đúng trong hàng rào MD thứ nhất?\n1. Lysozym trong nước mắt, nước bọt, dịch tiết mũi cắt cầu nối giữa N-acetyl glucosamin và Nacetyl muramin trong cấu tạo màng VK ly giải một số VK\n2. Lớp biểu mô tạo chất kháng khuẩn, diệt vi khuẩn bằng kháng sinh tại chỗ (defensin)\n3. Lớp biểu mô tạo hàng rào vật lý ngăn cản vi khuẩn xâm nhập: keratin (da), chất nhày (hệ tiêu hoá, hô hấp, niệu dục)- liên kết chặt giữa các tế bào biểu mô\n4. Diệt vi khuẩn và tế bào nhiễm bằng lymphocyte trong biểu mô\n5. Nhu động và sự lưu thông ở đường tiêu hoá, tiết niệu… hạn chế sự nhiễm khuẩn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1,2,3,4,5"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1,2,4,5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "1,2,3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4,5"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "2,4,5"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 73,
+      "nhanGoc": "Phần 4 - Câu 13",
+      "noiDung": "Đặc điểm cơ bản của MD bẩm sinh là:\n1. PRR (pattern recognition receptors) – Thụ thể nhận diện mẫu có ba dạng: dạng hòa tan, dạng gắn trên tế bào và dạng tự do.\n2. Các thụ thể của MD bẩm sinh giống nhau trong mọi tế bào.\n3. 1000 loại receptors nhận diện 100 PAMPs và DAMPs\n4. Nhiều loại TB có thể nhận diện và đáp ứng với cùng tác nhân gây bệnh.\n5. MD bẩm sinh đáp ứng khác kiểu cách khi gặp lại cùng tác nhân gây bệnh (có trí nhớ MD)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1,2,3,4,5"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1,3,5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "2,4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "1,3,4"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 74,
+      "nhanGoc": "Phần 4 - Câu 14",
+      "noiDung": "Phát biểu nào sau đây sai?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hai loại đáp ứng MD bổ túc, khuếch đại và điều hoà hiệu quả của chúng, cùng bảo vệ cơ thể."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hệ thống MD bẩm sinh nhận diện các cấu trúc của nhiều loại vi sinh vật (không biểu hiện ở TB chủ)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thành phần dịch thể của MD bẩm sinh là: Lysozyme, CRP, Bổ thể, IFN…"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đáp ứng của MD bẩm sinh lúc tiếp xúc lại : Đáp ứng thì hai nhanh hơn, cường độ cao hơn, hiệu quả hơn."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 75,
+      "nhanGoc": "Phần 4 - Câu 15",
+      "noiDung": "Phát biểu đúng về các thụ thể của MD bẩm sinh là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TLRs chỉ nhận diện polysaccaride của vi sinh vật"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cytosolic DNA sensor (CDSs) nhận diện RNA của virus trong bào tương IFN loại I"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C-type lectin receptors (CLRs) trong màng bào tương: liên quan đến thực bào nấm và vi khuẩn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "NOD-Like Receptor (NLRs) chỉ nhận diện PAMPs trong bào tương"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 76,
+      "nhanGoc": "Phần 4 - Câu 16",
+      "noiDung": "Hàng rào MD thứ hai bao gồm",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Protein huyết tương (Bổ thể, đông máu, kinin)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào mast ,BC trung tính ,TB đơn nhân/thực bào ,Tế bào NK"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào bờ bàn chải"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Acid béo trong tuyến bã"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A, B đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 77,
+      "nhanGoc": "Phần 4 - Câu 17",
+      "noiDung": "Tính chất nào của Interferton (IFN) sau đây là sai?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Được sản xuất khi TB nhiễm virus (IFN , IFN ) hay khi lymphocyte T nhận diện kháng nguyên (IFN )"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cản trở sự xâm nhập hay nhân lên của virus"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ức chế tăng sinh u"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gắn với phosphorylcholin trên VK gây opsonin hoá"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hoạt hoá đơn nhân thực bào, tế bào NK…"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 78,
+      "nhanGoc": "Phần 4 - Câu 18",
+      "noiDung": "Các Hóa chất trung gian do TB Mast tổng hợp ra có tính chất như thế nào ? (điền đúng sai)\n1. VEGF gây tăng sinh TB nội mô\n2. PDGF gây tăng sinh cơ trơn và mô liên kết\n3. Growth factors do TB mast phóng ra bao gồm VEGF và PDGF\n4. IL- 13 giúp tăng sinh TB B và sản xuất KT\n5. LT có tác dụng co mạch, tăng tính thấm, hình thành dịch viêm (dịch tiết)",
+      "luaChon": [],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Đề gốc điền Đ (Đúng) cho cả 5 ý (1–5).",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Câu dạng điền Đúng/Sai (5 ý đều Đ), không có phương án A/B/C/D"
+    },
+    {
+      "soCau": 79,
+      "nhanGoc": "Phần 4 - Câu 19",
+      "noiDung": "BC X có khả năng thực bào chủ yếu ở giai đoạn sớm của đáp ứng viêm (6-12 giờ đầu) , bào tương có nhiều hạt chứa men tiêu đạm, men thuỷ phân và tạo ra các gốc hoá học có tính diệt khuẩn, X là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "BC trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "BC ái kiềm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "BC ái toan"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 80,
+      "nhanGoc": "Phần 4 - Câu 20",
+      "noiDung": "Hai tín hiệu cần thiết để hoạt hóa lymphocyte là:\n1. Nhận diện KN bởi lymphocyte tạo ra tín hiệu 1.\n2. Biểu lộ MHC lớp I\n3. Các chất tạo ra trong đáp ứng miễn dịch bẩm sinh tạo ra tín hiệu 2 (đồng kích thích)\n4. Tăng sinh và biệt hóa lymphocyte",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1,2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1,3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "2,3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "2,4"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

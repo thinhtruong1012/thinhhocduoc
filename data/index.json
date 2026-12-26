@@ -143,6 +143,50 @@
     "soCauCanKiemTra": 13
   },
   {
+    "id": "de15",
+    "file": "data/de15.json",
+    "nhan": "Đề 14",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Miễn dịch bẩm sinh (File Word)",
+    "nguonFile": "Miễn-dịch-bẩm-sinh.docx",
+    "soCau": 80,
+    "soCauCoDapAn": 76,
+    "soCauCanKiemTra": 4
+  },
+  {
+    "id": "de16",
+    "file": "data/de16.json",
+    "nhan": "Đề 15",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Trình diện kháng nguyên (File Word)",
+    "nguonFile": "Trình-diện-kháng-nguyên.docx",
+    "soCau": 60,
+    "soCauCoDapAn": 60,
+    "soCauCanKiemTra": 0
+  },
+  {
+    "id": "de17",
+    "file": "data/de17.json",
+    "nhan": "Đề 16",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Miễn dịch tế bào qua trung gian lympho T (File Word)",
+    "nguonFile": "Miễn-dịch-qua-trung-gian-lympho-T.docx",
+    "soCau": 120,
+    "soCauCoDapAn": 116,
+    "soCauCanKiemTra": 4
+  },
+  {
+    "id": "de18",
+    "file": "data/de18.json",
+    "nhan": "Đề 17",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Quá mẫn cảm (File Word)",
+    "nguonFile": "Quá-mẫn-cảm.docx",
+    "soCau": 60,
+    "soCauCoDapAn": 59,
+    "soCauCanKiemTra": 1
+  },
+  {
     "id": "de14",
     "file": "data/de14.json",
     "nhan": "Đề 1",
