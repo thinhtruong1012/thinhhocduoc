@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Ôn Trắc Nghiệm" />
+  <meta name="theme-color" content="#0f766e" />
+  <title>Ôn Thi Trắc Nghiệm – Sinh Lý Bệnh &amp; Miễn Dịch</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- ========== TRANG CHỦ ========== -->
+    <section id="view-home" class="view active" aria-label="Danh sách đề thi">
+      <header class="home-header">
+        <div class="container">
+          <div class="home-topbar">
+            <div>
+              <h1 class="brand-title">Ôn Thi Trắc Nghiệm</h1>
+              <p class="brand-subtitle">Sinh lý bệnh – Miễn dịch • Chạy trên điện thoại &amp; máy tính</p>
+            </div>
+            <button id="btn-open-history" class="btn btn-outline-light" type="button">
+              Lịch sử
+            </button>
+          </div>
+
+          <div class="stats-row" id="home-stats">
+            <div class="stat-chip">
+              <span class="stat-val" id="stat-total-exams">0</span>
+              <span class="stat-lbl">Đề thi</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-val" id="stat-total-questions">0</span>
+              <span class="stat-lbl">Câu hỏi</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-val" id="stat-attempted">0</span>
+              <span class="stat-lbl">Lượt làm</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="container home-main">
+        <div class="search-bar">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Tìm đề (ví dụ: Đề 3, viêm, miễn dịch, thận...)"
+            autocomplete="off"
+          />
+        </div>
+
+        <div id="load-error" class="alert-box alert-warn hidden"></div>
+        <div id="exam-grid" class="exam-grid" role="list"></div>
+      </main>
+    </section>
+
+    <!-- ========== TRANG LÀM BÀI ========== -->
+    <section id="view-quiz" class="view" aria-label="Làm bài trắc nghiệm">
+      <header class="quiz-header">
+        <div class="container quiz-header-inner">
+          <button id="btn-quiz-back" class="icon-btn" type="button" aria-label="Về trang chủ">
+            ← Trang chủ
+          </button>
+          <div class="quiz-title-wrap">
+            <div id="quiz-exam-label" class="quiz-exam-label">Đề 1</div>
+            <div id="quiz-timer" class="quiz-timer hidden" aria-live="polite">00:00</div>
+          </div>
+          <button id="btn-quiz-reset" class="icon-btn icon-btn-muted" type="button" title="Làm lại từ đầu">
+            Làm mới
+          </button>
+        </div>
+
+        <div class="container quiz-controls-bar">
+          <div class="mode-switch" role="tablist" aria-label="Chọn chế độ làm bài">
+            <button id="mode-practice" class="mode-btn active" type="button" role="tab" aria-selected="true">
+              Luyện tập
+            </button>
+            <button id="mode-exam" class="mode-btn" type="button" role="tab" aria-selected="false">
+              Thi thử
+            </button>
+          </div>
+          <div id="quiz-subset-badge" class="subset-badge hidden">Làm lại câu sai</div>
+        </div>
+
+        <div class="progress-wrap container">
+          <div class="progress-meta">
+            <span id="progress-pos">Câu 1 / 1</span>
+            <span id="progress-done">Đã làm: 0 / 1</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+      </header>
+
+      <main class="container quiz-main">
+        <article class="question-card" id="question-card">
+          <div class="q-meta-row">
+            <div class="q-badges">
+              <span id="q-number-badge" class="badge badge-primary">Câu 1</span>
+              <span id="q-orig-badge" class="badge badge-neutral"></span>
+              <span id="q-review-badge" class="badge badge-warn hidden">Cần kiểm tra</span>
+            </div>
+            <button id="btn-flag" class="flag-btn" type="button" aria-pressed="false">
+              <span aria-hidden="true">⚑</span> Phân vân
+            </button>
+          </div>
+
+          <div id="q-stem" class="q-stem"></div>
+          <div id="q-image-wrap" class="q-image-wrap hidden">
+            <img id="q-image" src="" alt="Hình minh họa câu hỏi" />
+          </div>
+
+          <div id="q-multi-hint" class="multi-hint hidden">
+            Câu này có thể có nhiều đáp án đúng. Chọn xong bấm <strong>Kiểm tra đáp án</strong>.
+          </div>
+
+          <div id="q-options" class="options-list"></div>
+
+          <div id="q-action-row" class="q-action-row hidden">
+            <button id="btn-check-multi" class="btn btn-primary" type="button">
+              Kiểm tra đáp án
+            </button>
+          </div>
+
+          <div id="q-feedback" class="feedback-box hidden" aria-live="polite"></div>
+        </article>
+      </main>
+
+      <!-- Thanh điều hướng dưới cùng tối ưu ngón cái trên iPhone XS Max -->
+      <footer class="quiz-bottom-bar">
+        <div class="container bottom-bar-inner">
+          <button id="btn-prev" class="nav-btn" type="button">← Trước</button>
+          <button id="btn-palette" class="nav-btn nav-btn-palette" type="button">
+            Bảng câu <span id="palette-count" class="mini-pill">0/0</span>
+          </button>
+          <button id="btn-next" class="nav-btn nav-btn-primary" type="button">Tiếp →</button>
+          <button id="btn-submit" class="nav-btn nav-btn-submit hidden" type="button">Nộp bài</button>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ========== TRANG KẾT QUẢ ========== -->
+    <section id="view-result" class="view" aria-label="Kết quả làm bài">
+      <header class="simple-header">
+        <div class="container simple-header-inner">
+          <button id="btn-result-home" class="icon-btn" type="button">← Trang chủ</button>
+          <h2 class="simple-title">Kết quả</h2>
+          <span class="header-spacer"></span>
+        </div>
+      </header>
+
+      <main class="container result-main">
+        <div class="result-hero">
+          <div id="result-exam-name" class="result-exam-name">Đề 1</div>
+          <div id="result-score" class="result-score">0.0</div>
+          <div id="result-score-sub" class="result-score-sub">/ 10 điểm</div>
+          <div id="result-mode-tag" class="result-mode-tag">Luyện tập</div>
+
+          <div class="result-metrics">
+            <div class="metric metric-ok">
+              <span class="m-val" id="res-correct">0</span>
+              <span class="m-lbl">Đúng</span>
+            </div>
+            <div class="metric metric-bad">
+              <span class="m-val" id="res-wrong">0</span>
+              <span class="m-lbl">Sai</span>
+            </div>
+            <div class="metric metric-skip">
+              <span class="m-val" id="res-skip">0</span>
+              <span class="m-lbl">Bỏ trống</span>
+            </div>
+            <div class="metric metric-time">
+              <span class="m-val" id="res-time">00:00</span>
+              <span class="m-lbl">Thời gian</span>
+            </div>
+          </div>
+
+          <p id="res-review-note" class="res-review-note hidden"></p>
+
+          <div class="result-actions">
+            <button id="btn-retry-wrong" class="btn btn-danger" type="button">
+              Làm lại câu sai
+            </button>
+            <button id="btn-retry-all" class="btn btn-primary" type="button">
+              Làm lại cả đề
+            </button>
+            <button id="btn-go-home" class="btn btn-secondary" type="button">
+              Về trang chủ
+            </button>
+          </div>
+        </div>
+
+        <section class="result-section">
+          <div class="section-head">
+            <h3>Xem lại từng câu</h3>
+            <div class="filter-pills" id="review-filters">
+              <button class="pill active" data-filter="all" type="button">Tất cả</button>
+              <button class="pill" data-filter="wrong" type="button">Sai</button>
+              <button class="pill" data-filter="correct" type="button">Đúng</button>
+              <button class="pill" data-filter="flagged" type="button">Phân vân</button>
+              <button class="pill" data-filter="review" type="button">Cần kiểm tra</button>
+            </div>
+          </div>
+          <div id="review-list" class="review-list"></div>
+        </section>
+
+        <section class="result-section">
+          <div class="section-head">
+            <h3>Lịch sử làm đề này</h3>
+          </div>
+          <div id="exam-history-list" class="history-list"></div>
+        </section>
+      </main>
+    </section>
+
+    <!-- ========== TRANG LỊCH SỬ CHUNG ========== -->
+    <section id="view-history" class="view" aria-label="Lịch sử tất cả các lần làm">
+      <header class="simple-header">
+        <div class="container simple-header-inner">
+          <button id="btn-history-home" class="icon-btn" type="button">← Trang chủ</button>
+          <h2 class="simple-title">Lịch sử làm bài</h2>
+          <button id="btn-clear-history" class="icon-btn icon-btn-danger" type="button">Xoá hết</button>
+        </div>
+      </header>
+      <main class="container result-main">
+        <div id="global-history-list" class="history-list"></div>
+      </main>
+    </section>
+
+    <!-- ========== BẢNG SỐ CÂU (BOTTOM SHEET / DRAWER) ========== -->
+    <div id="palette-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Bảng số câu hỏi">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3>Bảng số câu</h3>
+          <button id="btn-close-palette" class="icon-btn" type="button" aria-label="Đóng">Đóng</button>
+        </div>
+
+        <div class="filter-pills palette-filters" id="palette-filters">
+          <button class="pill active" data-pfilter="all" type="button">Tất cả</button>
+          <button class="pill" data-pfilter="unanswered" type="button">Chưa làm</button>
+          <button class="pill" data-pfilter="flagged" type="button">Phân vân</button>
+        </div>
+
+        <div class="palette-legend">
+          <span><i class="dot dot-current"></i>Đang xem</span>
+          <span><i class="dot dot-answered"></i>Đã làm</span>
+          <span><i class="dot dot-correct"></i>Đúng</span>
+          <span><i class="dot dot-wrong"></i>Sai</span>
+          <span><i class="dot dot-flag"></i>Phân vân</span>
+        </div>
+
+        <div id="palette-grid" class="palette-grid"></div>
+
+        <div class="sheet-footer">
+          <button id="btn-sheet-submit" class="btn btn-primary btn-block" type="button">
+            Nộp bài &amp; Xem kết quả
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== HỘP THOẠI XÁC NHẬN ========== -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
