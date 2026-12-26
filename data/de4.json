@@ -1,0 +1,1594 @@
+{
+  "id": "de4",
+  "nhan": "Đề 4",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 4: Viêm cấp tính",
+  "nguonFile": "Bài-4.pdf",
+  "soCauGoc": 58,
+  "soCauDaChuyen": 58,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Phát biểu nào sau đây là đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm là một phản ứng phức tạp của cơ thể khởi phát sau khi bị tổn thương nhưng kèm theo chết tế bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Xét trên góc độ sinh lý bệnh học thì viêm là một đáp ứng có hại"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Xét trên góc độ lâm sàng thì viêm là đáp ứng đưa cơ thể trở về trạng thái cân bằng nội môi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Xét trên góc độ sinh lý bệnh học thì viêm giúp cơ thể trở lại tình trạng trước khi tổn thương"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Phát biểu nào sau đây chính xác?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chưa có bằng chứng nào chứng minh được viêm có liên quan đến mẫn cảm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Trong các nguyên nhân bên ngoài thì tác nhân vậy lý, hoa, sinh học là phổ biến nhất"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tán huyết là một trong những nguyên nhân bên trong gây viêm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn thần kinh dinh dưỡng cũng gây viêm"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Đâu không phải là nguyên nhân bên trong gây viêm?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hoại tử do nghẽn mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoại tử do xuất huyết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoại tử do bệnh tự miễn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hoại tử do nhiễm trùng máu"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Chọn câu đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trong viêm cấp rối loạn vùng điều khiển nhiệt độ cơ thể xảy ra sớm nhất"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dãn tính các tiểu đông mạch và tăng tính thấm thành mạch xảy ra đầu tiên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dãn tính các tiểu đông mạch và tăng tính thấm thành mạch giữ 1 vai trò duy nhất vô cùng quan trọng là kích thích và điều khiển các quá trình viêm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sự co thắt tế bào nội mô cần thiết cho việc tác động qua lại với các thành phần của đáp ứng MD"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Đâu không phải yếu tố làm cho TB mast phóng hạt?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhiệt độ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tia phóng xạ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các cationic protein"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Do miễn dịch"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tia hồng ngoại"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Chất nào không do TB mast phóng ra?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Histaminase"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "NCF"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "ECF"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Serotonine"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Protaglandins"
+        },
+        {
+          "kyHieu": "F",
+          "noiDung": "Leucotriens"
+        },
+        {
+          "kyHieu": "G",
+          "noiDung": "Arylsulphatase"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (A, G)"
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Phát biểu nào sau đây là đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "PG trong mọi trường hợp đều làm tăng tính thấm thành mạch, co thắt cơ trơn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có 5 loại PG là A, B, C, D, E"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có 4 loại PG là E, A, C, D"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hầu hết PG gây ức chế viêm, làm giảm phóng thích các enzyme từ lysosome của BCTT"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Histamine và serotonin gây co thắt cơ trơn, dãn các tiểu động mạch, tăng tính thấm"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "PG có 4 loại E A F B trong đó E1 E2 có tác dụng tăng tính thấm thành mạch, co thắt cơ trơn",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Đâu là cơ chế chính hình thành mủ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Dãn mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng tính thấm mạch máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tẩm nhuận tế bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đông máu"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Kích thích hệ thần kinh"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Phát biểu nào là sai?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "3 hệ thống bổ thể, kinin và đông máu đều ở dạng enzyme và hoạt tác kiểu dòng thác"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hệ thống bổ thể chiếm 10% protein huyết tương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hệ thống bổ thể là quan trọng nhất trong viêm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hệ thống đông máu giúp ngăn sự phát tán của VK, giữ ở nơi thực bào mạnh nhất và tạo bộ khung sửa chữa vết thương."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Pre-enzyme",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Trong hệ thống bổ thể có bao nhiêu ý sai?\ni) Có ít nhất 10 loại protein\nii) Hoạt tác bởi vi khuẩn, nấm, nội độc tố sẽ đi theo con đường lectin\niii) C3a, C5a bị mất toàn bộ tác động dưới tác dụng của Carboxy – Peptidase\niv) Decarboxydase làm mất tác động của C3a, C5a nhưng không làm mất đi tác động hóa hướng động.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Đâu là ý sai trong hệt thống kinin( chọn nhiều đáp án)?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kinnin căn bản là bradykinin"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Gây dãn mạch, đau do cùng tác động với PG"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gây tăng tính thấm thành mạch do cùng tác động với PG nhóm B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng hóa hướng động"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bradykinin là 1 peptid có 10 a.a → 9aa"
+        },
+        {
+          "kyHieu": "F",
+          "noiDung": "Bradykinin dễ bị hủy hoại bởi bradikinase → Hủy hoại bởi kininase"
+        }
+      ],
+      "dapAnDung": [
+        "C",
+        "E",
+        "F"
+      ],
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Câu 13: Phát biểu nào không có trong quá trình điều hòa viêm?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C3a, C5a bị hủy hoại bởi carboxypeptidase"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "LT và histamine bị hủy hoại bởi histaminase và arylsulphatase từ BCAT"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá trình kiểm soát có tác động qua lại giữa các hệ thống"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có nhiều chất hỗ trợ làm tăng quá trình đáp ứng viêm"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Câu 14: Hiện tượng nào không nằm trong viêm cấp?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn tuần hoàn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn chuyển hóa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tổn thương tổ chức"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng sinh tế bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Ức chế hệ thần kinh dinh dưỡng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Câu 15: Chọn phát biểu đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xung huyết động mạch do dãn các tiểu ĐM gây tăng áp lực vi tuần hòan theo cơ chế thần kinh ( phản xạ sợi nhánh) và thể dịch."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sau tổn thương khoảng 10p bắt đầu xuất hiện histamine"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sự ứ trệ vi tuần hoàn gây rối loạn dinh dưỡng tại ổ viêm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thành phần của dịch viêm cho phản ứng Rivalta âm tính"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Câu C: gây rối loạn tuần hoàn và dinh dưỡng tại ổ viêm",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Đâu không phải là chất gây hóa hướng động?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sản phẩm phụ của C3a, C5a"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phức hợp C5, C6, C7 đã hoạt hóa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kallicrein và Plasminogen activator"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "PG và LT"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Histamine"
+        },
+        {
+          "kyHieu": "F",
+          "noiDung": "Fibrinopeptid"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Thuốc kháng viêm thuộc họ non- steroid sẽ ức chế enzyme nào ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cyclooxygenase"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "5 – Lipoxygenase"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "12 – Lipoxygenase"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phospholipase"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Thuốc kháng viêm thuộc họ steroid sẽ ức chế enzyme nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cyclooxygenase"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "5 – Lipoxygenase"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "12 – Lipoxygenase"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phospholipase"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Chọn phát biểu sai\ni) Tổn thương nguyên phát tại ổ viêm là do các rối loạn chuyển hóa và bạch cầu gây viêm\nii) Bình thương các mô được che chở bởi protease nhưng khi BC tiết ra HOCl thì sẽ gây tổn thương mô liên kết\niii) Ở giai đoạn thành lập mô hạt có sự tăng sinh sợi collagen, sợi fibrin,.. sau cùng biến thành tổ chức xơ\niv) Tại ổ viêm người ta thấy nhiểm toan là do BC tiết HOCl\nv) Thuốc kháng viêm non – steroid chỉ tác động lên BCTT",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "5"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Đâu không phải là tác động của corticoid?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chống Phospholipase A2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm bám dính vào tb nội mô"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ức chết TB B, hoạt hóa tb T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ức chế sự thành lập mô sẹo"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Ức chế tb B và T",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Các triệu chứng lâm sàng điển hình của viêm được mô tả bởi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Virchow"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Celcus"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Metchnikoff"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "J.Hunter"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Hiện tượng thực bào đã được mô tả bởi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Conheim"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Virchow"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Metchnikoff"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Morgani"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Trong suốt nhiều thế kỷ, người ta cho rằng viêm là một phản ứng có hại do gây đau, nóng sốt… Vậy ai là người đầu tiên bác boe quan điểm trên khi cho rằng viêm là phản ứng không đặc hiệu hoàn toàn có lợi cho cơ thể?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Morgani"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Virchow"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "J.Hunter"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Harvey"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Phát biểu nào sau đây không đúng về các chất trung gian:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Prostagladin là sản phẩm chuyển hóa từ acid arachidoic"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bradykinin đều có khả năng gây giãn mạch và gây đau"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Histamin là chất trung gian gây giãn mạch trong suốt quá trình viêm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Leucotrient không những có tác dụng như histamin mà còn là chất hóa hướng động Câu 5: Thuốc kháng viêm không steroid không có đặc điểm nào sau đây:"
+        },
+        {
+          "kyHieu": "A",
+          "noiDung": "Chỉ tác động lên bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ức chế con đường tạo Leucotriene từ archidoic acid"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Aspirin, paracetamol đều là những thuốc thuộc loại này"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không loại trừ được tác nhân gây viêm"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (B, C)"
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Cho một số phát biểu về hiện tượng thực bào:\n1. Được mô tả bởi Metchnikoff\n2. Đại thực bào là tế bào xuất hiện đầu tiên tại ổ viêm\n3. Bạch cầu đa nhân trung tính không thể thực bào trong suốt quá trình viêm\n4. Hiện tượng sốt nhẹ giúp tối ưu hóa sự thực bào\n5. Đại thực bào mất khả năng thực bào khi ổ viêm bị nhiễm toan\nSố phát biểu sai là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Bạch cầu có thể thoát mạch là nhờ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các chất bám dính trên bạch cầu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các chất hóa hướng động"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có kích thước đủ nhỏ đi lọt qua khe giữa các tế bào nội mô"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Chọn phát biểu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Biểu hiện sốt trong viêm cấp là do các độc tố của vi khuẩn tiết ra"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sốt cao giúp tối ưu hóa điều kiện thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Luôn phải hạ sốt vì sốt sẽ gây hại cho cơ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chất gây sốt có bản chất giống với IL-1"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Chất nào sau đây không phải chất hóa hướng động",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "ECF"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "N-fomil-oligopeptid"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Histamin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Prostagladin"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Phát biểu nào sau đây sai khi nói về dịch viêm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Do sự ứ máu dẫn đến tăng áp suất keo"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Xuất hiện do tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phản ứng Rivalta +"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Là hàng rào phòng thủ để tiêu diệt các yếu tố gây viêm"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Tăng áp suất thủy tĩnh",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Cho các phát biểu về tế bào mast:\n1. Có chứa các hạt ái kiềm tương tự như bạch cầu ái kiềm\n2. Khi bị kích thích sẽ phóng hạt để giải phóng các hóa chất trung gian như histamin, serotonin…\n3. Không chỉ có khả năng giải phóng các chất sẵn có mà còn có thể tổng hợp được prostagladin, leucotriene\n4. Trên bề mặt đa phần là các thụ thể FcεRII nên có ái lực cao với IgE\n5. Phần lớn tồn tại ở trong mô trong khi bạch cầu ái kiềm chủ yếu có ở trong máu.\nSố phát biểu sai là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "0"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "3"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Hiện tượng nào không có trong rối loạn vận mạch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Co mạch trong thời gian ngắn do phản xạ thần kinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dãn mạch do các chất trung gian"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Xung huyết tĩnh mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ứ máu do huyết khối"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Yếu tố nào sau đây ít ảnh hưởng đến quá trình hàn gắn vết thương sau viêm?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tuổi tác"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giới tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh lý đi kèm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Dùng nhiều thuốc chống viêm"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Dinh dưỡng kém"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Phát biểu nào sau đây là sai khi nói về viêm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm không có sự tham gia trực tiếp của các yếu tố miễn dịch đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Viêm là hàng rào đầu tiên thuộc miễn dịch bẩm sinh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm là biểu hiện cục bộ của phản ứng toàn thân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm thường được xem là có hại về mặt lâm sàng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Phù viêm có tác động tốt đối với viêm vì những lý do sau, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Làm loãng các yếu tố độc hại"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ngăn chặn sự lan tràn của các vi sinh vật có hại"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mang đến nhiều globulin miễn dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tạo điều kiện hóa hướng động các bạch cầu"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Trong rối loạn vận mạch, nguyên nhân gây tình trạng ứ máu thường không phải do:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng độ nhớt máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào nội mô bị phì đại"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu bám vào thành mạch gây tăng má sát."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Co thắt cơ trơn xung quanh do hóa chất trung gian"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Tế bào nào sau đây thường đóng vai trò chủ đạo trong thời gian đầu của phản ứng viêm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu đa nhân trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu ái toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào B"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Tình trạng 32, do các nguyên nhân sau đây, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm bạch cầu do thuốc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu không vận động được"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Do dùng corticoids"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Do dùng kháng viêm không steroid"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Do đái tháo đường (Miễn dịch – Sinh lý bệnh, tr. 190)"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Các Prostagladin (PG) và các leucotriene (LT) đều có khả năng tăng tính thấm thành mạch mạnh, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "PGE1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "PGE2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "LTB4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "LTC4"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Corticoids không có tác dụng nào sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm tổng hợp Prostagladin, leucotriene, thromboxan"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ức chế tế bào B, T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ức chế men cyclooxygenase"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ức chế thành lập mô sẹo."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Tác nhân nội sinh nào sau đây gây ra viêm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vi khuẩn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tắt mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhiệt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hóa chất"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "Biểu hiện không có ở phản ứng viêm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sưng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn chức năng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chóng mặt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đau"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "Nhận xét nào sau đây là đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Về mặt lâm sàng, viêm là phản ứng có lợi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Theo Virchow, viêm là phản ứng toàn thân"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Theo quan niệm ngày nay, viêm là phản ứng cục bộ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Về mặt sinh lý bệnh, viêm là phản ứng có lợi nhưng cũng có thể có hại"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Kết quả nào sau đây không xảy ra sau quá trình viêm cấp:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ung thư"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hình thành abces"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hồi phục"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm mạn"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Hệ thống nào sau đây không phải là hệ thống protein huyết tương:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kinin"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bổ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đông máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tuần hoàn"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Khi tế bài mast được kích thích, hóa chất nào sau đây được phóng thích ngay tức khắc:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Prostaglandin"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Leukotrien"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Histamine"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cytokine"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "Tác nhân nào dưới đây không thể hoạt hóa bổ thể:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgA, IgG vón cục"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lactose tong vỏ vi khuẩn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Manose trong vỏ vi khuẩn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phức hợp KN-KT"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Thành phần bổ thể nào sau đây gây opsonin hóa:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C3a B. C3b"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C5a"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C5b"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Vai trò nào trong đáp ứng viêm không thuộc hệ thống đông máu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Làm ngưng chảy máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giữ VK ở nơi có sự thực bào mạnh nhất"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phá hủy tế bào vi khuẩn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tạo khung cho sự lành vết thương"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "Tác dụng nào sau đây không phải của chất trung gian:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Gây co mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Co cơ trơn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hóa hướng động"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Dịch viêm hình thành chủ yếu do cơ chế nào sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng áp lực thủy tỉnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sung huyết động mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sung huyết tĩnh mạch"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Nguyên nhân nào sau đây không phải của ứ trệ tuần hoàn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng độ nhớt"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng ma sát"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng áp lực thủy tĩnh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Do sự chèn ép"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Rối loạn vận mạch trong viêm cấp nào sau đây là đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng áp lực thủy tĩnh, tăng áp lực keo"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm áp lực thủy tĩnh, giảm áp lực keo"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng áp lực thủy tĩnh, giảm áp lực keo"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm áp lực thủy tĩnh, tăng áp lực keo"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Bạch cầu hướng tới ổ viêm do các hóa chất nào sau đây, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "N-fomil-oligopeptide"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "C3a, C5a"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "LTC4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Protein VK"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Hóa chất nào sau đây gây tiêu hủy đối tượng thực bào, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Neutral protease"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hydrolase"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Myeloperoxidase"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lysozyme"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Thành phần bổ thê nào sau đây được gọi là phản vệ tố:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C3a, C5a"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "C3a, C5b"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C3b, C5a"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C3b, C5b"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Trong quá trình rối loạn vận mạch, hiện tượng nào sau đây xảy ra sớm nhất:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sung huyết động mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sung huyết tĩnh mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ứ trệ tuần hoàn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Co mạch"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Trong quá trình rối loạn vận mạch, hiện tượng nào sau đây xảy ra muộn nhất:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sung huyết động mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sung huyết tĩnh mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ứ trệ tuần hoàn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Co mạch"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Môi trường thực bào tối ưu, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "pH acid"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "380C"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Opsonin hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "pH trung tính"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Nhận xét nào sau đây là chính xác",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "BCTT hoạt động chủ yếu ở giai đoạn sớm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào chịu toan kém"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đai thực bào hoạt động chủ yếu ở giai đoạn sớm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "BCTT chịu toan tốt"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

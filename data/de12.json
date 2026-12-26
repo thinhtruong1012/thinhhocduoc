@@ -1,0 +1,1564 @@
+{
+  "id": "de12",
+  "nhan": "Đề 12",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 13: Đáp ứng miễn dịch chống ung thư",
+  "nguonFile": "Bài-13.pdf",
+  "soCauGoc": 60,
+  "soCauDaChuyen": 60,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Tế bào khi chuyển hóa thành tế bào ung thư thường không biểu lộ thành phần nào sau đây?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MICA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MICB"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MHC I"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sản phẩm của gen yên lặng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Gen yên lặng có khả năng nào sau đây ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kiềm chế, ngăn chặn sự lan tràn virus gây ung thư"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ức chế sự tăng sinh các tế bào ung thư"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Làm bất hoạt các gen kiềm chế khối u"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Chọn câu sai về ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Diễn tiến gồm 5 quá trình → bình thường → quá sản → dị sản → ung thư → di căn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Diễn tiến xấu khi hệ miễn dịch bị suy giảm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Virus EBV là nguyên nhân gây ung thư miễn dịch tế bảo"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không có câu sai"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Phân tử nào là trung gian trong quá trình tế bào NK tiêu diệt tế bào ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MHC II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MICB"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MICC"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Tế bào nào đóng vai trò chính trong đáp ứng miễn dịch chống ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "T CD4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "T CD8"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "FDC"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Yếu tố nào kích hoạt Lympho T gây ra đáp ứng MD chống UT",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào trình diện kháng nguyên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DAMPS"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng nguyên ung thư"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Chất nào sau đây có vai trò làm tăng biểu lộ MHC lớp 1 ở tế bào ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "INF γ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TNF"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Yếu tố nào không gây ức chế tế bào lympho T",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "VEGF"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-10"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TGF β"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-1"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Trong tế bào ung thư xảy ra tăng hoạt IDO( indoleamine 2,3-dioxygenase), chất này có tính chất nào ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thủy phân tryptophan, ngăn cản sự tăng sinh tế bào T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thủy phân acid hyaluronic, hủy hoại mô"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gây di căn ung thư đến các cơ quan khác"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Kiềm hãm gen yên lặng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Chọn câu đúng về tế bào ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ung thư là tế bào đột biến nên rất thu hút hệ miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Biểu lộ các phân tử MHC không điển hình khó có thể nhận biết được bởi Tc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không thể biểu lộ được phân tử MHC lớp 1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Ở những người bị hội chứng DI-George mắc phải tình trạng nào sau đây, trừ ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Dị tật bẩm sinh hạch, lách"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm lympho T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mất đoạn ở nhiễm sắc thể số 22"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm miễn dịch bẩm sinh"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Tế bào ung thư không biểu lộ chất nào sau đây để né tránh đáp ứng miễn dịch ? (sai chữ không)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CTLA 4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "PD 1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Fas"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "RCAS 1"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Nguyên nhân nào dưới đây có thể dẫn đến các tế bào ung thư tăng sinh và diễn tiến xấu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu Adenosin deaminase trong quá trình biệt hóa dòng lympho"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mất vùng nhiễm sắc thể 22q11"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhiễm HIV"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lạm dụng Corticosteoroid"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Tất cả virus gây ung thư dưới đây đều đã có vaccine, ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "HPV"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HBV"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "EBV"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "HCV"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Biện pháp nào không thuộc miễn dịch học trong điều trị ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tiêm vaccin"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Xạ trị"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiêm anti PD1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tiêm anti CLTA 4"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Virus nào sau đây không gây ra ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "HBV"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HIV"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "HTLV-1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "KSHV"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Đáp ứng đối với biến cố đột biến nào dẫn đến ngừng chu trình tế bào",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đáp ứng tổn thương DNA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa oncogene"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng sinh gia tăng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A&B đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Sự cắt ngắn telomere do đáp ứng biến cố đột biến nào ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng sinh tế bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa oncogene"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tổn thương DNA"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A & B đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Hoạt hóa capase do đáp ứng biến cố đột biến nào ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đáp ứng tổn thương DNA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa oncogene"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng sinh gia tăng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A&B đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Biện pháp nào không được dung trong điều trị ung thư ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ghép tế bào gốc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hóa trị"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vaccin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Kháng sinh"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Nhận xét nào sau đây là không đúng ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá trình sinh trưởng và chết đi của tế bào bình thường được cân bằng để duy trì số lượng tế bào ổn định ở trong mô"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cá tế bào ung thư không còn đáp ứng với sự phân bào và kiểu soát trong cơ chế phân bào và chết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các tế bào ung thư biểu lộ các kháng nguyên bề mặt đặc trưng gây kích hoạt đáp ứng miễn dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Nhận xét nào sau đây không đúng ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đáp ứng tổn thương DNA → Ngưng chu trình tế bào → sửa chữa DNA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đáp ứng tổn thương DNA → hoạt hóa Capase → chết theo chu trình"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hóa oncogen → cắt ngắn telemrer → lão hóa tế bào sớm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Tế bào nào có vai trò chủ yếu trong đáp ứng miễn dịch chống ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào CD8+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào CD4+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào NK"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Tế bào nào có vai trò phụ trong đáp ứng miễn dịch chống ung thư ??",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD8+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD4+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào NK"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Nhận xét nào sau đây là không đúng về kháng nguyên ung thư?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Protein bị đột biến trong ung thư do tia xạ hay các tác nhân gây ung thư khác là sản phẩm của các gen đột biến"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sản phẩm của oncogen: Protein Ras đột biến rất nhiều"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sản phẩm của gen ức chế UT: Protein 53 đột biến rất nhiều"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Protein E5,E6 của HBV trong ung thư gan"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "E5, E6 của HPV trong ung thư cổ tử cung",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Tế bào NK có thể được hoạt hóa bởi kháng thể nào sau đây",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ig M"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ig A"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ig G1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ig G4"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Tế bào ung thư biểu lộ các phân tử nào sau đây ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-10"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "VEGF"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TGF bêta"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Thay đổi môi trường chuyển hóa trong phạm vi khối u ý là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ung thư biểu lộ phối tự FasL và RCAS1 → tác động lên tế bào T cs các thụ thể tương ứng làm cho ngừng phát triển"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào ung thư không có PAMPs cần để khởi động đáp ứng miễn dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IDO có thể bị tăng hoạt trong ung thư dẫn đến cạn kiệt tryptophan cần thiết cho quá trình tăng sinh của tế bào T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Tế bào ung thư biểu lộ các thụ thể nào sau đây ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CTLA-4 (ligand)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "PD-L1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD40"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Nhận xét nào sau đây là không đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giám sát miễn dịch là các tế bào ung thư thường xuất hiện trong cơ thể nhưng bị loại trừ bởi hệ thống miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ung thư chỉ xuất hiện nếu chung thoát khỏi giám sát miễn dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các thay đổi bề mặt tế bào liên quan đến ung thư là biểu lộ các phân tử bình thường không tìm thấy trong tế bào cơ thể hay không biểu lộ các phân tử có trên các tế bào bình thường"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hậu quả của các biến cố đột biến thì thường rất nguy hại"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Diễn tiến của ung thư nào sau đây là đúng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bính thường → quá sản → dị sản → ung thư → di căn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bình thường → dị sản → quá sản → ung thư → di căn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bình thường → quá sản → dị sản → di căn → ung thư"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bình thường → dị sản → di căn → quá sản → ung thư"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Đặc điểm nào sau đây là của tế bào ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có thể sống mà không cần thể hiện chức năng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có thể sống trong môi trường mà xung quanh là các tế bào không giống chúng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có thể tự sản xuất các GF để tự kích hoạt theo cơ chế autocrin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có quá trình sinh sản và chết đi được điều hòa theo chương trình chết của tế bào"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Hiện nay đã có nhưng vaccin nào chống virus gây ung thư là ngoại trừ ??",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "HBV"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HCV"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "HPV"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "EBV"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Các cách tiếp cận trong miễn dịch học trong điều trị ung thư",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vaccin với kháng nguyên virus"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chuyển thụ động kháng thể hay lympho T chống ung thư"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gây miẽn dịch với vaccin chống ung thư"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Khóa cơ chết ức chế DUMD để hoạt hóa DUMD chống ung thư"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Các MHC không điển hình biểu lộ trên tế bào ung thư gồm có ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MICA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MICB"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MICE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Nhận xét nào sau đây là không đúng về đáp ứng miễn dịch chống ung thư của CD8+ ??",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ung thư không có PAMPs nhưng khi chết vẫn giải phóng DAMPs nên được các APC ăn và hoạt hóa tế bào T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào trình diện KN nhận ra KN ung thư trên tế bào ung thư nên có thể nuốt KN đó hoặc nuốt cả tế bào ung thư và trình diện cho tế bào T → tế bào ung thư bị diện bởi tế bào T CD8+ chuyên biệt với ung thư"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tc nhận ra KN Ung thư trên tế bào trình diện KN và được biệt hóa bởi quá trình nhận diện thẳng KN ung thư của tế bào trình diện kháng nguyên"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Cơ chế né tránh của tế bào ung thư gồm có bao nhiêu cơ chế được đề cập đến trong bài giảng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "6"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "7"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "HPV gây ra bệnh gì",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ung thư cổ tử cung"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ung thư vú"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ung thư gan"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ung thư bạch cầu dòng lympho"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Khi trong cơ thể có protein EBNA với số lượng lớn thì làm chúng ta liên tưởng đến việc bệnh nhân sẽ bị bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ung thư cổ tử cung"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ung thư gan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ung thư dòng lympho"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ung thư vú"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Tế bào NK được hóa tác nhờ các cơ chế nào sau đây ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ung thư giảm biểu lộ MHC lớp I → giảm hoạt hóa thụ thể ức chế của NK"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào ung thư biểu lộ các phân tử MHC không điển hình → hoạt hóa thụ thể kích hoạt của NK"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào ung thư được gắn với Fc của Ig G làm hoạt hóa tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Đa số các tác nhân gây ung thư là gây tổn thương:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "DNA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ribosome"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Protein"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "phagosome"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "cơ chế nội tế bào ức chế khối u là, Ngoại Trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sửa chữa DNA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào chết theo chu trình"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lão hóa tế bào sớm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Để cho tế bào di căn"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "Phát biểu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ung thư thường xuất hiện trong cơ thể nhưng bị loại trừ bởi hệ thống MD"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HPV là virus gây ung thư gan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào bình thường sẽ biểu hiện MICA,MICB trên bề mặt tb"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Phát biểu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ung thư giảm biểu hiện MHC lớp 2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào ung thư thường xuất hiện trong cơ thể nhưng bị loại trừ bởi hệ thống MD"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ung thư chỉ xuất hiện nếu chúng thoát khỏi giám sát MD"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào ung thư biểu lô các phân tử bình thường không tìm thấy trong tế bào cơ thể"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Phân loại kháng nguyên ung thư có mấy loại",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Các tế bào nào tham gia vào cơ chế diệt tế bào ung thư?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho Treg"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho Th"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "Phát biểu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phần lớn các cơ chế ĐUMD trong diệt VSV không có hiệu quả trong tiêu diệt tb ung thư"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Protein P53 đột biến là một trong số nguyên nhân gây ra ung thư"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trong quá trình sinh trưởng của lympho T gần như không cần đến Trytophan"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tb NK tham gia vào giết tb ung thư"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Tế bào ung thư không có Pamps.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Khi tế bào ung thế chết đi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giải phóng Pamps"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giải phóng Damps"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giải phóng cả Damps và Pamps"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "Tất cả các tế bào sau khi chết đều giải phóng Damps?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Tế bào đóng vai trò chính trong diệt tế bào ung thư:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TCD8+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TCD4+"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào B"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Phát biểu sai về cơ chế tránh ĐUMD của tb ung thư:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ung thư có Pamps để kích hoạt ĐUMDBS"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "KN UT có khuynh hướng bị loại bỏ dần qua việc tiêu diệt các tế bào biểu lộ KN này"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TGF beta ức chế tua trưởng thành"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho Tc là tb chính diệt tb ung thư"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Thiếu trytophan thì:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kích thích sự tăng trưởng của tb B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kích thích sự tăng trưởng của tb T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "ức chế tăng sinh lympho T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "không ảnh hưởng tới hệ MD"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Tế bào ung thư tăng biểu lộ phối tử FasL và RCAS1:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "ức chế tăng sinh lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "bất hoạt lympho T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ngừng phát triển lympho T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "ức chế hoạt hóa, tăng sinh và biệt hóa lympho T"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Tế bào ung thư tăng biểu lộ phối tử CTLA-4 và PD-L1:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "ức chế tăng sinh lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "bất hoạt lympho T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ngừng phát triển lympho T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "ức chế hoạt hóa, tăng sinh và biệt hóa lympho T"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "EBV là virus gây bệnh:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "U lympho"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ung thư cổ tử cung"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ung thư gan"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu ác tính"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Đã có vaccin phòng :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "HBV"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HCV"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "EVB"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "HTLV-1"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A,B,C đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Phát biểu sai về phòng ngừa,điều trị ung thư :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tạo ra Anti PD-1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "ức chế hoạt động của TCD8+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hóa hoạt động của TCD4+"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tb tua với KN ung thư được tiêm vào cơ thể để hoạt hóa lympho T"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Cơ chế tránh đáp ứng MD của tb ung thư là :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chọn lọc MD dẫn đến tb đột biến thoát khỏi ĐUMD"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào ung thư biểu hiện phối tử FasL, RCAS1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thay đồi môi trường chuyển hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Tế bào ung thư giảm biểu lộ HLA lớp 1 :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "ĐTB dễ dàng thực bào và tiêu hủy"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "It bị tấn công bởi Tc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ít bị tấn công bởi tb NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

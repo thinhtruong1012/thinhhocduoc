@@ -1,0 +1,5115 @@
+{
+  "id": "de13",
+  "nhan": "Đề 13",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Tổng hợp trắc nghiệm Sinh lý bệnh - Miễn dịch",
+  "nguonFile": "Trắc nghiệm SLB.pdf",
+  "soCauGoc": 184,
+  "soCauDaChuyen": 184,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "I - Câu 1",
+      "noiDung": "Tính chất nào sau đây KHÔNG phải là đặc điểm của môn học sinh lý bệnh? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tính duy tâm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tính tổng hợp"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tính tích hợp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tích thực nghiệm"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Sinh lý bệnh - miễn dịch là một môn khoa học, theo trường phái duy VẬT, không\nphải duy tâm.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "I - Câu 2",
+      "noiDung": "Nguyên nhân và bệnh trong khái niệm bệnh nguyên quan hệ theo nguyên lý của cặp phạm trù nào? (Đề 4) (Đề YCHT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cái chung - cái riêng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nội dung - hình thức"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhân - quả"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bản chất- hiện tượng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "I - Câu 3",
+      "noiDung": "Bước nào sau đây không thuộc phương pháp thực nghiệm y học? (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thí nghiệm chứng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tra cứu y văn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quan sát"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đặt giả thuyết"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "I - Câu 4",
+      "noiDung": "Vòng xoắn bệnh lý có đặc điểm nào sau đây? (Đề 4) (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Làm tình trạng bệnh ngày càng nặng hơn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có trong mọi quá trình bệnh lý"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khâu trước tác động lên khâu sau"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chấm dứt khi mất yếu tố bệnh nguyên"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "- Quá trình bệnh lý thường tiến triển qua nhiều giai đoạn - các khâu.\n- Các khâu liên tiếp theo một trình tự có liên quan mật thiết với nhau.\n- Nếu khâu sau tác dụng ngược trở lại khâu trước → làm tình trạng bệnh ngày\ncàng nặng hơn —> Vòng xoắn bệnh lý",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "II - Câu 1",
+      "noiDung": "Đặc điểm nào sau đây của MD thích nghi? (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Không có tính đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có từ sinh vật đơn bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đáp ứng nhanh tức thì"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có trí nhớ miễn dịch"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "3 tính chất của MDTN:\n- Tính phân biệt cấu trúc bản thân và cấu trúc ngoại lai\n- Tính đặc hiệu KN -KT\n- Trí nhớ MD",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "II - Câu 2",
+      "noiDung": "Tế bào nào thuộc miễn dịch bẩm sinh nhưng liên hệ khăng khít với miễn dịch thích nghi? (Đề 4) (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TB mast"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "BC trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TB NK"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Sự hợp tác chặt chẽ giữa MD bẩm sinh và MD thích nghi của cả thành phần\ndịch thể và tế bào. ĐTB tuy thuộc MD bẩm sinh song lại hợp tác với\nlymphocyte của MD thích nghi qua chức năng xử lý và trình diện kháng\nnguyên.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "II - Câu 3",
+      "noiDung": "Bản chất của một phân tử kháng thể là gì? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lipoprotein"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Glycoprotein"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Globulin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Albumin"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Sách Miễn dịch - Sinh lý bệnh trang 41 đoạn đầu",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "II - Câu 4",
+      "noiDung": "Bảo vệ cơ thể chống lại các vi sinh vật nội bào là nhờ vào: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bổ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hàng rào niêm mạc"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "MD TB chống lại các vi sinh vật đã xâm nhập vào trong tế bào ký chủ => Nội bào\nSách Miễn dịch đại cương - Trang 4 - Dòng đầu mục 4.1",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "II - Câu 5",
+      "noiDung": "Sự chọn lọc clone xảy ra khi kháng nguyên tiếp xúc với (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu hạt trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào mast"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào lympho T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào lympho B"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bạch cầu ái kiềm"
+        },
+        {
+          "kyHieu": "F",
+          "noiDung": "C và D đều đúng"
+        }
+      ],
+      "dapAnDung": "F",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 8 - Hình 4",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "II - Câu 6",
+      "noiDung": "Bệnh nhân tiếp xúc lần đầu với kháng nguyên, cơ thể sẽ có kháng thể đặc hiệu sau: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "10 phút"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1 giờ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "2-7 ngày D. 1-3 tuần E. 3-5 tuần"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 13 - Hình 6",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: dòng CHỌN ghi D, chữ đỏ tô C"
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "II - Câu 7",
+      "noiDung": "Tế bào nào sau đây sản xuất ra kháng thể? (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào lympho T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tương bào"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 9",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "II - Câu 8",
+      "noiDung": "Dấu ấn miễn dịch nào giúp nhận diện lympho T? (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD20"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cytokeratin"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD138"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD31"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Đáp án khác"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 35",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "II - Câu 9",
+      "noiDung": "CD20 giúp nhận diện tế bào nào sau đây? (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B ở mô hạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho B ở mô lách"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B, C đều đúng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A, B, C đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Không tìm thấy trong sách, slide",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "II - Câu 10",
+      "noiDung": "Dấu ấn hóa mô miễn dịch nào nhận diện tương bào? (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD20"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cytokeratin"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD138"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD31"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Đáp án khác"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Không tìm thấy trong sách, slide",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "II - Câu 11",
+      "noiDung": "Dấu ấn hóa mô miễn dịch nào giúp nhận diện tế bào nội mô mạch máu? (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD20"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cytokeratin"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD138"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD31"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Đáp án khác"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "III - Câu 1",
+      "noiDung": "Cấu trúc nào sau đây là cơ quan lympho ngoại vi ? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tuyến ức"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lách"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tủy xương"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Túi Fabricius"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide 25 - Miễn dịch bẩm sinh (không đặc hiệu)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "III - Câu 2",
+      "noiDung": "Kháng thể IgE có hoạt tính nào sau đây ? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chỉ có thể thực hiện khi có sự tham gia trực tiếp của lympho T."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chỉ có thể thực hiện khi có sự tham gia trực tiếp của tế bào NK."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chỉ có thể thực hiện khi có sự tham gia trực tiếp của lympho B."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chỉ có thể thực hiện khi có sự tham gia trực tiếp của tế bào mast."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Sách trang 15 Đoạn kế cuối cột trái",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "III - Câu 3",
+      "noiDung": "Cytokine nào giúp lympho T nhân dòng? (Đề 4) (Đề 18/1/2021) (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-5"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-2"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "IL-2 (Interleukin-2): Là một cytokine có vai trò quan trọng trong việc kích thích\nsự tăng sinh và phân chia của các tế bào lympho T.\nKhi tế bào T được kích hoạt, nó sẽ tiết ra IL-2 và đồng thời biểu hiện thụ thể IL-2\ntrên bề mặt. IL-2 sẽ liên kết với thụ thể này, tạo ra một vòng phản hồi dương, kích\nthích tế bào T nhân lên nhanh chóng, tạo ra một quần thể các tế bào T có cùng đặc\nhiệu kháng nguyên (clon).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "III - Câu 4",
+      "noiDung": "Điều nào sau đây không đúng khi nói về bệnh lý tự miễn? (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đái tháo đường type 1 là 1 vd về bệnh tự miễn do KT tấn công và phá hủy…"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ngay cả khi có yếu tố di truyền, một ng ko thể phát triển bệnh tự miễn mà không…"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các rối loạn tự miễn dịch có thể làm cuộc sống của ng bệnh trở nên khó khăn…."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hệ thống MD hoạt động quá mức, cơ thế tấn công và làm hỏng các mô của…."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trong chọn lọc âm tính ở tb T ở Thymus\nTế bào T nào nhận diện KN của bản thân trình diện lên HLA của chính nó —> bị\nloại bỏ nếu ko sẽ gây bệnh tự miễn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "III - Câu 5",
+      "noiDung": "Trong giai đoạn chọn lọc âm tính ở tuyến ức, lympho T nào bị loại trừ? (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhận tín hiệu từ tb trình diện kháng nguyên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhân diện kháng nguyên lạ trình diện trên HLA của bản thân"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhận diện kháng nguyên bản thân trình diện trên HLA của bản thân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhận diện HLA của bản thân"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Trong chọn lọc âm tính ở tb T ở Thymus\nTế bào T nào nhận diện KN của bản thân trình",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "III - Câu 6",
+      "noiDung": "Cấu trúc nào sau đây là cơ quan lympho trung ương? (Đề 4) (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Màng Payer"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tủy xương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lách"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "IV - Câu 1",
+      "noiDung": "Đặc điểm nào sau đây là của miễn dịch bẩm sinh? (Đề YHCT) (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có trí nhớ miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có tính đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có từ lúc mới sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có từ động vật có xương sống"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "IV - Câu 2",
+      "noiDung": "Đặc điểm nào sau đây KHÔNG phải của miễn dịch bẩm sinh? (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có rất sớm từ đơn bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đáp ứng tức thì"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gồm nhiều thành phần tế bào và dịch thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có trí nhớ miễn dịch"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "IV - Câu 3",
+      "noiDung": "Thụ thể nào sau đây KHÔNG phải của miễn dịch bẩm sinh? (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Toll-like receptor (TLRs)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "C-type lectin receptor (CLRs)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "NOD-like receptor (NLRs)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "T Cell receptor (TCR)"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Xem các thụ thể của Miễn dịch bẩm sinh (Sách Miễn dịch đại cương - Trang 40 +\n41)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "IV - Câu 4",
+      "noiDung": "Thành phần nào sau đây KHÔNG thuộc miễn dịch bẩm sinh? (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chất nhầy trong đường hô hấp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Globulin miễn dịch"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 42 + 45",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "IV - Câu 5",
+      "noiDung": "Cơ chế nào làm hoạt hóa tế bào NK (Natural Killer) để diệt tế bào nhiễm virus? (Đề 3-2-2022) (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào nhiễm giảm biểu lộ MHC lớp I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào nhiễm bị hoại tử"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào nhiễm chết theo chương trình"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào nhiễm giảm biểu lộ phối tử cho thụ thể hoạt hóa"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Hình B Slide 29 - Miễn dịch bẩm sinh (không đặc hiệu)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "IV - Câu 6",
+      "noiDung": "Tác dụng của ÌN-gamma do lympho Th1 tiết ra là gì? (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kích thích lympho B sản xuất IgE"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa tb mast"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hóa đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hoạt hóa eosinophil(bạch cầu ái toan)"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "IV - Câu 7",
+      "noiDung": "Hậu quả nào là đáp ứng miễn dịch có hại ? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lành bệnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đề kháng tự nhiên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đề kháng thu được"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thải ghép"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "IV - Câu 8",
+      "noiDung": "Cấu trúc của tế bào tổn thương được hệ thống miễn dịch bẩm sinh nhận diện gọi là gì? (Đề 3-3-2022) (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "PAMP"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DAMP"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "PRR"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Toll-like receptor"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Xét ý A: PAMPs là kiểu mẫu phân tử liên quan đến tác nhân gây bệnh => A: Sai\nXét ý B: DAMPs là kiểu mẫu phân tử liên quan đến tổn thương => B: Đúng\nXét ý C: PRR là thụ thể nhận diện mẫu => C: Sai\nXét ý D: Toll-like receptor (TLRs) nhận diện nhiều thành phần khác nhau của vi\nsinh vật => D: Sai.\n(Slide 5, 6 - Miễn dịch bẩm sinh (không đặc hiệu)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "IV - Câu 9",
+      "noiDung": "Hệ thống MD bẩm sinh nhận diện PAMP và DAMP bằng cấu trúc gì? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lysozyme"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "PRR"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cytokine"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "PRR (pattern recognition receptors) – Thụ thể nhận diện mẫu, gồm:\n- Dạng hòa tan: Thụ thể PRR gắn vào PAMPs trên KN gây bệnh → ly giải KN\n- Dạng gắn trên tế bào: Thụ thể PRR gắn vào PAMPs trên TB MD → hoạt hóa\nTB miễn dịch → giải phóng cytokines.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "IV - Câu 10",
+      "noiDung": "Tế bào mast có đặc điểm nào sau đây ? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phóng thích histamin gây co mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bị hoạt hóa bởi nọc rắn, ong"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chỉ hiện diện trong mạch máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không liên quan với dị ứng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Xét ý A: Histamin gây GIÃN mạch, không phải co mạch => A: Sai\nXét ý B: Nọc rắn, ong là dị nguyên gắn vào tạo liên kết chéo giữa các phân tử IgE\nđể hoạt tác tế bào mast\nXét ý C: Tế bào mast nằm trong tổ chức\nXét ý D: Tăng phản ứng viêm trong dị ứng => D: Sai.\n(Sách Miễn dịch - Sinh lý bệnh trang 15 - đoạn 2 + 3 cột trái)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "IV - Câu 11",
+      "noiDung": "Tế bào mast có đặc điểm nào sau đây? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Khi bị kích thích sẽ phóng hạt"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có kháng thể IgG trên bề mặt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hiện diện chủ yếu trong máu ngoại vi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Làm giảm cường độ phản ứng viêm"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Xét ý B: Kháng thể IgE trên bề mặt, không phải IgG => B: Sai\nXét ý C: Tế bào mast nằm trong tổ chức, không phải máu ngoại vi => C: Sai\nXét ý D: Tăng cường phản ứng viêm trong dị ứng => D: Sai\n(Sách Miễn dịch - Sinh lý bệnh trang 15 - đoạn 2 + 3 cột trái)",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "IV - Câu 12",
+      "noiDung": "Bạch cầu ái kiềm có các đặc điểm nào sau đây? (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bào tương có hạt bắt màu toan"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tỉ lệ rất cao trong máu ngoại vi"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chứa nhiều chất trung gian gây viêm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hiện diện chủ yếu trong mô"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "- D là tế bào mast\n- BC ái kiềm (Basophil):\n+ Tham gia phản ứng phản vệ và dị ứng tương tự tế bào mast\n+ Có IgE trên bề mặt do có thụ thể FceR1 (giống tb mast) →IgE tiếp xúc\nvới dị nguyên → giải phóng hạt và hóa chất trung gian(histamin,\nserotonin, leucotrien, rostaglandin…) → kích hoạt viêm",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "IV - Câu 13",
+      "noiDung": "Thành phần nào sau đây thuộc hàng rào sinh học của miễn dịch bẩm sinh? (Đề 3-3-2022) (Đề 18-1-2021) (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vi khuẩn cộng sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lớp nhầy trên niêm mạc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Acid béo trong tuyến bã"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lớp keratin trên da"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Xét ý B: Lớp nhầy trên niêm mạc là hàng rào vật lý => B: Sai\nXét ý C: Acid béo trong tuyến bã là hàng rào hóa học => C: Sai\nXét ý D: Lớp keratin trên da là hàng rào vật lý => D: Sai\nSlide 13 - 14 - Miễn dịch bẩm sinh (không đặc hiệu)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "IV - Câu 14",
+      "noiDung": "Thành phần nào thuộc hàng rào cơ học của miễn dịch bẩm sinh? (Đề 4) (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vi khuẩn cộng sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lysozyme trong nước mắt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "pH toan trong dịch âm đạo"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phản xạ ho, hắt hơi"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "IV - Câu 15",
+      "noiDung": "Thành phần nào thuộc hàng rào hóa học của MD bẩm sinh? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lớp da Defensin trong lớp thượng bì"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lớp niêm mạc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhu động ruột"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Các câu còn lại thuộc hàng rào vật lý cơ học.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "IV - Câu 16",
+      "noiDung": "Thành phần nào sau đây thuộc hàng rào vật lý của miễn dịch bẩm sinh? (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Dịch vị"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lysozyme trong nước mắt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Acid béo kháng khuẩn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào biểu mô"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "3 đáp án còn lại là hàng rào hóa học\n- Hàng rào vật lý , cơ học:\n+ Keratin trên bề mặt da, chất nhầy trên niêm mạc ngăn chặn nhiễm khuẩn\n+ Tế bào bờ bàn chải ở khí đạo quét sạch và tống ra ngoài bụi bặm, vi\nkhuẩn…\n+ Nhu động và sự lưu thông ở đường tiêu hoá, tiết niệu… hạn chế sự\nnhiễm khuẩn\n- Hàng rào sinh học\n+ Các hóa chất trong dịch tiết tự nhiên có tác dụng diệt khuẩn\n+ Các VK cộng sinh không gây bệnh trên da, niêm",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "IV - Câu 17",
+      "noiDung": "Lympho B được giáo dục và chọn lọc ở cơ quan nào? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lách"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tuyến ức"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tủy xương"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Sách Miễn dịch - Sinh lý bệnh trang 12 - Đoạn 2 cột phải",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "IV - Câu 18",
+      "noiDung": "Thành phần nào thuộc miễn dịch bẩm sinh nhưng liên hệ khăng khít với miễn dịch thích nghi? (Đề 3-3-2022) (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào mast"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu trung tính"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Slide 34 - Miễn dịch bẩm sinh (không đặc hiệu)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "IV - Câu 19",
+      "noiDung": "Kháng thể tạo ra do vaccine Covid-19 có hiệu quả bảo vệ cơ thể như thế nào? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ngăn chặn sự phá hủy tế bào vật chủ do virus gây ra"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ngăn chặn sự xâm nhiễm của virus vào các tế bào lân cận"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiêu diệt tế bào bị nhiễm virus"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ngăn chặn sự tổng hợp protein của virus bên trong tế bào vật chủ"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "IV - Câu 20",
+      "noiDung": "Khi chủng ngừa, khả năng hoạt tác của bổ thể sẽ thế nào? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Không đổi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tùy thuốc chủng ngừa"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "IV - Câu 21",
+      "noiDung": "Người ta tìm thấy lớp kháng thể nào sau đây trong máu của thai nhi? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgM từ mẹ truyền sang con"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgG từ mẹ truyền sang con"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgG do thai nhi tự tổng hợp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgM có sẵn trên lympho B"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Sách Miễn dịch đại cương - trang 116",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "IV - Câu 22",
+      "noiDung": "Miễn dịch bảo vệ cơ thể trẻ trong những tháng đầu sau sinh là: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch bẩm sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch thích nghi"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch chủ động"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch bị động"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Miễn dịch bẩm sinh có sẵn từ khi mới sinh ra => A: Đúng\n(Sách Miễn dịch đại cương - 2 dòng đầu đoạn 3 trang 38)\nTình trạng miễn dịch ở trẻ sơ sinh là ví dụ điển hình cho miễn dịch thụ động\n=> D: Đúng\n(Sách Miễn dịch đại cương - 2 dòng đầu trang 6)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "IV - Câu 23",
+      "noiDung": "Một em bé 7 tháng tuổi bị nổi mày đay sau lần đầu ăn cháo tôm. Theo bạn, kháng thể nào sẽ được tìm thấy nhiều nhất trong máu của bé? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgD"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgA"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgG"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Mới nhiễm sẽ có IgM nhiều do kháng thể sản xuất ban đầu thuộc lớp IgM, sau đó\nmới chuyển sang IgG, IgA, IgE.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "IV - Câu 24",
+      "noiDung": "Bác sĩ nghi ngờ bệnh nhân bị viêm mũi dị ứng. Bác sĩ sẽ cho bệnh nhân làm xét nghiệm định lượng nồng độ kháng thể nào sau đây? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgD"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Mới nhiễm sẽ có IgM nhiều do kháng thể sản xuất ban đầu thuộc lớp IgM, sau đó\nmới chuyển sang IgG, IgA, IgE.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "IV - Câu 25",
+      "noiDung": "Cấu trúc nào là thụ thể nhận diện kháng nguyên của tế bào lympho B? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "FcR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ti + CD3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "S-IgM S-IgD Igab"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "EBV-R"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Xét ý A: FcR là thụ thể của phần Fc của IgG, có thể xuất hiện ở TB đơn nhân\nkhác, tế bào NK => A: Sai\nXét ý B: Ti + CD3 = TCR (thụ thể đặc hiệu KN của tế bào T)\n+ Ti là 2 chuỗi polipeptid alpha và beta + CD3 complex là 5 chuỗi polypeptid\n=> B: Sai\nXét ý C: S-Ig là thụ thể KN, ta có thể nhận diện tế bào B nhờ nhờ dấu ấn S.Igs.\n=> C: Đúng\nXét ý D: EBV-R là thụ thể với Epstein-Barr virus, làm tế bào bất tử, nhân lên liên\ntục, dễ tạo ung thư => D: Sai\n(Sách Miễn dịch - Sinh lý bệnh trang 19) (Slide)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "IV - Câu 26",
+      "noiDung": "Cơ chế nào điều hòa đáp ứng miễn dịch dịch thể liên quan đến mảnh Fc? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các lympho B tự chết theo chương trình sau khi sản xuất kháng thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ức chế sản xuất kháng thể nhờ vào thụ thể FcR trên lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trung hòa và loại bỏ kháng nguyên bằng cơ chế opsonin hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phong tỏa và ức chế kháng nguyên gắn vào kháng thể màng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Sách Miễn dịch đại cương cuối trang 129 + đầu trang 130: Cùng lúc đó, phần Fc\ncủa IgG sẽ được một tế bào lympho B khác nhận diện thông qua thụ thể Fc RIIB, ức γ\nchế tiết thêm kháng thể.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "V - Câu 1",
+      "noiDung": "Phản ứng quá mẫn loại II có cơ chế miễn dịch nào? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Qua trung gian kháng thể IgE"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Qua trung gian tế bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Do lắng đọng phức hợp miễn dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Qua trung gian kháng thể IgG"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Sách Miễn dịch - Sinh lý bệnh - Trang 113 - Đoạn đầu cột phải",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "V - Câu 2",
+      "noiDung": "Một bệnh nhân được phẫu thuật để nhổ răng khôn, sau đó được kê toa với kháng sinh amoxicillin và thuốc giảm đau có chứa paracetamol để uống tại nhà. Sau khi uống liều thuốc đầu tiên được 15 phút thì người bệnh thấy nổi các hồng ban sẩn phù rải rác ở tay, chân, ngực, 10 phút sau thấy khó thở, thở rít, sưng quang mắt và sưng môi. Đây là phản ứng quá mẫn loại nào? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phản ứng loại I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phản ứng loại III"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phản ứng loại IV"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phản ứng loại II"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Đây là các biểu hiện lâm sàng của quá mẫn type I. Sách Miễn dịch - Sinh lý bệnh\ntrang 111 - đầu trang",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "VI - Câu 1",
+      "noiDung": "Yếu tố nào sau đây có liên quan đến con đường trình diện kháng nguyên qua nhóm phù hợp mô ? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lysosome"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào T CD4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Proteasome"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Kháng nguyên ngoại sinh"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "VI - Câu 2",
+      "noiDung": "Dòng kháng nguyên nào không được trình diện qua nhóm phù hợp mô lớp II? (Đề 3-3-2022)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ung thư"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dị ứng nguyên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Virus"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Độc tố của vi khuẩn"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "VI - Câu 3",
+      "noiDung": "Tín hiệu đồng kích thích của quá trình trình diện kháng nguyên cho lympho T là gì? (Đề 3-3-2022) (Đề 4)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "B7 - CD28"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD40L-CD40"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "ICAM-1 LFA-1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Kháng nguyên-TCR"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "VI - Câu 4",
+      "noiDung": "Kháng nguyên nào sau đây định hướng biệt hóa T CD4+ sơ khai thành Th2? (Đề YHCT)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vi nấm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Virus"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ký sinh trùng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vi khuẩn ngoại bào"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "VII - Câu 1",
+      "noiDung": "Quan sát thực nghiệm dùng bình nước nóng 70 C lăn lên thành bụng thỏ (thỏ được tiêm xanh trypan vào TM rìa tai). Sau 15-20 phút, thành bụng tại nơi áp nóng có biểu hiện phù nề, da dày, sờ nóng có màu đỏ sau chuyển thành xanh, căng da không mất màu xanh. Biểu hiện tại vùng áp nóng là: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm cấp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Viêm mạn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoại tử"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Áp-xe"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Thời gian diễn biến ngắn (dưới 2 tuần) => Viêm cấp",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "VII - Câu 2",
+      "noiDung": "Chất trung gian gây viêm thường có hoạt tính sinh học sau, NGOẠI TRỪ: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Co mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng hóa hướng động"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Co cơ trơn"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Gây dãn mạch, không phải co mạch => A không phải hoạt tính sinh học của chất\ntrung gian gây viêm\nSách Miễn dịch đại cương - Trang 51 - “Histamin … dãn tiểu động mạch và tiểu\ntĩnh mạch”",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "VII - Câu 3",
+      "noiDung": "Giai đoạn muộn nhất của rối loạn vận mạnh trong phản ứng viêm cấp là: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Co mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sung huyết động mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sung huyết tĩnh mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ứ trệ tuần hoàn"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 54 - Đoạn cuối mục 4.1.1",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "VII - Câu 4",
+      "noiDung": "Bạch cầu xuyên mạch để vào phản ứng viêm cấp là nhờ vai trò của: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chất bám dính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chất hóa hướng động"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hóa chất trung gian"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Di chuyển bằng chân"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 55",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "VII - Câu 5",
+      "noiDung": "Các cytokine do các tế bào thực bào tiết ra nhằm kích thích tế bào nội mô mạch máu biểu hiện các phân tử bám dính bạch cầu selectins, integrins, NGOẠI TRỪ: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-8"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TNF"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 55",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "VII - Câu 6",
+      "noiDung": "Các thụ thể trên tế bào thực bào giúp thực bào vi khuẩn ngoại trừ: (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "AbR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": ""
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "PRR"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TCR 𝐶3𝑏𝑅"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Không tìm thấy trong sách, slide",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "VII - Câu 7",
+      "noiDung": "Chọn câu đúng. (MDDC Câu hỏi ngắn)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Biểu hiện tại chỗ của viêm là sưng, đỏ, nóng, đau; biểu hiện toàn thân là sốt, tăng CRP, tăng tốc độ lắng VS của máu."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Biểu hiện tại chỗ của viêm là sưng, đỏ, nóng, đau và rối loạn chức năng; biểu hiện toàn thân là sốt, tăng CRP, tăng tốc độ lắng VS của máu."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Biểu hiện tại chỗ của viêm là sưng, đỏ, nóng, đau; biểu hiện toàn thân là tăng CRP, tăng tốc độ lắng VS của máu nhưng không sốt."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả các câu trên đều sai."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 58 + 59 - Mục 5.1 + 5.2",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: dòng CHỌN ghi D, chữ đỏ tô B"
+    },
+    {
+      "soCau": 61,
+      "nhanGoc": "VII - Câu 8",
+      "noiDung": "Đâu là môi trường tốt nhất cho sự thực bào. (MDDC Câu hỏi ngắn) 𝑜",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "pH trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhiệt độ từ 37 - 39 C"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Opsonin hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả các câu trên đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Sách Miễn dịch đại cương - Trang 56 - Gạch đầu dòng 3",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 62,
+      "nhanGoc": "VIII - Câu 53",
+      "noiDung": "Lý do nào sau khi tiêm chủng đậu bò ta phòng được bệnh đậu mùa (ĐỀ YHCT, ĐỀ 1 )",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phản ứng chéo KN giữa 2 loại virus"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tạo miễn dịch k đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "tình trạng dung nạp miễn dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Epitop của 2 loại hoàn toàn giống nhau"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 63,
+      "nhanGoc": "IX - Câu 1",
+      "noiDung": "Tình trạng tràn khí màng phổi lượng nhiều gây ra rối loạn hô hấp nào? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn thông khí do tắc nghẽn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn khuếch tán do giảm diện tích khuếch tán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Rối loạn thông khí do hạn chế"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn khuếch tán do dày màng khuếch tán"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 64,
+      "nhanGoc": "IX - Câu 2",
+      "noiDung": "Tình trạng tràn dịch màng phổi lượng nhiều gây ra rối loạn hô hấp nào? (Đề 4-đã sửa) (Đề 18-1-2021) (Đề yhct)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn thông khí do hạn chế"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn khuếch tán do giảm diện tích khuếch tán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Rối loạn khuếch tán do dày màng khuếch tán"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn thông khí do tắc nghẽn"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 65,
+      "nhanGoc": "IX - Câu 3",
+      "noiDung": "Bệnh lý nào sau đây gây khó thở nhiều hơn ở thì thở ra? (Đề 18-1-2021) (Đề yhct)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm thanh quản cấp gây phù nề thanh quản"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hen suyễn gây co thắt cơ trơn phế quản"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dị vật đường thở kẹt ở thanh quản"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tràn khí màng phổi lượng nhiều"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 66,
+      "nhanGoc": "IX - Câu 4",
+      "noiDung": "Bệnh nhân bị bệnh hen suyễn, gây co thắt cơ trơn phế quản, tăng tiết đàm nhớt trong lòng đường hô hấp. Tình trạng này gây ra rối loạn hô hấp nào là chủ yếu? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng thông khí"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm trao đổi khí tại phổi do dày màng hô hấp"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng trao đổi khí tại phổi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm thông khí do tắc nghẽn"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 67,
+      "nhanGoc": "IX - Câu 5",
+      "noiDung": "Bệnh nhân bị bệnh phổi tắc nghẽn mạn tính có tình trạng khí phế thủng. Tình trạng này gây ra rối loạn hô hấp nào là chủ yếu? (Đề 4-đã sửa) (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm trao đổi khí tại phổi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm thông khí"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng trao đổi khí tại phổi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng thông khí"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "do bệnh nhân vẫn thở nhưng hạn chế nên không chọn cái này",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều đáp án (CHỌN: [], đỏ: ['A', 'B'])"
+    },
+    {
+      "soCau": 68,
+      "nhanGoc": "IX - Câu 6",
+      "noiDung": "Tình trạng nào sau đây làm tăng thông khí? (Đề 4-đã sửa) (Đề 18-1-2021) (Đề yhct)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm PaO2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng pH máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm thân nhiệt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng PaCO2"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 69,
+      "nhanGoc": "IX - Câu 7",
+      "noiDung": "Quá trình hô hấp được chia làm 04 giai đoạn chức năng: (Đề RHM2013 - 18-01-2016)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thông khí, khuếch tán, hô hấp trong, hô hấp ngoài"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cử động hô hấp, khuếch tán, vận chuyển, trao đổi khí"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hô hấp ngoài, khuếch tán, vận chuyển, trao đổi khí"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thông khí, phân phối khí, vận chuyển, hô hấp tế bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Cử động hô hấp, dẫn khí, khuếch tán, hô hấp tế bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 70,
+      "nhanGoc": "IX - Câu 8",
+      "noiDung": "Hen phế quản là bệnh lý gây: (Đề RHM2013 - 18-01-2016)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn giai đoạn thông khí"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn giai đoạn khuếch tán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Rối loạn giai đoạn trao đổi khí"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn hô hấp trong"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Rối loạn do nguyên nhân màng khuếch tán"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Giáo trình SLBMD - trang 258 - đầu cột 2",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 71,
+      "nhanGoc": "IX - Câu 9",
+      "noiDung": "Ức chế trung tâm hô hấp do ngộ độc thuốc ngủ gây ra (Đề RHM2013 - 18-01-2016)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn giai đoạn thông khí do giảm cơ học hô hấp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn giai đoạn khuếch tán do rối loạn diện tích khuếch tán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Rối loạn giai đoạn khuếch tán do rối loạn màng khuếch tán"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn giai đoạn khuếch tán do rối loạn hiệu số khuếch tán"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Rối loạn thần kinh trung ương"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Giáo trình SLBMD - trang 256 - dòng 2 mục Bệnh lý thần kinh - cơ",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 72,
+      "nhanGoc": "IX - Câu 10",
+      "noiDung": "Trong trường hợp cúm gà, dịch từ mạch máu thoát vào phế nang gây ra (Đề RHM2013 - 18-01-2016)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn giai đoạn điều khiển"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn giai đoạn thông khí"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Rối loạn giai đoạn khuếch tán"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn giai đoạn vận chuyển"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Rối loạn giai đoạn trao đổi khí giữa gian bào và tế bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 73,
+      "nhanGoc": "IX - Câu 11",
+      "noiDung": "Trong trường hợp cúm gà, yếu tố bị bất thường là yếu tố (Đề RHM2013 - 18-01-2016)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ học hô hấp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đường dẫn khí"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Diện tích khuếch tán"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Màng khuếch tán"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hiệu số khuếch tán"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 74,
+      "nhanGoc": "IX - Câu 12",
+      "noiDung": "Mắc lời nguyền Ondine, bệnh lý gây ngưng thở khi ngủ, yếu tố bị bất thường là yếu tố (Đề RHM2013 - 18-01-2016)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ học hô hấp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đường dẫn khí"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Diện tích khuếch tán"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Màng khuếch tán"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hiệu số khuếch tán"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 75,
+      "nhanGoc": "X - Câu 1",
+      "noiDung": "Màng lọc cầu thận gồm có mấy lớp (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "1"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 76,
+      "nhanGoc": "X - Câu 2",
+      "noiDung": "Chất nào được bài tiết ở cầu thận, ống thận và tái hấp thu ở ống thận? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Creatinin, acid uric"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Acid uric, inulin"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Protein, mannitol"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ure, creatinin"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 77,
+      "nhanGoc": "X - Câu 3",
+      "noiDung": "Cơ chế nào quan trọng nhất gây đạm niệu? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ống thận tăng bài tiết protein"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng áp lực lọc ở cầu thận"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng lỗ lọc cầu thận"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm bàng quang, niệu đạo"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 78,
+      "nhanGoc": "X - Câu 4",
+      "noiDung": "Trong suy thận mạn, khi chức năng thận còn >50% so với bình thường thì bệnh nhân có những biểu hiện gì? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng huyết áp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng nitơ huyết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phù toàn thân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không triệu chứng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 79,
+      "nhanGoc": "X - Câu 5",
+      "noiDung": "Những thay đổi của máu thường gặp nhất trong bệnh lý thận là gì? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng Natri máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng nitơ huyết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng vitamin D"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng erythropoietin"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Giáo trình Sinh lý bệnh - Miễn dịch trang 311",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 80,
+      "nhanGoc": "X - Câu 6",
+      "noiDung": "Nguyên nhân nào gây mất nước ra ngoài cơ thể do thận? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giai đoạn thiểu niệu tăng thải trừ nước ứ đọng trong giai đoạn đa niệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chức năng pha loãng trong suy thận cấp hoạt động không bình thường"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các tế bào ống thận giảm đáp ứng với hormon ADH"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không bù nước đủ trong giai đoạn thiểu niệu trong suy thận cấp"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Giáo trình Sinh lý bệnh - Miễn dịch - mục Đái tháo nhạt - trang 309",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 81,
+      "nhanGoc": "X - Câu 7",
+      "noiDung": "Nguyên nhân nào gây suy thận cấp thường gặp nhất ở Việt Nam? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "U xơ tiền liệt tuyến"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sỏi bàng quang"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sỏi niệu quản"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ung thư niệu quản"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Chat GPT, Gemini",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 82,
+      "nhanGoc": "X - Câu 8",
+      "noiDung": "Yếu tố giúp chúng ta đánh giá chính xác nhất chức năng thận là: (Đề RHM 2013) (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hệ số thanh thải creatinine"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hệ số thanh thải urea"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nồng độ creatinine/máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thể tích nước tiểu/24h"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Nồng độ ure/máu"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Chat GPT, Gemini",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 83,
+      "nhanGoc": "X - Câu 9",
+      "noiDung": "Trên bệnh nhân suy thận, liều lượng thuốc sử dụng trên lâm sàng sẽ được điều chỉnh theo: (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nồng độ creatinine máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nồng độ urea máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hệ số thanh thải creatinine"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hệ số thanh thải urea"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "pH máu"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "liều lượng thuốc điều chỉnh phụ thuộc chức năng thận, được đánh giá qua hệ số thanh thải creatinine",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 84,
+      "nhanGoc": "X - Câu 10",
+      "noiDung": "Thể tích nước tiểu trong ngày phụ thuộc vào nhiều yếu tố. Trong trường hợp tụt huyết áp (thí dụ: xuất huyết), thể tích nước tiểu giảm là do: (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ống góp trở nên không thấm đối với nước"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm tái hấp thu ở ống thận"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trục renin-angiotensin bị ức chế"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm lượng máu đến thận và giảm độ thanh lọc cầu thận"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "khi lượng máu đến thận giảm - Giáo trình",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 85,
+      "nhanGoc": "X - Câu 11",
+      "noiDung": "Nguyên nhân gây giảm thể tích: (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đái tháo đường"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thừa ADH"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm cầu thận"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu Aldosterone"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Ăn ít muối"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "giảm lọc tại cầu thận",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 86,
+      "nhanGoc": "X - Câu 12",
+      "noiDung": "Các biểu hiện sau đây là biểu hiện chính của tình trạng rối loạn chức năng thận, NGOẠI TRỪ: (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn thải trừ các chất phế thải như urea"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn nồng độ các chất điện giải"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Rối loạn chuyển hóa các chất như albumin, bilirubin,…"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn cân bằng nước"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Rối loạn cân bằng acid-base"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "RL chuyển hóa chủ yếu do gan",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 87,
+      "nhanGoc": "X - Câu 13",
+      "noiDung": "Cơ chế hấp thu Natri không bị ảnh hưởng khi bệnh nhân bị tiêu chảy tiết dịch là: (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hấp thụ Natri tạo điện thế"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hấp thụ Natri trung tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hấp thụ Natri đi kèm với Glucose"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hấp thụ Natri thụ động"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hấp thụ Natri đi kèm Kali"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Giáo trình",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 88,
+      "nhanGoc": "X - Câu 14",
+      "noiDung": "Hoại tử ống thận cấp là tình trạng: (Đề RHM 2013) (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy thận cấp trước thận"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy thận cấp tại thận"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy thận cấp sau thận"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy thận diễn tiến nhanh"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Suy thận không hồi phục"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 89,
+      "nhanGoc": "X - Câu 15",
+      "noiDung": "Suy thận mạn là tình trạng giảm chức năng thận (Đề RHM 2013) (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trong khoảng 3 tháng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Trong khoảng 3 tuần"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ít nhất là từ 3 – 6 tháng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhiều nhất là từ 3 – 6 tháng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Từ 6 tháng trở lên"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 90,
+      "nhanGoc": "X - Câu 16",
+      "noiDung": "Các nguyên nhân sau đây là nguyên nhân chính gây ra suy thận mạn, NGOẠI TRỪ: (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chất độc với thận như Hemoglobin,…"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đái tháo đường"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng huyết áp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Viêm cầu thận"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Thận đa nặng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "thường là nguyên nhân suy thận cấp",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 91,
+      "nhanGoc": "X - Câu 17",
+      "noiDung": "Tình trạng tăng Nitơ huyết (azotemia) là: (Đề RHM 2013) (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tình trạng gia tăng những chất có chứa Nitơ như NH3,… trong máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tình trạng gia tăng những chất có chứa Nitơ mà không phải là protein như urê, creatinine,… trong máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tình trạng gia tăng những chất protein có chứa nitơ như glutamin trong máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tình trạng gia tăng những chất có chứa nitơ như glutamin trong máu"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tình trạng tăng urê huyết (uremia)"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Giáo trình",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 92,
+      "nhanGoc": "X - Câu 18",
+      "noiDung": "Trong suy thận mạn, khi chức năng thận còn >50% so với bình thường thì bệnh nhân có những biểu hiện gì? (Đề 18-1-2021) (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng huyết áp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng nitơ huyết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phù toàn thân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không triệu chứng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Do nephron hoạt động bù trừ - Slide",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 93,
+      "nhanGoc": "X - Câu 19",
+      "noiDung": "Triệu chứng giúp phân biệt chính xác giữa suy thận cấp và đợt cấp của suy thận mạn là: (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng nitơ huyết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Toan hóa máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng huyết áp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thận teo"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tiểu ra protein"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Suy thận cấp: thận to, suy thận mạn: thận teo",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 94,
+      "nhanGoc": "X - Câu 20",
+      "noiDung": "Nguyên nhân và cơ chế bệnh sinh của tăng Kali huyết tương, NGOẠI TRỪ: (Đề RHM 2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm độ lọc cầu thận"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng tiết Kali tại ống thận"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhiễm toan chuyển hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Dịch chuyển Kali từ nội bào ra ngoại bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Lợi tiểu giữ Kali"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 95,
+      "nhanGoc": "X - Câu 21",
+      "noiDung": "Tiêu chảy thẩm thấu gây ra (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mất nước nhược trương"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mất nước đẳng trương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mất nước hỗn hợp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mất nước ưu trương"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Slide",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 96,
+      "nhanGoc": "X - Câu 22",
+      "noiDung": "Tiêu chảy do Enterotoxin của E.coli là (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tiêu chảy thẩm thấu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiêu chảy do tăng nhu động ruột"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiêu chảy do tổn thương niêm mạc ruột"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tiêu chảy tiết dịch"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Giáo trình",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 97,
+      "nhanGoc": "X - Câu 23",
+      "noiDung": "Cơ sở sinh học của việc sử dụng dung dịch oresol trong điều trị tiêu chảy do enterotoxin của … (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sự hấp thu Na tạo điện thế không bị ảnh hưởng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sự hấp thu Na trung tính không bị ảnh hưởng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sự hấp thu Na đi kèm glucose không bị ảnh hưởng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sự hấp thu ion Clo không bị ảnh hưởng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 98,
+      "nhanGoc": "X - Câu 24",
+      "noiDung": "Cơ chế chính gây thiếu máu trong suy thận mạn là do: (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu vitamin"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu protein tạo hồng cầu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu erythropoietin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu Fe"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Đây là hormone kích thích tủy xương sinh hồng cầu",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 99,
+      "nhanGoc": "XI - Câu 1",
+      "noiDung": "Chuyển hóa Glucid trong cơ thể KHÔNG có đặc điểm nào sau đây? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Glucose máu ổn định là nhờ các yếu tố cân bằng đường huyết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dạng dự trữ glucid tại gan là glycogen"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tại dạ dày tinh bột được hấp thu dễ dàng vào máu đến các tế bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trong tế bào, acid pyruvic tham gia chu trình Krebs tạo năng lượng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "tinh bột cần quá trình dài để tiêu hóa, không phải chỉ ở mỗi dạ dày",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 100,
+      "nhanGoc": "XI - Câu 2",
+      "noiDung": "Phát biểu nào sau đây KHÔNG ĐÚNG về vai trò của lipid? (Đề 18-1-2021)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là nguồn cung cấp năng lượng chủ yếu cho cơ thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cung cấp 25-30% nhu cầu năng lượng cho cơ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thay đổi theo tuổi và giới tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tham gia cấu trúc màng tế bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "chủ yếu là glucid",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 101,
+      "nhanGoc": "XI - Câu 3",
+      "noiDung": "Các lipoprotein được phân loại dựa vào: (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nguồn gốc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tỷ trọng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đường kính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hình dạng"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 102,
+      "nhanGoc": "XI - Câu 4",
+      "noiDung": "Cơ chế chính của phù trong viêm là: (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng áp suất thủy tĩnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm áp suất keo"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tắc mạch bạch huyết"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Giáo trình",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 103,
+      "nhanGoc": "XI - Câu 5",
+      "noiDung": "Nguyên nhân của tăng protid huyết tương: (Đề RHM2013) (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng đạm trong khẩu phần ăn hàng ngày"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Do thận hư không thải được protein"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng tổng hợp protid"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm sử dụng protid huyết tương"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Cô đặc máu hoặc tình trạng nhiễm trùng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 104,
+      "nhanGoc": "XI - Câu 6",
+      "noiDung": "Hậu quả của giảm protid huyết tương: (Đề RHM2013) (Đề inbox)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Gây ra bệnh xơ gan cổ trướng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Gây tổn thương cơ quan đích"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Làm trẻ em bị suy dinh dưỡng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ứ đọng nước trong tuần hoàn"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Nhanh lành vết thương"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 105,
+      "nhanGoc": "XI - Câu 7",
+      "noiDung": "Tăng tạo thành các lipoprotein giàu triglyceride làm tăng: (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "VLDL"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cholesterol toàn phần"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "HDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lipid máu"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "LDL"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 106,
+      "nhanGoc": "XI - Câu 8",
+      "noiDung": "Nhiệm vụ của Apo B-48 (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hoạt hóa LPL"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ức chế LPL"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cấu tạo HDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tổng hợp Chylomicron"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tổng hợp VLDL"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Giáo trình",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 107,
+      "nhanGoc": "XI - Câu 9",
+      "noiDung": "Thiếu hụt men hepatic lipase KHÔNG có đặc điểm (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "LDL tăng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là bệnh di truyền"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Triglyceride huyết tương tăng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cholesterol tăng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "HDL giảm"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "do thiếu hụt HDL",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 108,
+      "nhanGoc": "XI - Câu 10",
+      "noiDung": "Bất thường apo B100, chọn câu SAI: (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh di truyền"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hậu quả là ái lực giữa LDL và LDL receptor bị giảm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cholesterol huyết tương giảm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "LDL huyết tương tăng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Phân tử apo B100 bị biến dị ở acid amin thứ 3500"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "HDL tăng nên cholesterol giảm",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 109,
+      "nhanGoc": "XI - Câu 11",
+      "noiDung": "Lipid được phân bố trong cơ thể ở tế bào và huyết tương có đặc điểm (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lipid trong huyết tương lưu thông dưới dạng tự do"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lipid dự trữ trong tế bào dưới dạng lipoprotein"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lipid dự trữ được dự trữ trong các tế bào mô mỡ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Acid béo được thủy phân từ mô mỡ"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Triglyceride, phospholipid, cholesterol gắn kết với albumin"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 110,
+      "nhanGoc": "XI - Câu 12",
+      "noiDung": "Tỷ lệ phần trăm các thành phần lipid trong Chylomicron (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "%TG:%Chol:%PL = 2%:95%:3%"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "%TG:%Chol:%PL = 95%:2%:3%"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "%TG:%Chol:%PL = 25%:50%:25%"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "%TG:%Chol:%PL = 50%:25%:25%"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "%TG:%Chol:%PL = 33%:33%:33%"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Slide",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 111,
+      "nhanGoc": "XI - Câu 13",
+      "noiDung": "Thành phần chủ yếu gây xơ vữa động mạch dẫn đến cao huyết áp (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chylomicron"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "VLDL"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "LDL"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "HDL"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "do làm tăng cholesterol gây xơ vữa động mạch",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 112,
+      "nhanGoc": "XI - Câu 14",
+      "noiDung": "Cân bằng protid: (Đề YCQ2014)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Còn gọi là câng bằng Nitrit"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phải đo liên tục trong 1 tháng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cân bằng dương tính thường gặp ở phụ nữ có thai"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cân bằng âm tính thường gặp ở trẻ em đang phát triển"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Nitơ; Đo 1 tuần trở lên; dương tính",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều đáp án (CHỌN: [], đỏ: ['A', 'B', 'C', 'D'])"
+    },
+    {
+      "soCau": 113,
+      "nhanGoc": "XI - Câu 15",
+      "noiDung": "Chylomicron tàn dư được gan nhận diện và bắt giữ nhờ (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Apo E"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Apo B100"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Apo B48"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Apo A-II"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Apo C-III"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 114,
+      "nhanGoc": "XI - Câu 16",
+      "noiDung": "Hai thành phần quan trọng tham gia vào cơ chế chính làm mảng xơ vữa bong ra gây biến chứng tim mạch là: (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào và yếu tố NFkB"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Triglyceride và LDL"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chilomycron và HDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu đa nhân ái toan và phosphatase kiềm"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 115,
+      "nhanGoc": "XI - Câu 17",
+      "noiDung": "Sự tích lũy bất thường VLDL giàu apo-CIII làm tăng LDL nhỏ, đậm đặc do rối loạn hoạt động: (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thụ thể nhân PPAR alpha"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thụ thể nhân PPAR beta"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thụ thể nhân PPAR delta"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thụ thể nhân PPAR gamma"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Thụ thể nhân PPAR sigma"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 116,
+      "nhanGoc": "XI - Câu 18",
+      "noiDung": "Bất thường HTGL làm tăng: (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chylomicron"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chylomicron tàn dư"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "VLDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "VLDL tàn dư (IDL)"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "LDL"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 117,
+      "nhanGoc": "XI - Câu 19",
+      "noiDung": "Triglyceride huyết tương tăng sẽ làm giảm (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chylomicron"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HDL"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "VLDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IDL"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "LDL"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 118,
+      "nhanGoc": "XI - Câu 20",
+      "noiDung": "Uống rượu nhiều làm tăng (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "VLDL"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IDL"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "LDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "HDL"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 119,
+      "nhanGoc": "XI - Câu 21",
+      "noiDung": "Bất thường LDL receptor làm tăng (Đề RHM2013)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chylomicron"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "VLDL"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "LDL"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "HDL"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 120,
+      "nhanGoc": "XII - Câu 11",
+      "noiDung": "pH/máu bình thường dao động trong một giới hạn rất hẹp từ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "7,55 – 7,65"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "7,45 – 7,55."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "7,35 – 7,45."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "7,25 – 7,35."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "7,15 – 7,25"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 121,
+      "nhanGoc": "XII - Câu 12",
+      "noiDung": "Yếu tố giúp phân loại nguyên nhân của nhiễm toan chuyển hóa là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nồng độ đường huyết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Độ thẩm thấu huyết tương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nồng độ ion H+/ máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Khoảng trống anion"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Nồng độ bicarbonat"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Toan CH: pHCO3 giảm nhưng ko giúp phân biệt nguyên nhân – chọn D",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 122,
+      "nhanGoc": "XII - Câu 13",
+      "noiDung": "Yếu tố khởi phát gây ra nhiễm toan hô hấp là do",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng PCO2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm PCO2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng HCO3−"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm HCO3−"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Giảm PO2"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Ghi chú dưới ảnh: -> A. Tuy nhiên trên ảnh bút bi khoanh D.",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: ảnh khoanh D nhưng dòng chữ đỏ dưới ảnh ghi -> A"
+    },
+    {
+      "soCau": 123,
+      "nhanGoc": "XII - Câu 16",
+      "noiDung": "Dấu hiệu nào sau đây là đặc trưng cho nhiễm kiềm hô hấp:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm thông khí."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng Kali/ máu."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "[HCO3−] tăng."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hội chứng tetany"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Giảm Natri / máu"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 124,
+      "nhanGoc": "XII - Câu 74",
+      "noiDung": "Các nguyên nhân sau đây có thể gây ra nhiễm toan chuyển hóa, NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy thận."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiểu đường."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiêu chảy."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nôn ói kéo dài."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Nhiễm acid lactic"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 125,
+      "nhanGoc": "XII - Câu 63",
+      "noiDung": "Các cơ chế sau đây sẽ dẫn đến nhiễm toan chuyển hóa NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mất dự trữ kiềm (tiêu chảy...)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng sản xuất acid không bay hơi (nhiễm toan thể ketone...)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thận giảm thải trừ acid (suy thận...)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mất dự trữ kiềm đồng thời tăng sản xuất acid"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tăng thông khí"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 126,
+      "nhanGoc": "XII - Câu 21",
+      "noiDung": "Các cơ chế sau đây sẽ dẫn đến nhiễm toan chuyển hóa, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thận giảm thải trừ acid (suy thận...)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mất dự trữ kiềm (tiêu chảy...)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng thông khí"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng sản xuất acid không bay hơi (nhiễm toan thể ketone...)"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 127,
+      "nhanGoc": "XII - Câu 25",
+      "noiDung": "Yếu tố khởi phát gây ra nhiễm toan chuyển hóa là do",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng PCO2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng HCO3−"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm PCO2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm HCO3−"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 128,
+      "nhanGoc": "XII - Câu 31",
+      "noiDung": "Dấu hiệu nào sau đây là đặc trưng cho nhiễm kiềm hô hấp:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "[HCO3−] tăng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hội chứng tetany"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng Kali/máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm thông khí"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 129,
+      "nhanGoc": "XII - Câu 95",
+      "noiDung": "Yếu tố giúp phân loại nguyên nhân của nhiễm toan chuyển hóa là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Khoảng trống anion"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nồng độ đường huyết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nồng độ ion H+/máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Độ thẩm thấu huyết tương"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 130,
+      "nhanGoc": "XIII - Câu 8",
+      "noiDung": "Triệu chứng cơ năng chính của suy tim trái là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hồi hộp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đau ngực"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khó thở"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ho ra máu"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Ứ máu ở phổi trong suy tim trái -> khó thở nặng nề",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 131,
+      "nhanGoc": "XIII - Câu 35",
+      "noiDung": "Khái niệm về suy tim",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Do tổn thương tại các van tim là chủ yếu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Do tổn thương mạch vành"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tình trạng cơ tim suy yếu nhưng còn khả năng cung cấp máu theo nhu cầu của cơ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tình trạng cơ tim suy yếu cả khi gắng sức và về sau cả khi nghỉ ngơi"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Suy tim là một trạng thái sinh lý bệnh trong đó bất thường chức năng tim làm tim không có khả năng bơm một lượng máu ra khỏi tim thích hợp với đòi hỏi của cơ thể.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 132,
+      "nhanGoc": "XIII - Câu 37",
+      "noiDung": "Cơ chế chính gây phù trong suy tim phải",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm tưới máu thận"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm độ lọc cầu thận"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng áp suất thủy tĩnh"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 133,
+      "nhanGoc": "XIII - Câu 41",
+      "noiDung": "Suy tim xảy ra do rối loạn chủ yếu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhịp tim"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hở van tim"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sức co bóp tim"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Huyết áp động mạch"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Bệnh làm giảm lưu lượng tuần hoàn -> tim tăng làm việc -> tăng co bóp, dần dần đưa đến suy tim.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 134,
+      "nhanGoc": "XIII - Câu 70",
+      "noiDung": "Bản chất cơ chế biểu hiện lâm sàng của suy tim phải",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hệ thần kinh giao cảm tăng hoạt động"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng tốc độ tuần hoàn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm thể tích máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ứ máu ở hệ tĩnh mạch ngoại vi"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Đối vs tim bên phải nếu ko rút máu về sẽ ứ trong gan lách - gan to, xơ gan.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 135,
+      "nhanGoc": "XIII - Câu 80",
+      "noiDung": "Các yếu tố ảnh hưởng đến huyết áp:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lưu lượng tim và sức cản ngoại vi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sức co cơ tim và thông khí phổi"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt động của các van 2 lá và van 3 lá"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sức cản của thành mạch và tính thấm thành mạch"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Huyết áp P = lưu lượng tim CO x sức cản ngoại vi R",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 136,
+      "nhanGoc": "XIII - Câu 81",
+      "noiDung": "Nguyên nhân của suy tim",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các bệnh làm tăng lưu lượng tuần hoàn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các bệnh làm giảm lưu lượng tuần hoàn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các bệnh làm giảm công cơ tim"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Các bệnh làm tim giảm hoạt động"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Các câu trên đều sai"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Dòng Giải dưới ảnh ghi: Chọn C – giảm co bóp tim. Tuy nhiên trên ảnh khoanh bút bi E.",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: ảnh khoanh E nhưng dòng Giải ghi Chọn C"
+    },
+    {
+      "soCau": 137,
+      "nhanGoc": "XIII - Câu 82",
+      "noiDung": "Thay đổi chỉ tiêu hoạt động khi suy tim",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm hoạt động thần kinh giao cảm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phì đại cơ tim"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm thể tích máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng tốc độ tuần hoàn"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Giảm huyết áp tĩnh mạch"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tim phải co bóp nhiều hơn để bù máu -> thành cơ tim dày",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 138,
+      "nhanGoc": "XIII - Câu 52",
+      "noiDung": "Cơ chế chính gây phù trong suy tim:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm áp suất keo"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tắc mạch bạch huyết"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn áp suất thẩm thấu"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tăng áp suất thủy tĩnh"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "Tăng áp lực TM cửa = tăng áp suất thủy tĩnh",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 139,
+      "nhanGoc": "XIV - Câu 12",
+      "noiDung": "Thiếu máu tán huyết có đặc điểm nào sau đây?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thể tích máu giảm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hồng cầu lưới giảm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bilirubin tự do tăng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sắt huyết thanh giảm"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Đặc điểm thiếu máu tán huyết: Bilirubin tự do tăng, HC lưới tăng cao, Hb tự do tăng, Hb niệu, Fe2+ huyết thanh tăng",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 140,
+      "nhanGoc": "XIV - Câu 16",
+      "noiDung": "Cơ chế nào liên quan thiếu máu trong bệnh Thalassemia?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn men bẩm sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hemoglobin bất thường"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khiếm khuyết ở màng hồng cầu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Kháng thể gây hủy hoại hồng cầu"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Thalassemia là bệnh thiếu máu tán huyết do bản thân HC do rối loạn tổng hợp hemoglobin",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 141,
+      "nhanGoc": "XIV - Câu 34",
+      "noiDung": "Mất máu cấp tính có đặc điểm nào sau đây?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vàng da nặng, nước tiểu vàng sậm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có khả năng bù trừ khi mất dưới 10% thể tích tuần hoàn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mất hồng cầu nhưng không mất huyết tương"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu máu nhược sắc hồng cầu nhỏ"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Dưới 10%: cơ chế bù trừ; 30-40%: sốc",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 142,
+      "nhanGoc": "XIV - Câu 46",
+      "noiDung": "Những thay đổi của máu thường gặp nhất trong bệnh lý thận là gì?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng natri máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng nitơ huyết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng vitamin D"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng erythropoietin"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Dòng ghi chú dưới ảnh ghi '-> A', nhưng ngay bên dưới liệt kê: Tăng nitơ huyết, Thiếu erythropoietin, Mất máu, Tán huyết, Toan máu.",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: dòng ghi chú ghi -> A nhưng giải thích bên dưới nêu B (Tăng nitơ huyết)"
+    },
+    {
+      "soCau": 143,
+      "nhanGoc": "XIV - Câu 10",
+      "noiDung": "Nguyên nhân nào có thể gây thiếu máu do mất máu cấp?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rong kinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhiễm giun móc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vỡ tĩnh mạch thực quản"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu máu do thiếu sắt"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Nguyên nhân mất máu cấp: chấn thương, XH tiêu hóa. Mất máu mạn: giun móc, trĩ, rong kinh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 144,
+      "nhanGoc": "XIV - Câu 79",
+      "noiDung": "Hb bất thường trong bệnh Thalassemia là do",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Gen chuỗi alpha không bị ức chế"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Gen chuỗi beta không bị ức chế"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gen chuỗi gamma không bị ức chế"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gen chuỗi delta không bị ức chế"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "Thalassemia khiếm khuyết tổng hợp chuỗi polypeptide của globin",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 145,
+      "nhanGoc": "XIV - Câu 80",
+      "noiDung": "Bệnh thiếu máu hồng cầu hình liềm",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Khi điện di, HbS về cực dương"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Khi điện di, HbS về cực âm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khi điện di, HbA về cực âm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Xảy ra đột biến thay nucleotid trên chuỗi α"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Chuỗi β bình thường"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Trong bệnh hồng cầu hình liềm, sự thay thế Glu (âm) bằng Val (không tích điện) ở vị trí số 6 chuỗi β-globin khiến HbS mất bớt điện tích âm so với HbA -> điện di môi trường kiềm di chuyển chậm hơn về cực dương.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 146,
+      "nhanGoc": "XIV - Câu 57",
+      "noiDung": "Thiếu máu huyết tán có các đặc điểm sau, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sắt huyết thanh tăng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hồng cầu lưới tăng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thể tích máu bình thường"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bilirubin tự do giảm"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hầu hết là thiếu máu đẳng sắc, đẳng bào"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 147,
+      "nhanGoc": "XIV - Câu 58",
+      "noiDung": "Bệnh Thalassemia là bệnh thiếu máu huyết tán có các đặc điểm sau, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có sự hiện diện của hồng cầu bia"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hồng cầu đẳng sắc đẳng bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mức độ trầm trọng tùy đồng hợp tử hay dị hợp tử"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có HbF trên điện di hemoglobin"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Có thể gặp ở người trưởng thành"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Đặc điểm bệnh Thalassemia: di truyền, khiếm khuyết chuỗi globin -> giảm sx Hb -> thiếu máu nhược sắc, HC nhỏ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 148,
+      "nhanGoc": "XIV - Câu 59",
+      "noiDung": "Thiếu máu do mất máu cấp xảy ra trong:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xuất huyết tiêu hóa nặng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh Thalassemia"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh thiếu men G6PD"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh thiếu máu thiếu sắt"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Thiếu máu do nhiễm giun móc"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 149,
+      "nhanGoc": "XIV - Câu 60",
+      "noiDung": "Mất máu cấp tính có các đặc điểm sau, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có khả năng bù trừ khi mất dưới 10% thể tích tuần hoàn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mất cả hồng cầu và huyết tương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu máu đẳng sắc, đẳng bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cần bù máu toàn phần"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Vàng da nặng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 150,
+      "nhanGoc": "XIV - Câu 61",
+      "noiDung": "pH/máu bình thường dao động trong một giới hạn rất hẹp từ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "7,55 – 7,65"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "7,45 – 7,55."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "7,35 – 7,45."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "7,25 – 7,35."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "7,15 – 7,25"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 151,
+      "nhanGoc": "XIV - Câu 41",
+      "noiDung": "Sự đột biến của HbS trong bệnh thiếu máu hồng cầu liềm gây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn ty thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn hoạt động men tạo năng lượng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm độ hòa tan của oxy HbS"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm độ hòa tan của deoxy HbS"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Mất cân bằng oxy HbS và deoxy HbS"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Khi mất oxy, HbS kết tụ và tạo thành polymer, làm giảm độ hòa tan, gây biến dạng hồng cầu.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 152,
+      "nhanGoc": "XIV - Câu 42",
+      "noiDung": "Thiếu máu tán huyết trong bệnh thiếu máu hồng cầu liềm xảy ra trên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nguyên tiền hồng cầu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nguyên hồng cầu ưa base"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nguyên hồng cầu đa sắc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hồng cầu mạng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hồng cầu già"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 153,
+      "nhanGoc": "XIV - Câu 43",
+      "noiDung": "Bệnh Thalassemia có thể có các loại hồng cầu sau đây, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hồng cầu hình bia"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hồng cầu hình giọt nước"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hồng cầu hình liềm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hồng cầu hình elip"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hồng cầu hình cầu"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Chỉ có trong HC liềm",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 154,
+      "nhanGoc": "XIV - Câu 44",
+      "noiDung": "Kỹ thuật finger print trong bệnh thiếu máu hồng cầu liềm cho thấy:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có đột biến acid amin ở chuỗi beta của Hb."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HbS di chuyển tới cực dương."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hb trong hồng cầu liềm có Glu ở vị trí 6 của chuỗi beta."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hb A có Val ở vị trí 6 của chuỗi beta."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hb trong hồng cầu liềm có chuỗi alpha bình thường."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Kỹ thuật fingerprint dùng để phân tích sự khác biệt về thành phần acid amin giữa các loại hemoglobin. Đột biến xảy ra trên chuỗi β-globin.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 155,
+      "nhanGoc": "XIV - Câu 63",
+      "noiDung": "Các trường hợp vàng da sau đây có tăng bilirubin tự do, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hội chứng ROTOR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vàng da do huyết tán nội mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vàng da ở trẻ sơ sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vàng da do viêm gan"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Vàng da do tắc mật ngoài gan"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Trang 55 ghi đáp án A (Hội chứng Rotor), nhưng trang 63 cùng câu ghi đáp án A và E (tắc mật ngoài gan tăng bilirubin liên hợp).",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: trang 55 chọn A, trang 63 cùng câu chọn A và E"
+    },
+    {
+      "soCau": 156,
+      "nhanGoc": "XIV - Câu 64",
+      "noiDung": "Các trường hợp vàng da sau đây có tăng bilirubin kết hợp, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vàng da do chất ức chế men Glucuronyl Transferase có trong sữa mẹ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vàng da do viêm gan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vàng da do tắc mật trong gan"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vàng da do rối loạn bài tiết bilirubin (Hội chứng ROTOR)"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Vàng da do tắc mật ngoài gan"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Gây ức chế liên hợp bilirubin -> tăng bilirubin gián tiếp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 157,
+      "nhanGoc": "XIV - Câu 62",
+      "noiDung": "Thiếu máu do thiếu sắt có thể do các nguyên nhân sau đây, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm kéo dài"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mất máu mạn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cắt dạ dày"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy thận mạn"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Trẻ sơ sinh thiếu tháng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Thiếu máu do suy thận mạn là do thiếu erythropoietin, không liên quan đến thiếu sắt.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 158,
+      "nhanGoc": "XIV - Câu 64b",
+      "noiDung": "Bệnh lý thiếu máu huyết tán do khiếm khuyết ở màng hồng cầu là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh Minkowski Chauffard (Bệnh hồng cầu hình cầu di truyền)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh hồng cầu hình liềm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh Thalassemia"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh thiếu men G6PD"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bệnh sốt rét"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 159,
+      "nhanGoc": "XIV - Câu 50",
+      "noiDung": "Hb trong bệnh thiếu máu hồng cầu liềm có:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Độ hòa tan của oxy HbS giảm."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Độ hòa tan của deoxy HbS giảm."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dạng oxy HbS bị kết tủa dưới dạng sợi làm hồng cầu biến dạng hình liềm."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bộ ba mật mã bất thường ở gen DNA là CTC."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bộ ba mật mã bất thường ở gen DNA là GAG."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 160,
+      "nhanGoc": "XIV - Câu 51",
+      "noiDung": "Bản chất của thiếu máu trong thiếu máu hồng cầu liềm là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu máu tán huyết."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu máu thiếu sắt."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu máu do rối loạn miễn dịch."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu máu do thừa hồng cầu."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Thiếu máu hồng cầu to."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 161,
+      "nhanGoc": "XIV - Câu 52",
+      "noiDung": "Bất thường Hb trong bệnh Thalassemia do:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Gen chuỗi γ không bị ức chế."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bất thường RNA polymerase."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Rối loạn tủy xương."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn gen khởi động."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Rối loạn gen cấu trúc."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 162,
+      "nhanGoc": "XIV - Câu 30",
+      "noiDung": "Bản chất của thiếu máu trong thiếu máu hồng cầu liềm là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu máu tán huyết."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu máu thiếu sắt."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu máu do rối loạn miễn dịch."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu máu đẳng sắc."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Thiếu máu ưu sắc."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 163,
+      "nhanGoc": "XIV - Câu 31",
+      "noiDung": "Sự hiện diện của HbS gây ra",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hồng cầu hình cầu khi phân áp oxy thấp."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hồng cầu hình bia khi phân áp oxy thấp."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hồng cầu hình nhẫn khi phân áp oxy thấp."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hồng cầu hình liềm khi phân áp oxy thấp."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hồng cầu hình bóng ma khi phân áp oxy thấp"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 164,
+      "nhanGoc": "XIV - Câu 32",
+      "noiDung": "Trong bệnh Thalassemia, Hb chiếm đa số là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "HbE."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HbD."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "HbC."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "HbF."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "HbS"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "HbF (hemoglobin bào thai) chiếm đa số vì chuỗi β bị giảm hoặc mất hoàn toàn, cơ thể phải sản xuất nhiều HbF (α2γ2) để bù đắp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 165,
+      "nhanGoc": "XIV - Câu 4",
+      "noiDung": "Các phân loại thiếu máu sau dựa vào hình thái hồng cầu, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu máu do tán huyết."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu máu nhược sắc, hồng cầu nhỏ."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu máu đẳng sắc, hồng cầu to."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu máu đẳng sắc, đẳng bào."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 166,
+      "nhanGoc": "XIV - Câu 10b",
+      "noiDung": "Các phân loại thiếu máu sau dựa vào cơ chế bệnh sinh, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu máu do giảm sản xuất"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu máu hồng cầu nhỏ, nhược sắc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu máu do mất máu."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu máu tán huyết"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 167,
+      "nhanGoc": "XIV - Câu 26",
+      "noiDung": "Chỉ tiêu sau cho phép phân biệt hồng cầu nhược sắc hay đẳng sắc:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MCH"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hct"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "RBC"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MCV"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 168,
+      "nhanGoc": "XIV - Câu 30b",
+      "noiDung": "Chỉ tiêu sau cho phép đánh giá kích thước hồng cầu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MCV"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "RBC"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hct"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MCH"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 169,
+      "nhanGoc": "XIV - Câu 52b",
+      "noiDung": "Thiếu máu do thiếu sắt có các đặc điểm sau, NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Móng tay dẹt dễ gãy"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lưỡi nhẵn, mất gai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu máu nhược sắc, hồng cầu nhỏ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ferritin tăng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 170,
+      "nhanGoc": "XV - Câu 1",
+      "noiDung": "Tăng tiết aldosteron nguyên phát gặp trong bệnh lý nào sau đây?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hội chứng Cushing"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hội chứng SIADH"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hội chứng Conn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hội chứng thận hư"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Hội chứng Conn => tăng tiết aldosteron ở tuyến thượng thận",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 171,
+      "nhanGoc": "XV - Câu 2",
+      "noiDung": "Nguyên nhân nào thường gặp nhất trên lâm sàng gây giảm thể tích nước?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đổ mồ hôi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tắc ruột"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiêu chảy"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Xuất huyết"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Mồ hôi không gây giảm đáng kể. Tắc ruột sẽ không dẫn đến mất nước. Xuất huyết thì mất máu và điện giải, không chỉ là mất nước.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 172,
+      "nhanGoc": "XV - Câu 3",
+      "noiDung": "Kết quả cận lâm sàng nào sau đây cho kết luận giảm Natri huyết thật sự?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Áp suất thẩm thấu huyết tương giảm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Áp suất thẩm thấu huyết tương bình thường"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng Protein máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng Lipid máu"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "B không cho thấy bất thường; C, D ứng với giảm Natri huyết giả tạo.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 173,
+      "nhanGoc": "XV - Câu 79",
+      "noiDung": "Kết quả cận lâm sàng nào sau đây hướng chẩn đoán là giảm Natri huyết giả tạo",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm đường huyết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm protein huyết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm nitơ huyết"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm lipid máu"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Truyền manitol"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "Tương tự như việc có nhiều Glucose, lipid,... trong huyết tương gây giảm natri huyết giả tạo.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 174,
+      "nhanGoc": "XV - Câu 80",
+      "noiDung": "Nguyên nhân và cơ chế bệnh sinh của tăng Kali huyết tương, ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm độ lọc cầu thận"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng tiết Kali tại ống thận"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhiễm toan chuyển hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Dịch chuyển Kali từ nội bào ra ngoại bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Lợi tiểu giữ Kali"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tăng tiết Kali gây giảm Kali huyết tương",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 175,
+      "nhanGoc": "XV - Câu 35",
+      "noiDung": "Cơ chế gây phù làm tăng thể tích tuần hoàn hữu hiệu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng áp suất thủy tĩnh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm áp suất keo"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tắc mạch bạch huyết"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tăng áp suất thẩm thấu"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "A, B, D là về cân bằng Starling. C gây thoát dịch từ lòng mạch vào gian bào làm giảm V tuần hoàn hữu hiệu.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 176,
+      "nhanGoc": "XV - Câu 51",
+      "noiDung": "Tăng tiết aldosterone tiên phát gặp trong:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy tim."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hội chứng Cushing."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "U tủy thượng thận."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hội chứng Conn."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hội chứng Down."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "HC Conn gây tăng tiết Aldosterone nguyên phát",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 177,
+      "nhanGoc": "XV - Câu 59",
+      "noiDung": "Bệnh nhân bị tiêu chảy do enterotoxin của vi trùng V.cholera gây ra",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mất nước ưu trương"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mất nước đẳng trương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mất nước nhược trương"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mất nước hỗn hợp"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Chỉ mất nước, không mất điện giải."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Choleratoxin gây tăng tổng hợp cAMP vòng nội bào -> tăng tiết dịch đẳng trương vào lòng ruột.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 178,
+      "nhanGoc": "XVI - Câu 1",
+      "noiDung": "Cơ chế nào sau đây KHÔNG phù hợp về nguyên nhân H. pylori làm tổn thương niêm mạc dạ dày?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các kháng nguyên của vi trùng lôi kéo các đại thực bào gây viêm niêm mạc dạ dày."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các chiên mao xuyên thủng màng tế bào niêm mạc dạ dày."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phospholipase của vi trùng làm phân giải chất nhầy và tổn thương 2 lớp phospholipid của màng tế bào."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Urease của vi trùng tạo NH3 làm tổn thương tế bào niêm mạc."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Chiên mao chỉ có tác dụng xuyên thủng lớp chất nhầy phủ lên niêm mạc.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 179,
+      "nhanGoc": "XVI - Câu 57",
+      "noiDung": "Thuốc kháng viêm không steroid gây loét dạ dày tá tràng do các cơ chế sau đây ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ức chế men COX1 làm giảm quá trình tổng hợp prostaglandin ở dạ dày"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Gây độc trực tiếp qua cơ chế bẩy ion"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ức chế men COX2 làm giảm quá trình tổng hợp các chất bảo vệ niêm mạc dạ dày"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ảnh hưởng lên nội mạc mạch máu gây ứ trệ tuần hoàn làm thiếu máu cục bộ ở dạ dày."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tổn thương trực tiếp chất nhày"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "Thuốc NSAIDs ảnh hưởng gián tiếp lên màng nhày qua việc ức chế tổng hợp prostaglandin.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 180,
+      "nhanGoc": "XVI - Câu 58",
+      "noiDung": "H.pylori làm tổn thương niêm mạc dạ dày bằng các cơ chế sau đây, ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các chiên mao xuyên thủng màng tế bào niêm mạc dạ dày"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các Cytotoxin tác động trực tiếp gây độc lên tế bào niêm mạc dạ dày"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các kháng nguyên của vi trùng lôi kéo các đại thực bào gây viêm niêm mạc dạ dày"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phospholipase của vi trùng làm phân giải chất nhầy và tổn thương 2 lớp phospholipid của màng tế bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Urease của vi trùng tạo NH3 làm tổn thương tế bào niêm mạc"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 181,
+      "nhanGoc": "XVI - Câu 61",
+      "noiDung": "Ở bệnh nhân xơ gan, nồng độ albumine trong máu bệnh nhân giảm là do các cơ chế sau đây, ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá trình tổng hợp Albumin ở gan giảm."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sự cung cấp acid amine từ bữa ăn giảm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tốc độ thoái hóa Albumine tăng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Albumine bị mất vào dịch cổ trướng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tế bào gan giảm số lượng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Khi xơ gan thì tốc độ thoái hóa albumin sẽ không tăng.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 182,
+      "nhanGoc": "XVI - Câu 62",
+      "noiDung": "Bệnh nhân xơ gan bị rối loạn đông máu là do các cơ chế sau đây, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm sản xuất các yếu tố đông máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các mạch máu bị tổn thương dễ vỡ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm tiểu cầu do cường lách"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào gan giảm số lượng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Thiếu hụt vitamine K"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Yếu tố này không có liên quan chặt chẽ với vấn đề xơ gan.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 183,
+      "nhanGoc": "XVI - Câu 63",
+      "noiDung": "Các trường hợp vàng da sau đây có tăng bilirubin tự do NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hội chứng ROTOR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vàng da do huyết tán nội mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vàng da ở trẻ sơ sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vàng da do viêm gan"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Vàng da do tắc mật ngoài gan"
+        }
+      ],
+      "dapAnDung": [
+        "A",
+        "E"
+      ],
+      "giaiThich": "A là bệnh không bài tiết bilirubin kết hợp vào mật được. E là bệnh vàng da sau gan do tăng bilirubin liên hợp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 184,
+      "nhanGoc": "XVI - Câu 64",
+      "noiDung": "Các trường hợp vàng da sau đây có tăng bilirubin kết hợp, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vàng da do chất ức chế men Glucuronyl Transferase có trong sữa mẹ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vàng da do viêm gan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vàng da do tắc mật trong gan"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vàng da do rối loạn bài tiết bilirubin (Hội chứng ROTOR)"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Vàng da do tắc mật ngoài gan"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Bilirubin liên hợp là gắn với gốc glucuronyl, men GT ở trên giúp thực hiện việc gắn này.",
+      "canKiemTra": false
+    }
+  ]
+}

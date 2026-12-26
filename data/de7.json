@@ -1,0 +1,3241 @@
+{
+  "id": "de7",
+  "nhan": "Đề 7",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 7-8: Miễn dịch tế bào qua trung gian lympho T",
+  "nguonFile": "Bài-7-8.pdf",
+  "soCauGoc": 120,
+  "soCauDaChuyen": 120,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Kháng nguyên nào sau đây có thể gắn vào phân tử MHC của tế bào APC mà không cần trải qua bước xử lý trong nội bào APC:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Fibrinogen"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cytocrom C"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Myoglobin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lyzozyme"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Phát biểu đúng khi so sánh tính đặc hiệu của phân tử MHC và TCR:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tính đặc hiệu của phân tử MHC cao hơn của TCR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tính đặc hiệu của phân tử TCR cao hơn của MHC"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tính đặc hiệu của hai phân tử này như nhau."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không có cơ sở để so sánh chúng."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Tế bào nào đóng vai trò “nhạc trưởng” trong dàn nhạc miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TC"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Chọn số phát biểu đúng:\n- IL-2 do Th tiết ra vừa có tính chất paracrin vừa có tính autocrin\n- IL-1 do Th tiết ra hoạt hóa đại thực bào.\n- IL-2 do Th tiết ra có thể tác dụng lên Tc, hoạt hóa Tc\n- Những sản phẩm mà Th hoạt hóa tiết ra đến một lúc nào đó có thể gây ức chế ngược chính nó→ điều hòa miễn dịch.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Cơ chế diệt tế bào đích của Tc là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Gây độc tế bào phụ thuộc kháng thể."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiết perforin và granzyme ly giải tế bào."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kết hợp Fas với FasL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (B, C)"
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Chức năng của tế bào T thừa hành, chọn ý sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hoạt hóa bạch cầu (viêm), thực bào và giết vi khuẩn."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giết tế bào nhiễm."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hóa lympho B."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sản xuất bổ thể."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Phân tử dẫn truyền tín hiệu trong lúc APC trình diện kháng nguyên cho Th là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CH2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD21"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Tại thời điểm MHC I trình diện kháng nguyên cho TCD8+, chọn phát biểu sai về các liên kết giữa chúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phân tử CD8 liên kết với chuỗi β2 của phân tử MHC I"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng nguyên bị kẹp giữa domen α1 và α2 của MHC I."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phân tử CD3 truyền tín hiệu vào bên trong trong tế bào TCD8"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TCR liên kết với kháng nguyên."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Yếu tố đồng kích thích trong hoạt hóa tế bào T là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phức hợp MHC-KN-TCR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD28-B7"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD40-CD40L"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD2- LFA-3"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Thụ thể trên tế bào T và phối tử trên APC khi kết hợp gây ức chế tế bào T là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD28-CD80"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CTLA-4 -CD86"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "ICOS- ICOS-L"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Khi được hoạt hóa bởi trình diện kháng nguyên và yếu tố đồng kích thích thì thụ thể IL-2 trên tế bào T được tổng hợp thêm thần phần X để tăng ái lực với IL-2. X là gì:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chuỗi α"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chuỗi β"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chuỗi c"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chuỗi γ"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Chọn phát biểu đúng.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trong cơ thể có khoảng 1012-1015 tế bào lymphocyte"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mỗi một loại kháng nguyên xâm nhập thì cơ thể có vô số tế bào lymphocyte chưa hoạt hóa có receptor đặc hiệu với loại kháng nguyên đó."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Khi một kháng nguyên lạ xâm nhập vào cơ thể thì xác suất nó bắt gặp một lymphocyte có receptor đặc hiệu với nó là 10-2 -10-3."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Qua trình biệt hóa thành tế bào T hành sự diễn ra ở:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tuyến ức"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cơ quan lympho ngoại biên."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Qúa trình lưu thông trong mạch máu."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Qúa trìn lưu thông trong mạch bạch huyết."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Đâu không phải tế bào hành sự chính của lympho T trong ĐƯMD tế bào:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tfh"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Chọn phát biểu sai về quá trình hoạt hóa Th:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-1 do tế bào trình diện kháng nguyên sản xuất hoạt hóa lympho Th"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TCR của lympho Th phải kết hơp đặc hiệu với kháng nguyên được trình trên phân tử MHC II của tế bào trình diện kháng nguyên."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IFN γ do tế bào trình diện kháng nguyên sản xuất hoạt hóa lympho Th"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-13 do tế bào Th2 sản xuất ra."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Cần bao nhiêu loại yếu tố để hoạt hóa Lympho T:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "3"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Đâu không phải chức năng của tế bào TCD8+:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tiêu diệt tế bào nhiễm siêu vi."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiêu diệt tế bào ung thư."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiết IFN-γ hoạt hóa đại thực bào."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tiết IF-4 hoạt hóa tế bào lympho B"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Clon tế bào T đặc hiệu với kháng nguyên sẽ được nhân lên dưới tác dụng của yếu tố tăng trưởng nào:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-α"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IFN γ"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Các receptor biểu hiện trên tế bào T sau khi gặp kháng nguyên và yếu tố đồng kích thích:  Tế bào T lưu trú ở hạch bạch huyết có CD69 bề mặt  Lúc tế bào T nhân lên có IL-2R bề mặt  Khi thực hiện chức năng thừa hành thì bề mặt có CD40L  Gia đoạn kiểm soát đáp ứng thì bề mặt có CTLA-2 → CTLA-4",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "1"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Đáp ứng miễn dịch của tế bào lympho T không trải qua giai đoạn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Được trình diện kháng nguyên."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhân lên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Biệt hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Luôn loại trừ được tác nhân gây bệnh."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Tế bào sản xuất kháng thể là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tương bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào mast"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào tua gai"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Yếu tố đồng kích thích là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sự kết hợp giữa phân tử CD28 của tế bào lympho và B7 của tế bào trình diện KN"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sự kết hợp giữa phân tử CD4 của tế bào lympho và phức hợp MHC-KN của tế bào trình diện"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chỉ có phân tử CD28 của tế bào lympho"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chỉ có phân tử B7 của tế bào trình diện KN"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Trong quá trình biệt hóa lympho, ở gia đoạn tế bào lympho tự sản xuất IL-2 cùng với đó là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng số lượng thụ thể IL-2R"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm số lượng thụ thể IL-2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Phân tử nào sau đây đóng vai trò là đồng thụ thể:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD28"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD69"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TCR - CD4 đồng thụ thể, CD28 đồng kích thích"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Kháng nguyên ngoại sinh được tế bào trình diện kháng nguyên trình diện cho lympho:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "T CD8+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "T CD4+"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Phát biểu đúng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sau khi biệt hóa thành tế bào lympho T hành sự thì tất cả các tế bào này đều đi vào hệ tuần hoàn đến nơi có KN"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sau khi biệt hóa thành tế bào lympho T hành sự, phần lớn chúng sẽ vào vòng tuần hoàn đến nơi có KN, một ít các tế bào Tcd4 vẫn còn trong hạch BH rồi di chuyển vào nang lympho giúp tế bào B trong quá trình biệt hóa tạo KT"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sau khi biệt hóa thành tế bào lympho T hành sự tất cả chúng đều ở lại hạch BH"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Tề bào lympho có đặc điểm sau, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "T CD4 trình diện KN trên HLA lớp 2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Được biệt hóa ở Thymus"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có TCR"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có dấu ấn CD4 còn CD8 thi không có"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Thụ thể kháng nguyên của lympho T là TCR tương tự của lympho B là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "BCR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ti"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD28"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Tế bào nào không thuộc nhóm trình diện KN:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào tua gai"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho B"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Tế bào lympho T có đặc điểm sau:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "T CD4 trình diện KN trên HLA lớp 2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Được biệt hóa ở tủy xương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có dấu ẩn CD4 và CD28"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có CD3 đóng vai trò là đồng thụ thể"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Phối tử B7 trên tế bào APC tương ứng với thụ thể trên tb T là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD28"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CTLA-4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "ICOS"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A và B"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "ICOS-L trên APC ứng với thụ thể ICOS trên tế bào T có chức năng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hoạt hóa tế bào T giúp đỡ trong đáp ứng kháng thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chức năng ức chế của tế bào T điều hòa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hóa tế bào T chưa biệt hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Trong quá trình hoạt hóa T CD8+ thì tế bào trình diện KN:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trình diện cho cả 2 tế bào: TCD8+ và TCD4+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chỉ trình diện cho TCD8+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chỉ trình diện cho TCD4+"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Vai trò của phân tử CD69 trong quá trình biệt hóa lymphoT:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng thời gian lymphoT lưu trú ở hạch BH"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm thời gian lymphoT lưu trú ở hạch BH"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không có chức năng nào cả"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có vai trò kiểm soát đáp ứng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Trước khi hoạt hóa lymphoT thì thụ thể IL-2 ít, nhưng sau khi hoạt hóa thì thụ thể IL-2:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không đổi"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Tại sao khi hoạt hóa lympho T thì thụ thể IL-2 trên bề mặt lại tăng ái lực:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Do thụ thể có thêm chuổi alpha"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Do thụ thể to hơn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Do thụ thể có thêm chuổi bêta"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Tế bào T CD4+ hoạt hóa đại thực bào, yếu tố nào sau đây đóng vai trò là tính hiệu đồng kích thích:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD28"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD40"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD40-L"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B7"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "B và C"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Tế bào T CD4+ hoạt hóa lympho B, yếu tố nào sau đây đóng vai trò là tính hiệu đồng kích thích:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD28"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD40"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD40-L"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B7"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "B và C"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Hạch bạch huyết là nơi tập trung:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các tế bào trình diện KN"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vi khuẩn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "virus"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "yếu tố nào sau đây không phải là tính hiệu thứ nhất của giai đoạn hoạt hóa lympho T:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TCR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "B7"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD3"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Vai trò của CD69 đối với lympho T trong giai đoạn cảm ứng là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Dẫn truyền tín hiệu nội bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhận diện kháng nguyên đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kích thích lympho T nhân lên và biệt hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giúp lynpho T lưu trú tại hạch bạch huyết đủ lâu để nhân lên"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Chưa rõ chức năng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "Chọn câu trả lời đúng nhất:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Naive T cells biểu lộ thụ thể IL-2R có ái lực cao với IL-2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-2 có chức năng ức chế đáp ứng miễn dịch khi hỗ trợ duy trì chức năng của tế bào T điều hòa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TCD8+ tự nó không sản xuất đủ IL-2 để tự hoạt tác mà cần có thêm IL-2 từ tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cấu tạo của IL-2R ái lực cao gồm 3 chuỗi polypeptid là α, β và ϫ liên kết đồng hóa trị với nhau"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "Sau giai đoạn cảm ứng, (1) các tế bào T nào không nhận diện được kháng nguyên đặc hiệu sẽ chết theo chương trình, (2) còn các tế bào T hành sự tiếp tục tới mô ngoại biên thực hiện chức năng miễn dịch.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "(1) đúng, (2) đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "(1) đúng, (2) sai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "(1) sai, (2) đúng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "(1) sai, (2) sai"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Về quá trình chọn lọc tế bào T tại tuyến ức:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chọn lọc dương tính xảy ra trước và ở vùng tủy tuyến ức"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chọn lọc dương tính loại bỏ các tế bảo có khả năng nhận diện nhóm phù hợp mô của bản thân"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sau bước chọn lọc âm tính, các tế bảo T mới thực sự trưởng thành và được di chuyển tới các cơ quan lympho ngoại vi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Trong giai đoạn chọn lọc dương tính ở tuyến ức, lympho T phải có đặc tính:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhận diện được kháng nguyên lạ trình diện trên HLA của bản thân"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhận diện được tín hiệu từ tế bào trình diện kháng nguyên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhận diện được HLA của bản thân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không nhận diện được kháng nguyên bản thân trình diện trên HLA của bản thân"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Có dấu ấn CD4 hay CD8"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Một trong những tín hiệu thứ nhất để hoạt hóa TCD4+ là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kháng nguyên được trình diện trên phân tử HLA lớp I kết hợp đặc hiệu với TCR của TCD4+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HLA lớp II của tế bào trình diện kháng nguyên kết hợp đặc hiệu với TCR của TCD4+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "HLA lớp II của tế bảo trình diện kháng nguyên liên kết với CD4 của TCD4+"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD80/CD86 của tế bào trình diện kháng nguyên liên kết với CD28 của TCD4+"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "CTLA-4 là thụ thể có chức năng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hoạt hóa tế bào T chưa biệt hóa"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ức chế (chức năng ức chế của tế bào T điều hòa)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hóa tế bào T giúp đỡ trong đáp ứng kháng thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CTLA-4 có vai trò gần giống với ICOS"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Tương tác giữa các cặp thụ thể-phối tử nào sau đây tạo điều kiện cho sự di chuyển tế bào T qua các thành mạch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD40L và CD40"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD28 và B7"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "LFA-1 và ICAM-1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CTLA-4 và B7"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "TCR và MHC loại I hoặc II"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Những thụ thể bề mặt nào sau đây không có nhiệm vụ dẫn truyền tín hiệu đối với tế bào T:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD3"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD8"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD28"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Chuỗi α và β của TCR"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "B7 trên các tế bào trình diện kháng nguyên chuyên nghiệp gắn với phối tử nào trên tế bào T?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD28"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "LFA-1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "ICAM-1"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "VCAM-1"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Các biểu sau về MHC II là đúng, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC II được tìm thấy trên bề mặt của cả hai tế bào B và T."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MHC II có độ đa hình cao"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MHC II liên quan đến việc trình diện kháng nguyên thông qua đại thực bào."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MHC II có vị trí liên kết với các protein CD4."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Cơ thể một bệnh nhân tạo ra tự kháng thể (autoantibodies) chống lại hồng cầu của bản thân, gây ra hiện tượng tan huyết. Cơ chế nào sau đây có thể giải thích đúng nhất hiện tượng tán huyết này:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Perforins được các tế bào T gây độc tiết ra đã ly giải tế bào hồng cầu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu đa nhân trung tính giải phóng protease ly giải tế bào hồng cầu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-2 liên kết với thụ thể của nó trên màng tế bào hồng cầu, dẫn tới ly giải hồng cầu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bổ thể được hoạt hóa, phức hợp bổ thể tấn công màng làm ly giải hồng cầu"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Phát biểu nào sau đây về MHC I là không chính xác :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MHC I là các protein bề mặt tế bào trên hầu như tất cả các tế bào."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MHC I là các yếu tố nhận biết các tế bào T gây độc tế bào."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MHC I rất quan trọng trong việc kiểm tra phản ứng của da đối với Mycobacterium tuberculosis."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MHC I thể hiện sự khác biệt về sắc tộc"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Lympho T chỉ có thể được hoạt hóa khi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhận diện được kháng nguyên đặc hiệu được trình diện trên APCs"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhận tín hiệu đồng kích thích khi tạo với APCs phức hợp B7-CD28"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cả A và B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Phát biểu nào sau đây về tế bào T trí nhớ là đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào T trí nhớ chỉ tồn tại trong thời gian rất ngắn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào T trí nhớ không còn khả năng hành sự"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào T trí nhớ tồn tại được lâu hơn nhờ IL-7 và IL-15 do tế bào nền ở mô sản xuất"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Sau khi được hoạt hóa, một trong những đáp ứng sớm nhất của tế bào T là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tiết ra cytokines"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng biểu hiện thụ thể của cytokines"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhân lên về số lượng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Biệt hóa"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "CD40 có vai trò quan trọng trong:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hoạt hóa đại thực bào trong miễn dịch dịch thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa tế bào B để sản xuất ra kháng thể ái lực cao trong miễn dịch dịch thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không có chức năng đặc biệt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả A, B, C đều sai"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Tại sao kháng nguyên được tinh chế khi đưa vào cơ thể không gây ra đáp ứng miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vì hệ thống miễn dịch của cơ thể không thể nhận diện kháng nguyên lạ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vì xảy ra hiện tượng dung nạp miễn dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vì chỉ tạo ra tính hiệu thứ nhất, không thể tạo ra đáp ứng miễn dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chưa rõ nguyên nhân"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Trong quá trình hoạt hóa lympho T, tín hiệu đồng kích thích được tạo ra bởi phức hợp:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CTLA-4 và B7"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TCR và epitop"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MHC I và CD8/ MHC II và CD4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD28 và B7"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Chọn đáp án chính xác nhất: Các tế bào có khả năng tiết ra IL-2 là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho TCD4+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho TCD4+, lympho TCD8+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho TCD4+, lympho TCD8+, tế bào NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho TCD4+, lympho TCD8+, lympho B, tế bào NK"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 61,
+      "nhanGoc": "Phần 4 - Câu 1",
+      "noiDung": "Những dưới lớp nào sau đây không phải của T CD4 + ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tfh"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 62,
+      "nhanGoc": "Phần 4 - Câu 2",
+      "noiDung": "Yếu tố giúp T CD4 biệt hóa thành Th1 gồm có, ngoại trừ ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IFN gamma"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-12 từ tế bào NK"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "B7/CD28"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TCR và CD4 nhận ra MHC lớp 2"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "INF gamma"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (B, E)"
+    },
+    {
+      "soCau": 63,
+      "nhanGoc": "Phần 4 - Câu 3",
+      "noiDung": "Vai trò của Th 1 đó chính là ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Diệt vi khuẩn nội bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Diệt giun sán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Diệt vi khuẩn ngoại bào và nấm mốc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giúp đỡ lympho B tạo kháng thể"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Điều hòa , ức chế khi số lượng lympho T tăng quá nhiều"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 64,
+      "nhanGoc": "Phần 4 - Câu 4",
+      "noiDung": "Vai trò của Th17 đó là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Diệt vi khuẩn nội bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Diệt giun sán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Diệt vi khuẩn ngoại bào và nấm mốc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giúp đỡ lympho B tạo kháng thể"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Điều hòa , ức chế khi số lượng lympho T tăng quá nhiều"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (B, C, D, E)"
+    },
+    {
+      "soCau": 65,
+      "nhanGoc": "Phần 4 - Câu 5",
+      "noiDung": "Vai trò của Th treg đó là ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Diệt vi khuẩn nội bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Diệt giun sán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Diệt vi khuẩn ngoại bào và nấm mốc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giúp đỡ lympho B tạo kháng thể"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Điều hòa , ức chế khi số lượng lympho T tăng quá nhiều"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 66,
+      "nhanGoc": "Phần 4 - Câu 6",
+      "noiDung": "Vai trò của Th2 đó là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Diệt vi khuẩn nội bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Diệt giun sán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Diệt vi khuẩn ngoại bào và nấm mốc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giúp đỡ lympho B tạo kháng thể"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Điều hòa , ức chế khi số lượng lympho T tăng quá nhiều"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 67,
+      "nhanGoc": "Phần 4 - Câu 7",
+      "noiDung": "Vai trò của Tfh đó là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Diệt vi khuẩn nội bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Diệt giun sán"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Diệt vi khuẩn ngoại bào và nấm mốc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giúp đỡ lympho B tạo kháng thể"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Điều hòa , ức chế khi số lượng lympho T tăng quá nhiều"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 68,
+      "nhanGoc": "Phần 4 - Câu 8",
+      "noiDung": "Th1 sẽ tiết ra những chất nào sau đây ngoại trừ ? (hỏi nhầm?)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IFN gamma"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-12"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-4"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "TNF"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 69,
+      "nhanGoc": "Phần 4 - Câu 9",
+      "noiDung": "Các tế bào nào sau đây có vai trò trong việc hoạt hóa T CD4+ thành Th2 ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào mast"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu ái toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho T được hoạt hóa"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 70,
+      "nhanGoc": "Phần 4 - Câu 10",
+      "noiDung": "Để giúp cho bạch cầu ái toan được hoạt tác gây giết giun thì cần có",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Il-4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-12"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-13"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "IL-22"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 71,
+      "nhanGoc": "Phần 4 - Câu 11",
+      "noiDung": "IL có vai trò trong việc duy trì chức năng hàng rào biểu mô đó chính là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Il-4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-12"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-13"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "IL-22"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 72,
+      "nhanGoc": "Phần 4 - Câu 12",
+      "noiDung": "Phong u thì tế bào nào sau đây sẽ hoạt động tốt nhất ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Th fh"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 73,
+      "nhanGoc": "Phần 4 - Câu 13",
+      "noiDung": "Phong củ thì tế bào nào sau đây hoạt động tốt nhất",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Th fh"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 74,
+      "nhanGoc": "Phần 4 - Câu 14",
+      "noiDung": "Nhận xét nào sau đây là không đúng ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th 1 hoạt tác đại thực bào nhờ vào IFN gamma để đại thực bào được hoạt tác theo con đường cổ điển được gọi là M1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th2 hoạt tác đại thực bào nhờ vào IL-13 và IL-4 để sữa chữa mô sau tổn thương và tạo xơ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-4 có vai trò trong phản ứng tự miễn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-4 và IL-13 kích thích ruột tăng tiết nhày và tăng nhu động ruột"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 75,
+      "nhanGoc": "Phần 4 - Câu 15",
+      "noiDung": "Trong cách lympho nào dưới đây có thể gây dị ứng ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th 1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th 2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th 17"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th treg"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 76,
+      "nhanGoc": "Phần 4 - Câu 16",
+      "noiDung": "Nhận xét nào sau đây là không đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào tua trình diện KN cho T CD 8 chưa biệt hóa ở cơ quan lympho → biệt hóa thành Tc CD8+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tc CD8 + sẽ nhận ra KN trong mô và giết các tế bào đich sản xuất KN đó"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tính hiệu thứ nhất của T CD8+ đó là B7/CD28"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tc CD8+ giết vi khuẩn nội bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 77,
+      "nhanGoc": "Phần 4 - Câu 17",
+      "noiDung": "Chức năng của Tc gồm có, ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chống ung thư"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vai trò quan trọng trong Đáp ứng MD chống thải ghép"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có vai trò sản xuất IFN gamma để kích thích đại thực bào giết các vi khuẩn đã bị thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hợp tác với T CD4+ trong diệt các vi sinh vật nội bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 78,
+      "nhanGoc": "Phần 4 - Câu 18",
+      "noiDung": "Yếu tố nào sau đây được xem là yếu tố tính hiệu thứ 2 để hoạt tác các lympho bào T chưa hoạt hóa",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sự nhận biết của TCR với MHC lớp I hoặc II"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sự nhận biết của CD4 với MHC lớp I hoặc II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sự liên kết B7 và CD4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sự liên kết CD40L với CD40"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 79,
+      "nhanGoc": "Phần 4 - Câu 19",
+      "noiDung": "Sự liên kết nào là liền kết thứ 2 tạo nên chức năng của lympho bào T như sự hoạt tác lympho B tạo kháng thể hay hoạt tác đại thực bào diệt vi khuẩn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sự nhận biết của TCR với MHC lớp I hoặc II"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sự nhận biết của CD4 với MHC lớp I hoặc II"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sự liên kết B7 và CD4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sự liên kết CD40L với CD40"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 80,
+      "nhanGoc": "Phần 4 - Câu 20",
+      "noiDung": "Chất nào sau đây hoạt tác đại thực bào mạnh nhất ( hoạt tác theo con đường M1)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "INF gamma a IFN gamma"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-12"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-4"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 81,
+      "nhanGoc": "Phần 5 - Câu 1",
+      "noiDung": "Tế bào nào được xem là mấu chốt quan trọng trong hệ thống miễn dịch cơ thể người",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các tế bào TDKN"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào Th"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào Tc"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tương bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 82,
+      "nhanGoc": "Phần 5 - Câu 2",
+      "noiDung": "Chọn câu đúng về IL-2",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chủ yếu do tế bào thực bào tiết ra"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Do lympho Th chưa hoạt tác tiết ra"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Là yếu tố tăng sinh các tế bào T đã hoạt tác"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm biểu lộ IL-2R"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Giảm sản xuất IgG2"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 83,
+      "nhanGoc": "Phần 5 - Câu 3",
+      "noiDung": "Chọn câu đúng về vai trò của IL-4 trong miễn dịch ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng cường miễn dịch tế bào qua trung gian lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng trưởng, tăng hoạt tính tế bào ái kiềm, ái toan và tb mast"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kích thích hoạt hóa Th17"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A & C đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 84,
+      "nhanGoc": "Phần 5 - Câu 4",
+      "noiDung": "Đặc điểm không phải của hoạt hóa đại thực bào theo con đường khác ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kháng viêm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sữa chữa tổn thương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt tác bởi IL-4 và IL-13"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giãn mạch"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Gây xơ hóa"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 85,
+      "nhanGoc": "Phần 5 - Câu 5",
+      "noiDung": "Đặc điểm nào là của quá trình biệt hóa Th1 ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Được kích thích bởi IL – 6"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiết ra IL-22 giúp duy trì chức năng hàng rào biểu mô"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có vai trò trong tiêu diệt vi khuẩn nội bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Được hoạt tác bởi Icox"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 86,
+      "nhanGoc": "Phần 5 - Câu 6",
+      "noiDung": "Đặc điểm mà bất kì tế bào lympho Th cần phải có trong quá trình biệt hóa là?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "B7 – CD28"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD40 – CD40L"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "B7 – CTLA-4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ti – MHC I"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 87,
+      "nhanGoc": "Phần 5 - Câu 7",
+      "noiDung": "INFγ cần thiết cho quá trình nào sau đây ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hoạt hóa đại thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Biệt hóa Th1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tham gia phản ứng miễn dịch của NK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 88,
+      "nhanGoc": "Phần 5 - Câu 8",
+      "noiDung": "Để hoạt hóa lympho B, cần yếu tố nào sau đây?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "B7 – CD28"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD40 – CD40L"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "B7 – CTLA-4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ti – MHC I"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 89,
+      "nhanGoc": "Phần 5 - Câu 9",
+      "noiDung": "Một bệnh nhân bị bệnh u chân Madurab do nhiễm nấm Actinomycetes, tế bào nào sau đây sẽ tăng lên trong cơ thể người bệnh",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "B"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 90,
+      "nhanGoc": "Phần 5 - Câu 10",
+      "noiDung": "Tế bào nào dưới đây có chức năng tưong tự như tế bào NK?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tfh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tb tua gai"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tc"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Đại thực bào"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (A, D)"
+    },
+    {
+      "soCau": 91,
+      "nhanGoc": "Phần 5 - Câu 11",
+      "noiDung": "Tế bào TcCD8+ kích hoạt quá trình apoptosis bằng cách nào ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tiết granzyme và perforin"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kết hợp CD86 và CD28"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kết hợp CD86 và CTLA-4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Kết hợp Fas và FasL"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        },
+        {
+          "kyHieu": "F",
+          "noiDung": "A, D đúng"
+        }
+      ],
+      "dapAnDung": "F",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 92,
+      "nhanGoc": "Phần 5 - Câu 12",
+      "noiDung": "Người ta cho 5 lô chuột được chiếu xạ với liều gần tử vong đê loại bỏ các đáp ứng miễn dịch, sau đó truyền vào đó các tế bào miễn dịch từ các cơ quan của chuột cùng loài. Sau đí gây miễn dịch cho các chuột này với hồng cầu cừu và khảo sát đáp ứng KT chống hồng cầu cừu. Hãy sắp xếp mức độ đáp ứng miễn dịch của các lô chuột này Lô 1: Truyền tế bào từ thymus Lô 2: Truyền tế bào từ lách Lô 3: Truyền tế bào từ tủy xương Lô 4: Truyền tế bào từ lách của chuột đã miễn dịch Lô 5: Truyền tế bào từ thymus và tủy xương",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1 = 2 < 3 < 4 = 5"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "1 = 3 < 2 = 5 < 4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "2 = 5 < 4 < 1 = 3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "3 = 4 < 1 < 5 < 2"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 93,
+      "nhanGoc": "Phần 5 - Câu 13",
+      "noiDung": "Yếu tố nào không đúng cho quá trình tăng sinh tế bào T",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có sự biểu hiện chuỗi IL-2Rα"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bắt buộc phải có gắn kết giữa B7 – CD28"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TB tua gai tiết ra IL-2 dẫn đến hình thành phức hợp IL-2Rαβγc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-2 gây cảm ứng tăng sinh tbT"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 94,
+      "nhanGoc": "Phần 5 - Câu 14",
+      "noiDung": "Chọn câu không đúng về thải ghép",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tc CD8 có vai trò quan trọng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không có sự tham gia của TCD4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gồm 2 cách thức trình diện KN"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phản ứng thải ghép diễn ra mạnh nhất ở tủy xương"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 95,
+      "nhanGoc": "Phần 5 - Câu 15",
+      "noiDung": "Tế bào nào sau đây có khả năng duy trì và tăng cường chức năng hàng rào biểu mô",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "B"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 96,
+      "nhanGoc": "Phần 5 - Câu 16",
+      "noiDung": "Tế bào nào có khả năng hoạt hóa bạch cầu gây phản ứng dị ứng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "B"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 97,
+      "nhanGoc": "Phần 5 - Câu 17",
+      "noiDung": "Tế bào nào có thể dẫn đến bệnh tự miễn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tfh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "B - Gồm Th17 và Th1, ngoài ra Th1 còn gây nhiễm khuẩn mạn tính"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc đánh dấu nhiều hơn 1 phương án (A, D)"
+    },
+    {
+      "soCau": 98,
+      "nhanGoc": "Phần 5 - Câu 18",
+      "noiDung": "Ở người bị nhiễm phong củ, tế bào nào chiếm ưu thế ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "B"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 99,
+      "nhanGoc": "Phần 5 - Câu 19",
+      "noiDung": "Cytokine nào không phải do tb Tua tiết ra để hoạt hóa Th17",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-6"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-17"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-23"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 100,
+      "nhanGoc": "Phần 5 - Câu 20",
+      "noiDung": "Tế bào Tcd4 được biệt hóa thành bao nhiêu dưới lớp và có bao nhiêu là tb hành sự chính",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "3-5"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "3-4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4-3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "5-3"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "5-4"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 101,
+      "nhanGoc": "Phần 6 - Câu 1",
+      "noiDung": "Có bao nhiêu Tb sau đây là Tb T hành sự chính của đáp ứng miễn dịch Tb: _ TH1 _TH2 _TH17 _TfH _Treg",
+      "luaChon": [],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Đề gốc ghi đáp án ngắn: 3",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Câu hỏi trả lời ngắn (đáp án gốc: 3), không có phương án A/B/C/D"
+    },
+    {
+      "soCau": 102,
+      "nhanGoc": "Phần 6 - Câu 2",
+      "noiDung": "Cytokine nào giúp biệt hóa T CD4+ thành TH1:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-6"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-12"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 103,
+      "nhanGoc": "Phần 6 - Câu 3",
+      "noiDung": "Cytokine nào do đại thực bào tiết ra gây viêm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TNF"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IFN-y"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-12"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-5"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 104,
+      "nhanGoc": "Phần 6 - Câu 4",
+      "noiDung": "TH2 đảm nhiệm vai trò chính trong chống lại:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vi khuẩn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Virus"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ký sinh trùng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vi nấm"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 105,
+      "nhanGoc": "Phần 6 - Câu 5",
+      "noiDung": "IL-4 được tạo ra từ Tb nào sau đây?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tb mast"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "BC axit"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "BC trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A,B đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 106,
+      "nhanGoc": "Phần 6 - Câu 6",
+      "noiDung": "Cytokine nào do TH2 tiết ra có chức năng giúp ruột tăng tiết nhầy, nhu động?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-4, IL-13"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-5, IL-13"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-4, IL-5"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL4"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 107,
+      "nhanGoc": "Phần 6 - Câu 7",
+      "noiDung": "Cytokine nào giúp hoạt hóa BC ái toan gây diệt giun và chúng được tiết ra bởi Tb nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-12,TH1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-4,TH2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-5,TH2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL17,TH17"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 108,
+      "nhanGoc": "Phần 6 - Câu 8",
+      "noiDung": "Hoạt hóa đại thực bào theo đường khác làm chúng có chức năng chính, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kháng viêm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sửa chữa tổn thương"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gây xơ hóa"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 109,
+      "nhanGoc": "Phần 6 - Câu 9",
+      "noiDung": "Cytokine nào sau đây không giúp biệt hóa T CD4+ thành TH17:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-23"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TGF-B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-22"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 110,
+      "nhanGoc": "Phần 6 - Câu 10",
+      "noiDung": "Cytokine nào giúp duy trì chức năng hàng rào biểu mô?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-13"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-17"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-22"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-23"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 111,
+      "nhanGoc": "Phần 6 - Câu 11",
+      "noiDung": "TH1 có vai trò chính trong bệnh lý nào sau đây?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh tự miễn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dị ứng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhiễm khuẩn mạn tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A,C Đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 112,
+      "nhanGoc": "Phần 6 - Câu 12",
+      "noiDung": "T CD8+ giết Tb đích bằng cách phóng thích:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "defesin"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "lactoferin"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "granzyme + perforin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "selectin + integrin"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 113,
+      "nhanGoc": "Phần 6 - Câu 13",
+      "noiDung": "Chất nào sau đây do T CD8+ tiết ra có chức năng làm thủng Tb tạo thành các lỗ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "granzyme"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "perforin"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "defesin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "lactoferin"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 114,
+      "nhanGoc": "Phần 6 - Câu 14",
+      "noiDung": "Tb nào sau đây có vai trò quan trọng trong đáp ứng miễn dịch chống ung thư?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "T CD8+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "T CD4+"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả cá ý trên"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 115,
+      "nhanGoc": "Phần 6 - Câu 15",
+      "noiDung": "Tb nào sau đây có vai trò quan trọng trong đáp ứng miễn dịch thải ghép?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TH2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TC"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A, B đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 116,
+      "nhanGoc": "Phần 6 - Câu 16",
+      "noiDung": "Cytokine nào giúp kích thích sản xuất peptide diệt khuẩn? (defensin)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-17, IL -22"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-17, IL-23"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-22, IL-23"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 117,
+      "nhanGoc": "Phần 6 - Câu 17",
+      "noiDung": "Tín hiệu đồng kích thích giúp biệt hóa T CD4+ thành TH17?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Fas, FasL"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD40, CD40L"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "B7, CD28"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 118,
+      "nhanGoc": "Phần 6 - Câu 18",
+      "noiDung": "Chọn câu sai khi nói về TH17",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đảm nhiệm vai trò trong chống lại nhiễm vi khuẩn ngoại bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiết ra IL-22 giúp chiêu mộ BC trung tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TCR và CD4 nhận ra MHC lớp II giúp biệt hóa thành TH17"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có vai trò trong bệnh tự miễn"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 119,
+      "nhanGoc": "Phần 6 - Câu 19",
+      "noiDung": "Vi khuẩn lao tồn tại được trong các đại thực bào là nhờ vào cơ chế?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ngăn phagosome và lysosome liên kết với nhau"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phá vỡ bọng phagolysosome và đi vào bào tương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tạo catalase ức chế thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ức chế hoạt hóa bổ thể"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 120,
+      "nhanGoc": "Phần 6 - Câu 20",
+      "noiDung": "Cytokine nào sau đây giúp Tb B sản xuất kháng thể IgE?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-6"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-22"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

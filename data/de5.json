@@ -1,0 +1,1539 @@
+{
+  "id": "de5",
+  "nhan": "Đề 5",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 5: Viêm mạn tính, tái tạo mô, lành sẹo và xơ hóa",
+  "nguonFile": "Bài-5.pdf",
+  "soCauGoc": 60,
+  "soCauDaChuyen": 60,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Số phát biểu ĐÚNG là .\n[1] Vi khuẩn Treponema pallidum (Giang mai) có thể khởi phát viêm mạn ngay từ đầu.\n[2] Khi hình thành u hạt, mô vẫn còn phục hồi cấu trúc và chức năng về trạng thái gần bình thường .\n[3] U hạt bắt đầu xuất hiện trong quá trình biểu mô hóa các đại thực bào để bắt giữ các mảnh nhỏ.\n[4] U hạt được bao bọc bởi mô hạt và có thể chứa nhiều chất vôi.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "U hạt được bao bọc bởi mô sợi (sợi collagen)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Yếu tố nào trực tiếp tạo ra chất làm cơ sở tạo khung cho collagen và tế bài mô tái sinh trong pha tái cấu trúc của quá trình sửa chữa mô?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kallikrein."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TF,VII."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thrombin."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "XIIa. 1."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Yếu tố nào gây thoái hóa và tái cấu trúc của fibrin tại nơi bị tổn thương trong pha tái cấu trúc của quá trình sửa chữa mô?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TGF- β."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "VEGF."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "FGF-2."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MMPs."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Quá trình co kéo vết thương do yếu tố nào quan trọng quyết định?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vascular endothelial growth factor."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Prekallikrein activator."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Myofibroblast."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thrombin."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Vi khuẩn lao có thể khởi phát viêm mạn tính ngay từ đầu do có?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vách peptidoglycan dày."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thành lipid dày."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vỏ có lớp polysaccharide."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thành có lớp polylipid dày."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Thuốc kháng viêm Steroids gây ra rối loạn trong đáp ứng viêm,NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ức chế đại thực bào di trú."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm tạo mạch."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm co kéo vết thương."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng biệt hóa thành nhiều lớp biểu bì."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Nếu cơ thể đang trong tình trạng thiếu chất X sẽ làm giảm việc thoái hóa và tái cấu trúc của collagen do X rất cần cho hoạt tính của MMPs.X có thể là?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mg"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Si."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Zn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cu"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Yếu tố nào sau đây có vai trò trong bệnh lý nhiễm khuẩn mạn tính?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TH1."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TH2."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TH17."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trep."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Chọn phát biểu KHÔNG đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Công nhân làm trong công ty sản xuất thủy tinh dễ bị viêm phổi cấp tính do hít phải bột Si."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các vi khuẩn đã bị giết chết vẫn còn khả năng tiết ra toxins gây tổn thương mô."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vi khuẩn lao có thể gây viêm mạn tính ngay từ đầu."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Quá trình tái tạo mô và hình thành sẹo có thể xảy ra chồng lên nhau."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Viêm phổi mạn tính",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Rối loạn nào thuộc pha tái cấu trúc,NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá trình biểu mô hóa."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá trình sắp xếp chất nền collagen."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá trình mô sẹo được tái cấu trúc."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Quá trình co kéo vết thương."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Việc hình thành sẹo phì đại là do rối loạn quá trình nào trong việc lành vết thương?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá trình biểu mô hóa."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá trình sắp xếp chất nền collagen."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá trình đông máu."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Quá trình co kéo vết thương."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Việc hình thành mủ trong viêm mạn tính nguyên nhân là?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ứ trệ tuần hoàn."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tẩm nhuận lymphocyte/đại thực bào."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng tuần hoàn và tăng chuyển hóa."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng tính thấm thành mạch."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Nguyên nhân nào có thể không gây ra việc hình thành sẹo?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mô không có khả năng tăng tái sinh."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có hình thành abscess."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có hình thành vòng cô lập vùng nhiễm khuẩn."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Vết thương hở."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều sai"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Việc hình thành mô sẹo xảy ra khi nào của quá trình tái tạo mô lành sẹo?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá trình lành sẹo trong lành vết thương nguyên phát."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá trình tái cấu trúc."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giai đoạn viêm cấp."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Quá trình lành sẹo trong lành vết thương thứ phát."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Mô sẹo có nguồn gốc từ quá trình nào trong việc lành vết thương?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá trình co kéo vết thương."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá trình biểu mô hóa."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá trình di trú fibroblast."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Quá trình tổng hợp collagen."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Hẹp thực quản do bỏng hóa chất để lại do rối loạn nào trong việc sửa chữa và lành vết thương?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá trình biểu mô hóa."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quá trình sắp xếp chất nền collagen."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá trình co kéo vết thương."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn trong đáp ứng viêm."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Trong quá trình lành sẹo của lành vết thương thứ phát không xảy ra?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hình thành sẹo vô mạch."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hình thành sự co kéo vết thương."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Biệt hóa mô sẹo."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hình thành mô sẹo."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Yếu tố đóng vai trò quan trọng trong tổng hợp ra collagen?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TGF-α."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MMPs."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vitamin C."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Fibroblast."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Sự co kéo vết thương xảy ra trong pha nào của việc tái tạo mô và lành sẹo?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Pha tái cấu trúc."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Pha lành sẹo."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá trình này bắt đầu từ pha tái cấu trúc và tiếp tục diễn ra trong pha lành sẹo kéo dài khoảng 2 tuần sau chấn thương."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Quá trình này bắt đầu từ pha tái cấu trúc và tiếp tục diễn ra trong pha lành sẹo kéo dài có thể nhiều năm."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Trong lành vết thương co kéo và biệt hóa bắt đầu từ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm cấp."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Pha tái cấu trúc."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Pha lành sẹo."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sau khi sẹo vô mạch hình thành."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 1 - Câu 21",
+      "noiDung": "Viêm mạn là viêm khi kéo dài trên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1 tuần"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2 tuần"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3 tuần"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4 tuần"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 1 - Câu 22",
+      "noiDung": "Viêm mạn không thể khởi phát từ đầu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 1 - Câu 23",
+      "noiDung": "Các VK lao, phong, giang mai có đặc điển gì để tồn tại trong đại thực bào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vỏ lipid dày"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiết ra toxins"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiết ra enzyme đặc biệt ức chế hình thành phagolysosome"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có lớp peptidoglycan dày"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 1 - Câu 24",
+      "noiDung": "Quá trình khâu chỉ cho bệnh nhân không phải là yếu tố kéo dài viêm mạn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 1 - Câu 25",
+      "noiDung": "Đặc điểm của viêm mạn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tẩm nhuận mono bào và bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tẩm nhuận đại thực bào và lympho bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tẩm nhuận tương bào và lympho bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tẩm nhuận đại thực bào và tế bào NK"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 1 - Câu 26",
+      "noiDung": "U hạt bắt đầu khi đại thực bào biệt hóa thành:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mô máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mô liên kết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mô thần kinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Biểu mô"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 1 - Câu 27",
+      "noiDung": "U hạt được bao bọc bởi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mô cơ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mô sợi"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mô lưới"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mô mỡ"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 1 - Câu 28",
+      "noiDung": "Sửa chữa mô tổn thương gồm mấy kiểu phản ứng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 1 - Câu 29",
+      "noiDung": "Các đặc điểm của pha tái cấu trúc, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vết thương được bịt kín bởi cục máu đông chứa fibrin và tiểu cầu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các mao mạch được biệt hóa thành mạch máu lớn và bền vững hơn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Fibroblast không thực sự quan trọng trong pha này"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đại thực bào tiết ra chất trung gian và cytokine thúc đẩy lành vết thương"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 1 - Câu 30",
+      "noiDung": "Các cofactor của fibroblast gồm, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Fe"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vit C"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "O2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ca"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 1 - Câu 31",
+      "noiDung": "Tế bào nào đóng vai trò quan trọng trong co kéo vết thương:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Fibroblast"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Monocyte"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Myofibroblast"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lymphocyte"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 1 - Câu 32",
+      "noiDung": "Các đặc điểm của pha lành sẹo, NGOẠI TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sự tái tạo mô và co kéo vết thương bắt đầu từ pha cấu trúc nhưng chưa hoàn tất khi pha này kết thúc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có thể kéo dài nhiều năm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mô sẹo được tái cấu trúc, các mao mạch được giữ lại"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "2-3 tuần sau khi pha sẹo bắt đầu, mô sẹo đạt 2/3 độ bền tối đa"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Mao mạch biến mất → sẹo vô mạch",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 1 - Câu 33",
+      "noiDung": "Chọn số câu đúng:\n1. Fibrin tạo khung cho collagen và các tế bào mô tái sinh\n2. Các mao mạch biệt hóa thành các mạch máu nhỏ và bền vững hơn\n3. Sự co kéo vết thương đặc biệt quan trọng trong lành nguyên phát\n4. Lành vết thương nguyên phát nhờ tổng hợp collagen\n5. Vết thương nhiễm trùng có thể dẫn đến lành thứ phát",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "5"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 1 - Câu 34",
+      "noiDung": "Rối loạn lành vết thương do bất thường liên quan đến:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hóa hướng động"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đáp ứng viêm và pha tái cấu trúc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Pha tái cấu trúc và pha lành sẹo"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 1 - Câu 35",
+      "noiDung": "Các đặc điểm của rối loạn đáp ứng viêm, TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chảy máu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm thể tích do co hoặc dãn mạch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tình trạng dinh dưỡng kém"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Rối loạn quá trình biểu mô hóa"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 1 - Câu 36",
+      "noiDung": "Nối chức năng của chất: TGF-β",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kích thích tế bào nội mô mạch máu tạo chồi mao mạch phát triển vào vết thương"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kích thích fibroblast tổng hợp procollagen"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thoái hóa và tái cấu trúc các protein ngoại bào"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Đáp án nối cột trong đề gốc: TGF-β - B",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 1 - Câu 37",
+      "noiDung": "Nối chức năng của chất: VEGF",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kích thích tế bào nội mô mạch máu tạo chồi mao mạch phát triển vào vết thương"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kích thích fibroblast tổng hợp procollagen"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thoái hóa và tái cấu trúc các protein ngoại bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Đáp án nối cột trong đề gốc: VEGF - A",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 1 - Câu 38",
+      "noiDung": "Nối chức năng của chất: MMPs",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kích thích tế bào nội mô mạch máu tạo chồi mao mạch phát triển vào vết thương"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kích thích fibroblast tổng hợp procollagen"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thoái hóa và tái cấu trúc các protein ngoại bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Đáp án nối cột trong đề gốc: MMPs - C",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 1 - Câu 39",
+      "noiDung": "Tình trạng co cứng có thể đến từ các vết thương, TRỪ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Do bỏng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Xơ gan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chảy máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hẹp tá tràng do loét"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 1 - Câu 40",
+      "noiDung": "Biểu mô hóa không bị ức chế bởi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy dinh dưỡng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm oxy máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thuốc kháng viêm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tạo collagen kém"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Viêm được gọi là viêm mạn khi viêm kéo dài trên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1 tuần"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2 tuần"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3 tuần"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4 tuần"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Đặc điểm sau đây thuộc viêm mạn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm mạn luôn theo sau viêm cấp."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là quá trình tẩm nhuận neutrophil và macrophage."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có thể khởi phát ngay từ đầu."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Trong viêm mạn, ĐTB không đủ khả năng giới hạn tổn thương nên sinh ra u hạt."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "ĐTB biệt hóa thành dạng biểu mô để bắt giữ các mảnh nhỏ."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "ĐTB liên kết lại với nhau tạo thành tế bào khổng lồ đơn nhân."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "U hạt được bao bọc bởi mô sợi và có thể tích tụ chất vôi."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "nhiều nhân",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Khác nhau giữa quá trình tái tạo mô và hình thành sẹo. Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Độ nặng của vết thương"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Độ hồi phục của mô bị tổn thương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Số pha xảy ra trong quá trình"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Đặc điểm của pha tái cấu trúc. Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xảy ra sau 3 – 4 ngày sau chấn thương đến 2 tuần."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Fibroblast đóng vai trò quan trọng trong việc hình thành cục máu đông."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tổng hợp collagen, biểu mô hóa và biệt hóa tế bào."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Quá trình đóng vết thương cần ít nhất 6 ngày với tốc độ 1mm/ngày."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Giai đoạn trong pha tái cấu trúc:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hình thành cục máu đông → Tế bào mô tái sinh → Thay thế fibrin → Lấp mao mạch → Biệt hóa thành mạch lớn hơn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Co kéo vết thương → Hình thành cục máu đông → Thay thế fibrin → Lấp mao mạch → Biệt hóa thành mạch lớn hơn"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Trong pha tái cấu trúc:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Fibrin tạo khung cho collagen và tế bào mô tái sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Fibrin phải được thay thế bởi tế bào mô bình thường"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nút chặn tiểu cầu hình thành trong vài giờ."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Những diễn biến tại mô hạt tại mô tổn thương trong pha tái cấu trúc:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Được lấp đầy bởi các mao mạch mới đâm chồi vào bên trong."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các mạch bạch huyết hình thành bên trong mô hạt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các đại thực bào thực bào các tế bào hồng cầu bị rò rỉ trong quá trình hình thành mạch máu."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Yếu tố nào sau đây được đại thực bào tiết ra để kích thích fibroblast đến vết thương tiết procollagen:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TGF-ß"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "VEGF"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MMPs"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Prekallikrein activator."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Yếu tố kích thích các mao mạch mới đâm chồi vào trong mô hạt:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TGF-ß"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Angiogenesis factors"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MMPs"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Prekallikrein activator."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Chọn câu sai khi nói về pha tái cấu trúc:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Fibroblast là tê bào quan trọng nhất trong pha tái cấu trúc."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Myofibroblast đóng vai trò quan trọng trong co kéo vết thương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào tiết ra các cytokine hỗ trợ quá trình tái cấu trúc."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Collagen và protein của mô liên kết được hình thành sau khoảng 3 ngày từ khi fibroblast đi vào vết thương."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Pha lành sẹo:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Khởi đầu sau khoảng 2 tuần – khi pha tái cấu trúc kết thúc."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có thể kéo dài đến vài năm."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mô sẹo được tái cấu trúc, các mao mạch tiêu biến để lại sẹo vô mạch."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "2 3 tuần sau khi pha lành sẹo bắt đầu, mô sẹo đạt 2/3 độ bền tối đa của nó."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Cả 4 đáp án đều đúng."
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Lành vết thương nguyêt phát:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Khi mô bị tổn thương ít, có khả năng tái sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lành bằng tổng hợp collagen"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vết rạch sạch: giấy cắt, vết thương do phẫu thuật…"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Rối loạn lành vết thương do nguyên nhân nào sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy dinh dưỡng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dùng kháng viêm steroids"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chảy máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Bệnh Scorbut do thiếu hụt vitamin C làm giảm khả năng tạo sợi collagen, ảnh hưởng đến:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Myofibroblast"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Fibroblast"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Neutrophil"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Sẹo lồi là do:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tạo collagen kém vì thiếu dinh dưỡng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tạo collagen quá mức khi collagen thoái hóa gây ra"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Do rối loạn co kéo vết thương"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Do rối loạn biểu mô hóa"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Thuốc kháng viêm steroids có tác động. Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ức chế đại thực bào di trú"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ức chế fibroblast"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ức chế đâm chồi của mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm co kéo và biểu mô hóa"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "thực sự là nó cũng giảm tạo mạch @@",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Chọn câu sai về chảy máu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kéo dài thời gian lành vết thương."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Các tế bào máu nơi chảy máu phải được dọn sạch để vết thương lành."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dễ bị nhiễm trùng, sinh mủ làm sẹo xấu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cần băng kín vết thương ngay để tránh tiếp xúc không khí."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Các bệnh lý nào sau đây không ảnh hưởng tới quá trình lành vết thương:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hạ huyết áp"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiểu đường"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy dinh dưỡng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu máu tán huyết"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Không có đáp án"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Chọn câu sai. Các cofactor của fibroblast gồm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Fe"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vit C"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Zn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "O2"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

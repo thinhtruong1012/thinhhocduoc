@@ -1,0 +1,1641 @@
+{
+  "id": "de2",
+  "nhan": "Đề 2",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 2: Tế bào và cơ quan miễn dịch",
+  "nguonFile": "Bài-2-1.pdf",
+  "soCauGoc": 60,
+  "soCauDaChuyen": 60,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Chọn phát biểu sai",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ quan lympho ngoại vi bao gồm: hạch, lách, mô lympho ở niêm mạc và da"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lách là cơ quan lympho lớn nhất"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cơ quan lympho trung ương chưa được tiếp xúc với kháng nguyên lạ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Các tế bào miễn dịch đều được sản sinh ra từ tế bào gốc tạo máu"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Lách là cơ quan lympho ngoại vi lớn nhất",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Từ Tế bào gốc vạn năng hình thành BC trung tính trả qua bao nhiêu giai đoạn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "7"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "9"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc để trống ở mục Đáp án trang 3 và không khoanh đáp án trên hình"
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Ý nào sau đây đúng về giai đoạn biệt hóa của các tế bào miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào mầm -> Dòng lympho -> nguyên mono bào -> tiền mono bào -> mono bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào gốc đa năng -> tế bào gốc dòng tủy -> tế bào nguyên thủy -> nguyên tủy bào -> tiền tủy bào -> tế bào ưa base -> tủy bào tạo hạt ưa base -> BC ưa base"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào gốc đa năng -> tế bào gốc dòng lympho T -> nguyên bào lympho T -> tiền bào lympho T -> tủy bào tạo hát lympho T -> Lympho bào T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào gốc đa năng -> tế bào gốc dòng tủy -> tế bào nguyên thủy -> tiền đại bào -> đại bào -> mono bào."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "1. TB Mast\n2. BC ái kiềm\n3. BC ái toan\n4. BC đa nhân trung tính\n5. TB NK\n6. TB nhánh\n7. Thực bào\n8. TB lympho B\n9. TB lympho T\n10. Tương bào\n11. Bổ thể\nSố thành phần tham gia đáp ứng miễn dịch bẩm sinh:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "8"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "9"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Các ý đúng: 1, 2, 3, 4, 5, 6, 7, 11",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Cho các phát biểu sau:\n1. Có 2 loại đáp ứng miễn dịch thích nghi là miễn dịch thể dịch và miễn dịch tế bào\n2. Lympho bào T đáp ứng miễn dịch thể dịch\n3. Chức năng của miễn dịch thể dịch là ngăn chặn loại bỏ các VSV đã được thực bào\n4. Lympho bào T gây độc giết các tế bào bị nhiễm và loại bỏ các nguồn lây nhiễm tiềm tàng\n5. Đại thực bào là tế bào trình diện kháng nguyên\n6. Tế bào T trưởng thành trong tuyến ức, tế bào T trưởng thành trong lách\nSố phát biểu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "5"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Mục Đáp án trang 3 ghi: 5B (1, 4, 5). Trên trang 1 khoanh đỏ A (2).",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: hình trang 1 khoanh A nhưng mục Đáp án trang 3 ghi B (1, 4, 5)"
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Cho các phát biểu sau:\n1. Lympho bào B, T đều trải qua giai đoạn biệt hóa không phụ thuộc vào kháng nguyên lạ và giai đoạn biệt hóa phụ thuộc vào KN lạ\n2. Chuột vô khuẩn có cơ quan lympho trung ương không bình thường.\n3. TB Lympho T nhớ không có chức năng hành sự\n4. TB Lympho B chưa tiếp xúc với Kháng nguyên có IgA, IgG, Ig E trên bề mặt\n5. TB Lympho T có các dấu ấn CD 4 hay CD8\n6. Tế bào B có phân tử HLA lớp II trên bề mặt tế bào\nSố phát biểu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "5"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Mục Đáp án trang 3 ghi: 6C (1, 3, 5, 6). Trên trang 2 khoanh đỏ B (3).",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: hình trang 2 khoanh B nhưng mục Đáp án trang 3 ghi C (1, 3, 5, 6)"
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Phức hợp MHC ở người nằm trên NST số mấy:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "6"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "11"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "17"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "22"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "tế bào nào không phải là tế bào trình diện kháng nguyên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TB Langerhand"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tb thần kinh nhỏ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TB lympho B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TB Lympho T"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tb bạch tuộc"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Các nang lympho của tiểu thể lách:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thuộc vùng tủy đỏ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tập trung lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tập trung lympho T"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Mục Đáp án trang 3 ghi: 9B. Trên trang 2 khoanh đỏ A.",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: hình trang 2 khoanh A nhưng mục Đáp án trang 3 ghi B"
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tuyến ức được chia thành 3 thùy"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Khối lượng tuyệt đối của tuyến ức vào tuổi dậy thì"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tuyến ức bao gồm lympho B, và T nhưng lympho T chiếm tỷ lệ cao nhất."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sự trưởng thành của lympho bào T chỉ xảy ra trong bào thai."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Cho các ý sau :\n1. Tuyến Thymus được chia thành phần vỏ và phần tủy\n2. Các tế bào T được biệt hóa, giáo dục khi di chuyển từ vùng vỏ vào vùng tủy\n3. Tiểu thể Hassal chỉ có ở vùng tủy\n4. Tại vùng tủy có hàng rào máu tuyến ức\n5. Vùng tủy tập trung nhiều đại thực bào\nSố phát biểu đúng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "5"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "trong hạch bạch huyết, lympho bào T tập trung chủ yếu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vùng vỏ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vùng cận vỏ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vùng tủy"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Xoang TM"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Các tế bào trình diện kháng nguyên thuộc nhóm đơn nhân thực bào quá trình trình diện bao gồm bao nhiêu bước:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "6"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "8"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Tế bào sản xuất kháng thể là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "tương bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "lympho bào T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "tế bào plasma (tương bào, plasmocyte)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "đại thực bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "tế bào mast (dưỡng bào, mastocyte)"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Phát biểu sau đúng hay sai:\nTế bào NK là một loại lympho bào, nhưng tham gia miễn dịch theo cách không đặc hiệu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Các loại tế bào trình diện kháng nguyên thuộc loại các tế bào miễn dịch không đặc hiệu, xong lại có vai trò quan trọng trong trình diện kháng nguyên mở đầu cho đáp ứng miễn dịch đặc hiệu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Mục Đáp án trang 3 ghi: 16B. Trên trang 3 khoanh đỏ A.",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: hình trang 3 khoanh A nhưng mục Đáp án trang 3 ghi B"
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "tế bào nào sau đây có khả năng thực bào",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TB Mast"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "BC Ái toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "BC đa nhân trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TB plasma"
+        }
+      ],
+      "dapAnDung": [
+        "B",
+        "C"
+      ],
+      "giaiThich": "Mục Đáp án trang 3 ghi: 17C,B (nhiều đáp án)",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Giảm phản ứng viêm là chức năng của:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "BC ái kiềm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "BC ái toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "BC đa nhân trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mono bào"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Mục Đáp án trang 3 ghi: 18B. Trên trang 3 tô vàng C và khoanh đỏ D.",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: tô vàng C, khoanh đỏ D, mục Đáp án trang 3 ghi B"
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Cho các phát biểu sau về quá trình chọn lọc tế bào T tại Thymus\n1. Chọn lọc dương tính tại vùng vỏ\n2. Chọn lọc âm tính tại vùng tủy\n3. Bước 1 chọn lọc những kháng nguyên có khả năng nhận diện được những mô phù hợp với bản thân\n4. Tế bào T sau khi được chọn lọc không còn khả năng nhận diện những mô phù hợp với bản thân.\nSố phát biểu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Các ý đúng: 1, 2",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Không phải dấu ấn của tế bài T là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thủ thể Fc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Globin miễn dịch bề mặt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thụ thể Epstein-virus"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhóm phân tử phù hợp mô lớp II"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Các phân tử CD2, CD4, CD8."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "Mục Đáp án trang 3 ghi: 20E (câu này hỏi tế bào B). Trên trang 3 khoanh đỏ C.",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Mâu thuẫn trong đề gốc: hình trang 3 khoanh C nhưng mục Đáp án trang 3 ghi E (câu này hỏi tế bào B)"
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Quá trình trưởng thành tế bào ở giai đoạn không phụ thuộc KN lạ của lympho B không xuất hiện yếu tố nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các nhóm gen V, D, J"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MHC lớp 2"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Fc"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Bạch cầu đa nhân trung tính có các đặc điểm sau, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có chứa các hạt ưa azur quan trọng trong tiêu hủy vi khuẩn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phức hợp miễn dịch gắn vào thụ thể Fc gamma sẽ xảy ra hiện tượng thoát hạt, giải phóng chất độc tế bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đóng vai trò thực bào chính trong đáp ứng miễn dịch đặc hiệu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tạo ra các gốc hóa học có tính diệt khuẩn"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bào tương chứa nhiều hạt"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Tế bào không có chức năng trình diện kháng nguyên cho tế bào lympho T là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào bạch tuộc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào Langerhan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào Kuffer"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào bụi"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tế bào NK"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Tế bào nào có khả năng tiêu diệt tế bào đích bằng cơ chế gây độc tế bào phụ thuộc kháng thể ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "T CD8+"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "NK"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "T CD4+"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B và A đúng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Các phân tử HLA lớp 1 có trên các tế bào trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tương bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Có trên tất cả các tế bào trên"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Không bào không có nhân",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Dấu hiệu để nhận diện tế bào Lympho B là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "S.Ig"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "EBV – R"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "FcR"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD20"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "CD3"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Dấu ấn để nhận diện tế bào Lympho T là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "S.Ig"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "EBV – R"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "FcR"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD20"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "CD3"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Một bệnh nhân được xác định bị ung thư do tăng sinh tế bào B, nguyên nhân nào sau đây là thích hợp nhất:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhiễm HIV"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Rối loạn trong sản xuất kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhiễm EBV"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chuyển sản biểu mô tuyến ức"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Không có ý nào hợp lý"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Nhiễm EBV làm tb B trở nên bất tử → ung thư do tăng sinh",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Chọn câu đúng về quá trình trưởng thành tế bào T ở tuyến ức:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lần lượt trải qua các lớp tế bào theo thứ tự : tế bào nurse, tế bào xòe ngón tay, tế bào bạch tuột"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Trải qua lần lượt 2 quá trình chọn lọc âm tính và dương tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sau khi chọn lọc, các tế bào T còn lại không còn khả năng nhận diện phân tử phù hợp mô của bản thân."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hơn phân nửa tế bào T chết trong quá trình chọn lọc"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Câu A: tế bào nurse → tb bạch tuột → tb xòe ngón tay\nCâu B: dương tính → âm tính",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Quá trình biệt hóa thành 2 dòng T CD4 và T CD8 diễn ra ở đâu ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vùng vỏ tuyến ức"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vùng cận vỏ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vùng tủy"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ngoại vi"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Phân tử truyền tin trong tế bào B và T là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD2 và IgD"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD3 và IgD"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Igαβ và CD3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Igαβ và CD2"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Tế bào đóng vai trò trong biệt hóa tế bào TH thành TH2",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Basinophils"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào Mast"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TB đa nhân trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho B E. NK"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Tế bào nào có thể được gọi là tế bào giao diện giữa đáp ứng miễn dịch không đặc hiệu và miễn dịch đặc hiệu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tương bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tế bào NK"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Vùng phụ thuộc tuyến ức của hạch bạch huyết là ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Dây tủy"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Trung tâm mầm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vỏ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cận vỏ"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Vùng vỏ hạch bạch huyết chứa các thành phần sau, trừ một",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào lưới"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nang bạch huyết"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Đại thực bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Chọn câu đúng về tuyến thymus",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Quá trình biệt hóa tế bào lympho diễn ra không sự tham gia của kháng nguyên lạ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Được hình thành vào khoảng tháng thứ 2 của thai kì"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nếu cắt tuyến thymus lúc trước thành sẽ ít ảnh hưởng hơn khi cắt vào lúc sơ sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không câu nào đúng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Câu nào cũng đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Thành phần nào sau đây là cần thiết nhất của các tế bào trong đáp ứng miễn dịch dịch thể thì 2",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CRP"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Fc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "FcR"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "EBV – R"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "CD28"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Tế bào Lympho T có đặc điểm nào sau đây, ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TH2CD4 góp phần giúp đáp ứng miễn dịch dịch thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Được biệt hóa ở tuyến ức"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có CD21"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Biệt hóa mạnh ở giai đoạn bào thai"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Có Ti"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Tế bào lympho B người có đặc điểm nào sau đây?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Được hình thành ở túi Fabricius"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giai đoạn biệt hóa ở hạch rất quan trọng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sản xuất tương bào có vai trò chính trong miễn dịch tế bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có thụ thể của Fc trên bề mặt"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Tế bào không thuộc nhóm trình diện kháng nguyên là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào bạch tuột"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào xòe ngón tay"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào kuffer"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tế bào T"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "TB nào trưởng thành ở tuyến ức và tham gia vào miễn dịch TB ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho TH"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho TC"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B,C đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "TB lympho nào sau đây thực hiện chức năng giết các TB bị nhiễm virus ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho TH"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho TC"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả 3 ý trên"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "TB nào sau đây không thuộc nhóm TB trình diện kháng nguyên ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu trung tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TB nhánh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TB tua gai ở nang"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Ig màng của TB lympho B khi chưa tiếp xúc với kháng nguyên ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgM, IgD"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgG, IgA"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgG, IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgG, IgA, IgE"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Ig màng của TB lympho B hành sự thường gặp?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgM, IgA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgG, IgE"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgM, IgD"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgE, IgA, IgG"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Ở người và ở chuột , MHC nằm trên NST lần lượt là ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "17 – 6"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "6 – 17"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "15 – 6"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "15 – 17"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "Ở Class I MHC của vùng HLA ở người gồm các gen ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "B,C,D"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DP,DQ,DR"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "A,B,C"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "K,D,L"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "A B C E F G",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Vùng tủy tuyến ức có các tiểu thể đặc trưng ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hassall"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Meissner"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Pacini"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ruffini"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "TB lympho CD4+ có khả năng nhận ra MHC lớp ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "17"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "TB lympho CD8+ có khả năng nhận ra MHC lớp ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "17"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Vùng vỏ và cận vỏ của hạch lympho lần lượt chủ yếu chứa các Tb lympho loại ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "B,T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "T,B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "T,T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A,B đều đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Hội chứng Digeorge có đặc điểm?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Không có cả Lympho T và Lympho B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không có miễn dịch dịch thể nhưng có miễn dịch tế bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không có miễn dịch tế bào nhưng có miễn dịch dịch thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả 3 đều sai"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Dấu ấn bề mặt thường dùng để nhận diện TB NK ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD16"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD26"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD56"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A,C đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "TB nào sau đây không thuộc nhóm Tb hành sự ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu đa nhân trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho T"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Tb tua gai ở nang có chức năng ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thải trừ kháng nguyên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Khởi phát đáp ứng miễn dịch TB T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trình diện kháng nguyên cho lympho B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giết TB bị nhiễm"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Chức năng nào sau đây không phải của TB TH?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Gây viêm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt hóa đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hoạt hóa TB lympho T và B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giết TB bị nhiễm"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Class II MHC của vùng HLA người gồm ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "DP,DQ,DR,DE"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DM,DP,DR,DE"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "DE,DA,DB,DC"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "DP,DQ,DM,DR"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Trong quá trình chọn lọc âm tính, những TB lympho nào được giữ lại ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có ái lực mạnh với kháng nguyên bản thân"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phản ứng với kháng nguyên bản thân yếu hay không có"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có kích thước lớn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cả 3 đều đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Chức năng chính của TB NK ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tiêu diệt TB theo cơ chế gây độc phụ thuộc kháng thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tiết phản vệ tố"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhận diện và tiêu hủy 1 số TB nhiễm siêu vi và Tb ung thư không đặc hiệu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thúc đẩy thực bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Tuyến ức trở thành màu vàng và thoái hóa sinh lý khi?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Còn ở giai đoạn trẻ sơ sinh"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "U tuyến ức"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gãy xương ức và chấn thương nặng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ở người trưởng thành"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

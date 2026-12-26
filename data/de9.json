@@ -1,0 +1,817 @@
+{
+  "id": "de9",
+  "nhan": "Đề 9",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 10: Dung nạp miễn dịch và bệnh lý tự miễn",
+  "nguonFile": "Bài-10.pdf",
+  "soCauGoc": 30,
+  "soCauDaChuyen": 30,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Tiêm SAT dự phòng bệnh uốn ván là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đưa kháng nguyên uốn ván vào cơ thể để gây miễn dịch chống uốn ván"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đưa kháng nguyên uốn ván cùng với kháng thể chống uốn ván vào cơ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đưa kháng thể chống uốn ván vào cơ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đưa giải độc tố uốn ván vào cơ thể nhằm tạo đáp ứng miễn dịch chủ động chống uốn ván"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Cả 4 lựa chọn trên đều sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Dung nạp miễn dịch được hiểu là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hoạt hóa lympho B nhưng không hoạt hóa lympho T khi hệ thống miễn dịch nhận diện kháng nguyên lạ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hệ thống miễn dịch không tạo ra đáp ứng miễn dịch với kháng nguyên dù đã tiếp xúc trước đó"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tạo ra các lympho B và lympho T trí nhớ đối với một kháng nguyên"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tiêm phòng vắc xin để ngăn ngừa nhiễm trùng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Sự thất bại trong dung nạp miễn dịch với kháng nguyên bản thân là nguyên nhân gây ra:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thải ghép"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh tự miễn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dị ứng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm miễn dịch"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Trong quá trình dung nạp tế bào lympho T ở ngoại biên, các trường hợp sau đây có thể xảy ra với lympho T nhận diện được kháng nguyên bản thân, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho T bị bất hoạt, không còn chức năng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho T bị ức chế hoạt hóa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho T chết theo chương trình"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho T được hoạt hóa và nhân lên nhanh về số lượng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Chọn câu trả lời đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "90% bệnh nhân viêm dính đốt sống có biểu hiện HLA B27"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "HLA B27 là nguyên nhân chính gây ra bệnh viêm dính đốt sống"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh viêm dính đốt sống phổ biến hơn ở nữ giới độ tuổi 20-40"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả các câu trên đều đúng"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Bệnh tự miễn xảy ra khi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hệ thống miễn dịch dung nạp đối với kháng nguyên bản thân"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hệ thống miễn dịch dung nạp đối với kháng nguyên lạ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hệ thống miễn dịch tạo đáp ứng miễn dịch chống lại kháng nguyên bản thân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hệ thống miễn dịch tạo đáp ứng miễn dịch chống lại kháng nguyên lạ"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Chọn đáp án sai: Trong quá trình dung nạp trung ương, các trường hợp có thể xảy ra với các lympho T có khả năng nhận diện kháng nguyên bản thân là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chết theo chương trình"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thay đổi thụ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phát triển thành Treg"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trưởng thành và tiếp tục trải qua quá trình dung nạp ở cơ quan lympho ngoại biên"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Cho phát biểu sau: (1) Khi hệ miễn dịch phát triển và biệt hóa (giai đoạn bào thai hoặc sơ sinh), nếu kháng nguyên nào có mặt thì sẽ được dung nạp, không bao giờ bị hệ miễn dịch chống lại nữa. (2) Trong giai đoạn này, nếu đưa vào cơ thể một kháng nguyên ngoại lai, nó cũng sẽ được coi như kháng nguyên của bản thân.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "(1) đúng, (2) đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "(1) đúng, (2) sai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "(1) sai, (2) đúng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "(1) sai, (2) sai"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Giải thích nào sau đây hợp lý nhất cho trường hợp xuất hiện những tổn thương cơ tim do bệnh lý tự miễn trong nhiều trường hợp nhiễm liên cầu khuẩn ở trẻ em và người lớn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Liên cầu khuẩn có khả năng kích hoạt các lympho T có khả năng nhận diện kháng nguyên cơ tim nhưng đã bị bất hoạt"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Độc tố của liên cầu khẩu làm chết hàng loạt các tế bào cơ tim"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng nguyên liên cầu khuẩn có nhiều nét tương đồng với kháng nguyên cơ tim"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không câu nào đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Các tác nhân có thể gây ra bệnh tự miễn là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Virus, vi khuẩn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tia xạ, tia tử ngoại"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hormone"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thuốc"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Các bệnh sau đây là bệnh tự miễn hệ thống, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lupus ban đỏ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Viêm khớp dạng thấp"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm teo dạ dày kèm thiếu máu ác tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Xơ cứng bì hệ thống"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Hội chứng Gougerot-Sjogren"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Loại đột biến nào sau đây trên gen FOXP3 là nguyên nhân gây ra bệnh tự miễn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lặp đoạn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đảo đoạn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Mất đoạn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thêm/bớt nucleotide"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Chưa rõ nguyên nhân"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Đột biến trên gen FOXP3 gây ra bệnh tự miễn theo cơ chế:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Làm hoạt hóa lympho T có khả năng nhận diện kháng nguyên bản thân đã bị bất hoạt"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Làm dư thừa Treg"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Làm thiếu hụt Treg"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Làm hoạt hóa lympho B có khả năng nhận diện kháng nguyên bản thân đã bị bất hoạt"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Làm mất dung nạp của hệ thống miễn dịch đối với kháng nguyên bản thân"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Tế bào T nhận diện kháng nguyên bản thân mà không có yếu tố đồng kích thích sẽ chết theo chương trình vì nguyên nhân nào sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu ái toan phóng thích chất trung gian cảm ứng gây apoptosis"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Protein apoptosis phóng thích từ ty lạp thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Do không còn chức năng gì đối với hệ thống miễn dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không rõ nguyên nhân"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Sự khác biệt trong dung nạp trung ương của lympho B so với lympho T là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B nhận diện kháng nguyên bản thân có thể bị chết theo chương trình"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B nhận diện kháng nguyên bản thân có thể bị bất hoạt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho B nhận diện kháng nguyên bản thân có thể sắp xếp lại thụ thể, trở nên đáp ứng với tế bào lạ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không có gì khác biệt giữa lympho B và lympho T"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Câu nào sau đây là sai khi nói về kháng nguyên và dung nạp miễn dịch (DNMD)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Một KN chưa chắc đã tạo ra được một đáp ứng miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DNMD chỉ xảy ra với KN bản thân, KN bào thai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có thể được ứng dụng để phòng ngừa việc thải loại mảnh ghép"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho nào biểu hiện receptor phản ứng với KN bản thân sẽ bị bất hoạt, dẫn đến hiện tượng DNMD"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Điều nào sau đây là sai khi nói về dung nạp miễn dịch trung ương ở tb T",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "TB T nhận diện KN bản thân Apoptosis"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "TB T không nhận diện KN bản thân phát triển thành lympho T trưởng thành"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "TB T nhận diện KN bản thân Receptor editing"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "TB T nhận diện KN bản thân phát triển thành T điều hòa"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Đột biến gen nào sau đây có thể góp phần gây ra bệnh tự miễn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "COX"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "SCARB-2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "SREBF-1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "FOXP3"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Điều nào sau đây là sai khi nói về lympho T",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "APC trình diện KN bản thân cho lympho T T bị bất hoạt không đáp ứng về chức năng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "APC trình diện KN bản thân cho lympho T Apoptosis"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "APC trình diện KN lạ cho lympho T + tính hiệu đồng kích thích hoạt hóa T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "APC trình diện KN lạ cho lympho T + gắn kết với thụ thể CTLA-4 Tạo tế bào T thừa hành và trí nhớ"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Câu nào sau đây không đúng",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Số lượng VK thường trú gấp 10 lần số tế bào của cơ thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "VK thường trú không bị tác động của hệ miễn dịch vì VK không tiếp xúc trực tiếp mà sống trên hàng rào niêm mạc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "APC trình diện KN bản thân cho lympho T lympho T biểu hiện đồng thời phối tử của thụ thể chết và thụ thể chết"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "APC trình diện KN bản thân cho lympho T lympho T giải phóng men catalase trong ty lạp thể chết theo chương trình"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Dung nạp trung ương của tế bào lympho B chưa trưởng thành, NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B tiếp xúc với KN bản thân tăng biểu hiện thụ thể chết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B tiếp xúc với KN bản thân sắp xếp thụ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho B tiếp xúc với KN bản thân Apoptosis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho B tiếp xúc với KN bản thân giảm biểu hiện thụ thể truyền tín hiệu"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Các phát biểu sau là đúng về bệnh tự miễn, NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Yếu tố khởi phát có thể là do nhiệm VSV, VK, virus,…"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đột biến gen FOXP3 liên quan nhiều nhất đến cơ chế gây bệnh lý tự miễn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "VK có thể kích thích các APC trình diện KN bản thân tạo ra yếu tố đồng kích thích hoạt hóa lympho T phản ứng KN bản thân"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhiễm VK Streptococcus pyogenes có thể hình thành bệnh tự miễn ở người"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Ý nào sau đây không đúng khi nói về DMND",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1 KN vừa có thể gây ra đáp ứng miễn dịch vừa có thể gây ra dung nạp miễn dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DNMD có thể dùng để ngăn ngừa và phòng chống một số phản ứng miễn dịch không mong muốn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đối với cùng 1 KN, sự tạo ĐƯMD hay DNMD là giống nhau ở các cá thể trong cùng 1 loài"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "DNMD có giá trị trong liệu pháp gen giúp ngăn ngừa ĐƯMD với các sản phẩm của gen"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Các câu sau đúng về bệnh lý tự miễn, NGOẠI TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Yếu tố quan trọng nhất gây nên bệnh tự miễn là do tính đa hình của gen HLA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh tự miễn có thể xảy ra ở mỗi cơ quan trong cơ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng thể kháng hồng cầu già là một trong những nguyên nhân gây nên bệnh lý tự miễn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh tự miễn được đặc trưng bởi cơ chế sản xuất kháng thể hoặc một dòng lympho T tự phản ứng để chống lại một hay nhiều tổ chức của chính cơ thể"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Bệnh nào sau đây là bệnh tự miễn đặc hiệu cơ quan",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm đa cơ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lupus dạng đĩa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Viêm khớp dạng thấp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hội chứng Goodpasture"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Bệnh nào sau đây là bệnh tự miễn không đặc hiệu cơ quan",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xơ cứng bì"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh Addison"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhược cơ năng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm bạch cầu vô căn"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Chọn câu đúng khi nói về các bệnh tự miễn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh viêm khớp dạng thấp thường xảy ra ở nam giới nhiều hơn nữ giới"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể anti-DNA trong bệnh lupus ban đỏ hệ thống gây giảm tiểu cầu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trong bệnh viêm đa cơ, nhóm cơ vùng chậu thường tổn thương sớm nhất"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh lupus ban đỏ xảy ra chủ yếu ở trẻ em từ 5 – 15 tuổi"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đáp án cuối trang 4 để trống cho câu 12 (ghi: 10C 11D 12 13B 14C 15B)"
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Kháng thể kháng nhân nào sau đây có số lượng nhiều nhất trong bệnh lupus ban đỏ hệ thống",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Anti-Smith"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Anti-dsDNA"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Anti-Ro/SSA"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Anti-La/SSB"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Kháng thể nào sau đây có thể gây tự miễn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "KT chống cytocrom C"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "KT chống hồng cầu già"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "KT chống transferin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Phát biểu nào sau đây là sai khi nói về bệnh tự miễn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh tự miễn là bệnh có thể di truyền được"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Khi có thai thường làm bệnh lupus tiến triển chậm lại, còn bệnh viêm khớp dạng thấp tiến triển nặng hơn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phụ nữ thường mắc bệnh tự miễn gấp 2-10 lần nam giới (tùy bệnh)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bệnh tự miễn xảy ra do IgE thường hiếm gặp, chủ yếu là IgM và IgG"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

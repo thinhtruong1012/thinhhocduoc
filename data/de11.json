@@ -1,0 +1,1580 @@
+{
+  "id": "de11",
+  "nhan": "Đề 11",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 12: Suy giảm miễn dịch",
+  "nguonFile": "Bài-12.pdf",
+  "soCauGoc": 60,
+  "soCauDaChuyen": 60,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Nguyên nhân suy giảm miễn dịch mắc phải nào đúng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhiễm khuẩn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sau điều trị bệnh lý"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ung thư"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy dinh dưỡng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Do gen"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Trong quá trình biệt hóa từ CTP để trở thành ProT và ProB đều cần các enzyme nào ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "ADA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "JAK3&TAP"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "PNP&RAG"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "ADA &PNP"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Đa số SGMDBS xuất hiện vào thời gian?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mang thai"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ngay sau sinh"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dậy thì"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Sau khi lượng immunoglobulin G của mẹ đã hết dần"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Trường hợp nào sau đây có thể gây nên SGMD hoàn toàn khi thiếu hụt phối hợp cả tb T và B? Ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Không có CLP và dòng bạch càu hạt + dòng bạch cầu đơn nhân"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không có ADA"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không có PNP"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không có cả RAG-1 và 2"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "HC Di George thường xuất hiện khi?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy giảm only T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm only B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy giảm only C :3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm both T & B"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Bệnh nhi 1 tháng tuổi đến khám vì tiêu chảy kéo dài. Khám bệnh phát hiện dấu hiệu và triệu chứng viêm phổi do Pneumocystis carinii và nhiễm nấm miệng do Canditdis albicans. Nguyên nhân có thẻ do là?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm số lượng B trầm trọng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh lý của các gen HLA liên quan đến NST giới tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy giảm chuyển lớp kháng thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm chức năng lymphoT"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Bệnh nhi 3 tuổi có khiếm khuyết gen gây thiểu yếu tố tải nạp tín hiệu từ PreB cell receptor và B cell receptor liên kết nst X gây kém hay không trưởng thành TB B. Chẩn đoán bênh nhi bị rối loạn cơ chế nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hình thành phức hợp C5b6789"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đáp ứng quá mẫn muộn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Di chuyển các TB tiền thân dòng lympho đến tuyến ức"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thải từ VK qua trung gian Ig"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Thiếu yếu tố nào gây nên suy giảm hệ thống bổ thể làm suy giảm hoạt hóa bổ thể theo con đường lactine?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu C1q"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu MBL"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu Properdin, yếu tố D&B"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Bệnh nhân nam 24t đến khám vì sốt, ho, đổ mồ hôi ban đêm. Khám bệnh phát hiện sốt, nhịp thở tăng. Bệnh nhân có nhiễm nấm ở miệng và giảm phế âm vùng giữa phổi phải. Kết quả xnghiem số lượng CD40 đc 60/ml. Chẩn đoán?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm phổi do bệnh tự miễn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Viêm phổi pneumococci"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "HIV/AIDS với nhiễm Mycobacterium tuberculosis"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhiễm Phế cầu khuẩn"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Thiếu thành phần bổ thể nào sau đây nghiêm trọng nhất",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "C2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C4"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Bệnh Bruton gây bởi?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thuộc nhóm SGMD rối loạn chuyển lớp kháng thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "SGMD dòng lymphoB"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "SGMD hệ bổ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gây ra do thiếu AICD gây tăng sx quá mức IgM"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Cơ chế bệnh sinh chủ yếu của HIV là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm số lượng CD4+ Th"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm số lượng CD8+ Tc"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm số lượng và chức năng lymphoB"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm hệ bổ thể"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Cắt các mô lympho ngoại biên gây nên suy giảm chức năng nào chủ yếu?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm thực bào vi khuẩn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mắc HIV"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm nơi sinh BC"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Để phục hồi chức năng miễn dịch kéo dài cho người bệnh bị SGMD là khả thi nhất?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bổ sung thụ động các thành phần bị thiếu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ghép tủy xương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Công nghệ di truyền"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Hội chứng Chediak-Higashi do ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu hụt các hạt lysozyme"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mất C3R gây thiểu opsonin hóa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không đủ BC trung tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm sản xuất intergrins và selectins"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Người ta phân loại các trường hợp suy giảm tế bào thực bào thành ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm số lượng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm khả năng bám dính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm khả năng thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm khả năng diệt khuẩn"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Mất hoặc kém phản ứng quá mẫn muộn ở da với kháng nguyên tuberculin hay Candida xảy ra khi?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "SGMD lymphoB thứ phát"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "SGMD lymphoB nguyên phát"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "SGMD lymphoT thứ phát"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "SGMD lymphoT nguyên phát"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Một bệnh nhi 6 tháng tuổi khi được tiêm các vaccine Haemophilus influenzae. Một thời gian sau thì khi đến cấp cứu tại bệnh viện lại được chẩn đoán bị mắc viêm màng não mủ do H. Influenzae. Liệu có thể bệnh nhi bị ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy giảm miễn dịch bẩm sinh nguyên phát lymphoT"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm miễn dịch bẩm sinh nguyên phát lymphoB"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy giảm miễn dịch bẩm do thiếu hụt các thành phần bổ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm miễn dịch mất chức năng các tế bào Macrophage, Monocyte, Neutrophil, Eosinophil…"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Đáp ứng MDTN ban đầu chống lại HIV là sự nhân lên CD8+ chuyên biệt với HIV-peptides. Đáp ứng của các Tc kiểm soát tình trạng HIV ở gđ đầu nhưng về sau không hiệu quả vì",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Virus ức chế biểu lộ HLA-II của các TB nhiễm virus"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Xuất hiện Virus đột biến"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đồng thời cả 2 nguyên nhân trên"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Bổ sung thụ động điều trị suy giảm miễn dịch cần thiết được?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Dùng liên tục trong ngày"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dùng điều trị SGMD lâu dài"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phải được nhắc lại theo định kỳ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Phát biểu sai về hậu quả của suy giảm miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhiễm các vsv bất thường( nhiễm khuẩn cơ hội)"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nhiễm khuẩn mạn tính và thường được điều trị khỏi bằng phát đồ kháng sinh chuẩn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhạy cảm với một số virus sinh ung thư."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng tỉ lệ bệnh tự miễn ở bệnh nhân"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Bệnh nhân bị suy giảm miễn dịch, thường xuyên nhiễm vi khuẩn sinh mủ, đó là đặc trưng của suy giảm miễn dịch loại nào:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy giảm lympho B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm lympho T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy giảm bạch cầu hạt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm miễn dịch bẩm sinh"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Bất thường về xét nghiệm trong suy giảm lympho T, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vùng tế bào T ở cơ quan lympho giảm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm phản ứng quá mẫn muộn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giảm đáp ứng tăng sinh tế bào T với nội độc tố lipopolysaccharid của vi khuẩn gram âm."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng ái lực nhiễm vi rut và vi khuẩn nội bào."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Yếu tố cần cho quá trình biệt hóa từ tế bào gốc dòng lympho thành tế bào pro-T, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "JAK3"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "ANA"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "PNP"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "RAG1"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Thiếu chất nào thì pre-B không thể thành lympho B chưa trưởng thành:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD3"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "RAG2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "BTK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "γC"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Đâu không phải là biểu hiện của hội chứng Di George:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm sản tuyến ức"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm tuyến phó giáp"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Dị dạng tim mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hai mắt xa nhau, hở hàm ếch, tai ở vị trí thấp"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Các tế bào địch của virus HIV, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào Th"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào tua"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào Tc"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Quá trình biệt hóa từ Pro-T thành Pre-T cần ARTEMIS để:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tải nạp tín hiệu từ TCR"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tái tổ hợp gen tạo thụ thể kháng nguyên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kích hoạt quá trình tái tổ hợp VDJ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tải nạp tín hiệu từ các cytokin receptor"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Suy giảm miễn dịch phối hợp nặng thiếu hay không có T & B không được tạo ra bởi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thiếu RAG1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiếu RAG2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiếu enzime ADA"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thiếu CD45"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Thiểu năng trình diện kháng nguyên gây ra:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "SGMD loại suy giảm lympho B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "SGMD loại suy giảm lympho T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "SGMD phối hợp tế bào T và tế bào B"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm tế bào thực bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Có bao nhiêu loại suy giảm miễn dịch bẩm sinh:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "5"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "6"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Suy giảm dòng lypho T đơn thuần gây ra bệnh:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh Bruton"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bệnh u hạt mạn tính"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "H/c Chédiak Higashi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhiễm Candida ở da niêm mạn tính"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Đột biến ở đâu sẽ gây ra bệnh nhiễm Candida mạn tính:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mất vùng NST 22q11"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không biết"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Gen TCR"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đa dạng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Suy giảm dòng lympho B đơn thuần không gây ra:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Qúa mẫn muộn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bất thường trong sản xuất Ig"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bệnh Bruton"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bất thường trong việc phóng hạt của tế bào mast"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Trong h/c Di George, rối loại biệt hóa xảy ra ở giai đoạn:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tạo tế bào gốc dòng lympho"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không tạo được Pro-T"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không tạo được Pre-T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không tạo được TCR"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Giảm khả năng thưc bào gây ra bởi đột biến ở:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chuỗi β của β2 intergrins"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Gen tạo C3R"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MPO"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gen ELA2"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Giảm khả năng diệt khuẩn không gây ra",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh u hạt mạn tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thiểu năng Myeloperoxidase"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "H/c Chesdiak-Higashi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhiễm Candida ở da niêm nạn tính"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Có mấy loại suy giảm hệ thống bổ thể:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "5"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "6"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Cơ chế thoát khỏi đáp ứng miễn dịch của HIV, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ức chế biểu lộ MHC I ở tế bào nhiễm virus"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Virus thường xuyên đột biến ở vùng gp130"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thâm nhập vào đại thực bào và tế bào tua qua phức hợp KT-Fc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giao rắc virus đến các cơ quan khác nhờ Tc, đại thực và tế bào tua."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Số phát biểu đúng:\n-SGMDBS do khiếm khuyết gen.\n-SGMDMP do yếu tố môi trường.\n-HIV phá hủy TCD8+ dẫn đến AIDS\n-Tests Invitro đánh giá chức năng bạch cầu trung tính và bổ thể.",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Phát biểu nào sai về suy giảm miễn dịch bẩm sinh:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Do đột biến gene"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Di truyền từ bố mẹ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "lDo sống trong vùng nhiễm phóng xạ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Do những sai sót trong quá trình phát triển phôi thai"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "Nguyên nhân dẫn tới hội chứng DiGeorge:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đột biến gene trên NST 22"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đột biến chuyển đoạn giữa NST 9 và 22"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đột biến mất đoạn trên NST 9"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đột biến mất đoạn trên NST 22"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "Phát biểu nào sai khi nói về tác động của hội chứng DiGeore đối với hệ miễn dịch",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Gây suy giảm dòng lympho T đơn thuần, hoạt động của lympho B không bị ảnh hưởng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể tạo ra chủ yếu là IgM, IgD"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thiểu sản tuyến ức bẩm sinh làm số lượng lympho T được tạo ra rất ít"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm khả năng chống ung thư và các vi khuẩn nội bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Yếu tố nào sau đây có vai trò truyền tín hiệu từ TCR vào trong tế bào:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "RAG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "ARTEMIS"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "ZAP70"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "BTK"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Tiêu chí nào không dùng để chẩn đoán suy giảm lympho B nguyên phát",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm phản ứng quá mẫn muộn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm số lượng lympho B ngoại vi"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Immunoglobulin < 200mg/dL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giảm tạo kháng thể khi tiêm vaccin"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Suy giảm miễn dịch bẩm sinh không bao gồm loại nào sau đây: ????",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy giảm dòng lympho T đơn thuần"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm dòng bạch cầu hạt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy giảm hệ thống bổ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm phối hợp lympho B và T"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "Sự khiếm khuyết yếu tố nào sau đây sẽ tác động trực tiếp đến sự biểu lộ các globulin bề mặt của tế bào B:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "RAG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "JAK3"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "BTK"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "ADA"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Phát biểu nào sai khi nói về phương pháp ghép tủy xương:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tạo được miễn dịch kéo dài"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có nguy cơ tổn thương do tế bào miễn dịch của mảnh ghép có thể tấn công ký chủ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cung cấp các tế bào gốc đầu dòng của các dòng bạch cầu hạt, lympho…"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giúp khắc phụ được hậu quả của hội chứng DiGeore"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Vật chất di truyền của virus HIV là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "DNA sợi đôi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "DNA sợi đơn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "RNA sợi đôi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "RNA sợi đơn"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "Thụ thể đặc hiệu của virus HIV là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD8"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD28"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "HIV có thể thoát khỏi cơ chế dịch thể của hệ thống miễn dịch thích nghi là do:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho B không có kháng thể đặc hiệu với HIV"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể không thể tiếp cận được virus vì chúng ký sinh nội bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng nguyên gp120 dễ thay đổi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Virus ức chế sự hoạt hóa lympho B"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Tế bào nào giữ vai trò chính trong việc lan truyền virus HIV:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu hạt"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Bệnh bruton gây ra hậu quả nào sau đây",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm số lượng lympho T ngoại biên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không có hay có ít kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy giảm hệ thống bổ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm hệ thống thực bào"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Anh H sau khi thực hiện các xét nghiệm thì bác sĩ kết luận anh bị nhiễm trực khuẩn lao và đang trong giai đoạn bị bệnh. Tuy nhiên, trong các xét nghiệm của anh thì riêng phản ứng tuberculin lại âm tính. Nguyên nhân nào có thể dẫn đến hiện tượng trên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ thể anh H đã có kháng thể chống lao"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Anh H bị suy giảm lympho T nguyên phát"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Anh H trước đây có thể đã bị nhiễm vi khuẩn lao"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Anh H bị suy giảm lympho B nguyên phát làm giảm đáp ứng tạo khán thể chống lao"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A và C đúng"
+        },
+        {
+          "kyHieu": "F",
+          "noiDung": "B và D đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Tế bào nào có vai trò chủ đạo trong đáp ứng chống HIV:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu hạt"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Anh H biết mình bị nhiễm HIV và cái chết do HIV gây ra là không thể tránh khỏi. Các biện pháp dưới đây sẽ giúp anh H kéo dài sự sống của mình, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sự dụng thuốc kháng virus theo phác đồ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đảm bảo dinh dưỡng để tăng cường sức đề kháng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phòng tránh các tác nhân dễ gây nhiễm trùng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Dùng thuốc kháng sinh liều cao để chống vi khuẩn cơ hội"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Hội chứng Chédiak – Higashi gây ra:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Suy giảm dòng lympho B đơn thuần"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm dòng lympho T đơn thuần"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Suy giảm tế bào thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Suy giảm hệ thống bổ thể"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Anh H bị suy giảm miễn dịch bẩm sinh do có sự bất thường về gene. Phát biểu nào sau đây là sai khi nói về tình trạng của anh H:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Anh H dễ bị ung thư do virus gây ra"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Anh H phải tuân thủ nghiêm ngặt phác đồ kháng sinh chuẩn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Anh H phải chú ý giữ gìn vệ sinh để tránh nhiễm khuẩn cơ hội"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Anh H dễ bị nhiễm khuẩn mạn tính và khó điều trị dứt điểm"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Chức năng của gp41 trên màng bọc của virus HIV là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Gắn đặc hiệu vào CD4 của lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Yếu tố gây bệnh chính của HIV"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giúp HIV hòa màng với tế bào ký chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tránh tác động của CTLs"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Phát biểu sai về phương pháp bổ sung thụ động khi điều trị suy giảm miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mang lại hiệu quả nhất thời"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cần phải tiêm nhắc lại định kỳ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chỉ bổ sung các tế bào bị thiếu hụt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Có thể bổ sung các cytokine và các enzyme"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

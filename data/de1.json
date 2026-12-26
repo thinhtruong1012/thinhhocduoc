@@ -1,0 +1,1860 @@
+{
+  "id": "de1",
+  "nhan": "Đề 1",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 1: Miễn dịch đại cương",
+  "nguonFile": "Bài-1-1.pdf",
+  "soCauGoc": 70,
+  "soCauDaChuyen": 70,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Miễn dịch học là môn",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nghiên cứu về cơ chế đề kháng cả đặc hiệu lẫn không đặc hiệu của cơ thể trong việc chống lại sự xâm nhập của các vật lạ đặc biệt là vi sinh vật để có thể giữ được sự toàn vẹn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Nghiên cứu về cơ chế đề kháng chỉ đặc hiệu của cơ thể trong việc chống lại sự xâm nhập của các vật lạ đặc biệt là vi sinh vật để có thể giữ được sự toàn vẹn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nghiên cứu về cơ chế đề kháng chỉ không đặc hiệu của cơ thể trong việc chống lại sự xâm nhập của các vật lạ đặc biệt là vi sinh vật để có thể giữ được sự toàn vẹn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nghiên cứu về cơ chế đề kháng mà không có cả đặc hiệu lẫn không đặc hiệu của cơ thể trong việc chống lại sự xâm nhập của các vật lạ đặc biệt là vi sinh vật để có thể giữ được sự toàn vẹn"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Miễn dịch trong y học được chia làm",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch đặc hiệu và miễn dịch không đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch đặc hiệu và miễn dịch cơ sở"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch cơ sở và miễn dịch học lâm sàng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch cơ sở và miễn dịch không đặc hiệu"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Miễn dịch không đặc hiệu và miễn dịch học lâm sàng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Phần học bao gồm các chương như miễn dịch bệnh lý, tình trạng quá mẫn, miễn dịch chống vi sinh vật và ký sinh trùng thuộc về",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch không đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch học cơ sở"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch học lâm sàng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Phần học này nhằm cung cấp các khái niệm cơ bản về thành phần và quy luật hoạt động tổng quát của hệ thống miễn dịch là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch không đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch học cơ sở"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch học lâm sàng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Miễn dịch tự nhiên hay miễn dịch bẩm sinh còn gọi là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch không đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch học cơ sở"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch học lâm sàng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Miễn dịch thu được hay miễn dịch thích nghi còn gọi là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch không đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch học cơ sở"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch học lâm sàng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Các cơ chế tổng quát không chuyên biệt của miễn dịch bẩm sinh lần lượt là TRỪ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ chế cơ học"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cơ chế ghi nhớ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cơ chế hóa học"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cơ chế sinh học"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Trong các dịch tiêt tự nhiên có chứa các hóa chất có tác dụng diệt khuẩn không chuyên biệt. Các acid béo trong tuyến bã có khả năng diệt khuẩn. Độ toan cao trong dịch vị có khả năng loại bỏ hầu hết các loại vi khuẩn trong điều kiện bình thường. Đó là cơ chế nào",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ chế cơ học"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cơ chế ghi nhớ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cơ chế hóa học"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cơ chế sinh học"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Da còn nguyên vẹn là một hàng rào tốt đối với các vi sinh vật. Các tế bào bờ bàn chải ở khí đạo luôn quet sạch và tống ra ngoài các vi khuẩn bụi bặm là của",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ chế cơ học"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cơ chế ghi nhớ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cơ chế hóa học"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cơ chế sinh học"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "Trên da trong đường tiêu hóa thường có mặt các vi khuẩn hội sinh không gây bệnh là nội dung của cơ chế",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cơ chế cơ học"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cơ chế ghi nhớ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cơ chế hóa học"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cơ chế sinh học"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Thành phần thể dịch nào sau đây không phải của miễn dịch không đặc hiệu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lysozym"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CRP"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Interferon"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bổ thể"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Là một protein của pha cấp có trong huyết thanh và được sản xuất tại gan. Có thể dùng để định lượng nhằm xác định tình trạng viêm",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lysozym"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CRP"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Interferon"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bổ thể"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Có trong nước mắt, nước mũi, nước bọt và ở ngoài da. Có tác dụng ly giải trực tiếp vi khuẩn gram dương còn đối với vi khuẩn gram âm thì không bị ly giải trực tiếp đó là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lysozym"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CRP"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Interferon"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bổ thể"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Có vai trò cản trở sự xâm nhập của siêu vi, kiềm hãm khối u, tăng hoạt các đơn nhân thực bào, các tế bào NK và làm tăng biểu lộ kháng nguyên phù hợp mô đó là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lysozym"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CRP"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Interferon"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Bổ thể"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Bổ thể có những hoạt tính sinh học sau đây",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng tuần hoàn tại chỗ và tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Opsonin hóa ( C3b)"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chiêu mộ bạch cầu(C5b) → chỗ này là C5a"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Làm thủng màng tế bào, màng vi khuẩn dẫn đến ly giải"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Các tế bào thuộc Miễn dịch không đặc hiệu lần lượt là , trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu đa nhân trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu ưa toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu ưa kiềm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Mono bào"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Tế bào có khả năng tiêu diệt một số tế bào ác tính tế bào nhiễm siêu vi mà không cần mẫn cảm trước đó là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu đa nhân trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu ưa toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu ưa kiềm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào NK"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Mono bào"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Tế bào tham gia chủ động vào đáp ứng miễn dịch cả đặc hiệu lẫn không đặc hiệu bằng việc sản xuất ra nhiều loại cytokin. Đặc biệt là chúng có vai trò trình diện kháng nguyên cho các tế bào T mở đầu của một đáp ứng miễn dịch đặc hiệu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu đa nhân trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu ưa toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu ưa kiềm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Mono bào"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Tế bào có vai trò trong việc đề khags với các ký sinh trùng và dị ứng tại chỗ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bạch cầu đa nhân trung tính"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bạch cầu ưa toan"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bạch cầu ưa kiềm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Mono bào"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Miễn dịch đặc hiệu có bao nhiêu thuộc tính (thật ra là phải hỏi thuộc tính cơ bản)",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "5"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 1 - Câu 21",
+      "noiDung": "Thuộc tình nào sau đây không phải của miễn dịch đặc hiệu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tính phân biệt cấu trúc bản thân và cấu trúc ngoại lại"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tính đặc hiệu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tính cơ học MD bẩm sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tính trí nhớ miễn dịch"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Tính đa dạng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 1 - Câu 22",
+      "noiDung": "Yếu tố dịch thể của miễn dịch đặc hiệu đó chính là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Interferon"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bổ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "Lysozym"
+        },
+        {
+          "kyHieu": "F",
+          "noiDung": "CRP"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 1 - Câu 23",
+      "noiDung": "Tiêm chủng dựa trên 2 đặc điểm cơ bản của đáp ứng miễn dịch thu được đó chính là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tính đặc hiệu và tính phân biệt"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tính đặc hiệu và trí nhớ miễn dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tính đa dạng và trí nhớ miễn dịch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tính phân biệt và trí nhớ miễn dịch"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "SGK trang 9",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 1 - Câu 24",
+      "noiDung": "Miễn dịch bệnh lý có các nhóm chính sau đây",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh tự miễn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm nhiễm dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá mẫn cảm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 1 - Câu 25",
+      "noiDung": "Xảy ra khi đáp ứng miễn dịch không đạt được mức cần thiết phải có",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh tự miễn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm nhiễm dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá mẫn cảm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 1 - Câu 26",
+      "noiDung": "Do phản ứng miễn dịch không thích hợp với kháng nguyên của bản thân",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh tự miễn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm nhiễm dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá mẫn cảm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 1 - Câu 27",
+      "noiDung": "Xảy ra khi đáp ứng miễn dịch xảy ra quá mức về cường độ, về vị trí hay về thời gian. Hoặc có thể đáp ứng miễn dịch chống lại những kháng nguyên vốn vô hại như dị ứng với thức ăn, phấn hoa",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bệnh tự miễn"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Suy giảm nhiễm dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quá mẫn cảm"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 1 - Câu 28",
+      "noiDung": "Chức năng nào sau đây là quan trọng nhất của hệ miễn dịch đó là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bảo vệ cơ thể chống lại các tác nhân gây nhiễm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đề kháng chống ung bướu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đáp ứng chống mảnh ghép"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không ý nào đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 1 - Câu 29",
+      "noiDung": "Miễn dịch được truyền kháng thể hoặc lymphocyte từ cá thể đã được miễn dịch trước đó là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch thụ động"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Miễn dịch chủ động"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch thích nghi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Miễn dịch bẩm sinh"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 1 - Câu 30",
+      "noiDung": "Tế bào tua gai ở nang là tế bào FDC",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào trình diện KN cho chỉ lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào trình diện KN cho chỉ lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào trình diện KN cho cả lympho B và T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào trình diện KN không đặc hiệu"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Hiện tượng nào sau đây không phải là biểu hiện của đáp ứng miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Viêm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sốc phản vệ do tiêm Penicilline"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Choáng do xuất huyết"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phản ứng tuberculin"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Khẳng định đúng trong việc so sánh giữa đáp ứng MDKĐH với MDĐH:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đáp ứng MDĐH hình thành trước trong tiến hóa"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoạt động độc lập với nhau"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không có thành phần của đáp ứng MDKĐH vẫn hình thành được đáp ứng MDĐH bình thường"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đáp ứng MDĐH và MDKĐH tướng tác, bổ túc, hỗ trợ cho nhau trong quá trình hoạt động"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Chức năng nào sau đây không phải của hệ miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thải ghép"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chống lại các VSV"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chống ung thư"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lọc các chất thải của máu"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Tế bào nào sau đây không phải của miễn dịch bẩm sinh (MDBS):",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lymphoyte"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Mast cell"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào NK"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Thành phần nào sau đây thuộc miễn dịch thích nghi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CRP"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bổ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lysozym"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Thành phần dịch thể tham gia đáp ứng MDKĐH là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CRP"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Alpha globulin"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Beta globulin"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "Một người mắc bệnh nhiễm khuẩn sau đó có khả năng đề khan với nó thuộc loại miễn dịch nào sau đây:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MD chủ động tự nhiên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MD thụ động tự nhiên"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MD chủ động thu được"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MD thụ động thu được"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Đối với các VSV ngoại bào thì loại tế bào nào sau đây có chức năng chính để loại trừ nó:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho bào B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho bào Th"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho bào Tc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào Ts"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Đối với các VSV bị đại thực bào thực bào thì tế bào nào sau đây có chức năng hỗ trợ để loại trừ nó:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho bào B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho bào Th"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho bào Tc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào Ts"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Đối với các VSV kí sinh nội bào thì loại tế bào nào sau đây có chức năng chính để loại trừ nó:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho bào B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho bào Th"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho bào Tc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào Ts"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Đáp ứng miễn dich có vai trò bảo về cơ thể nhưng khi đáp ứng miễn dịch quá mạnh có thể gây hại lên cơ thể. Loại tế bào nào sau đay kiềm hãm sự quá mức của đáp ứng MD:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho bào B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho bào Th"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympho bào Tc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lympho bào Ts"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Tế bào không phải là APC:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào tua"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào T"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đại thực bào"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Tế bào nào sau đây không phải là tế bào hành sự:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào B"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho Th"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bạch cầu hạt"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Tế bào nào sau đây đảm trách miễn dịch dịch thể:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "NK cell"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Tế bào nào sau đây đảm trách miễn dịch tế bào:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "NK cell"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Tế bào nào trình diện kháng nguyên cho lympho bào B:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào tua ở nang"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "NK cell"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Tế bào nào trình diện kháng nguyên cho lympho bào T:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympho T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào tua ở nang"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "NK cell"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Chức năng chính của hệ miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thải ghép"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lọc máu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chống VSV"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chống ung thư"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Đặc điểm nào sau đây là của MD thích nghi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ngay tức thì"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không có trí nhớ miễn dịch"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đặc hiệu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đáp ứng thì hai giống thì đầu"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Nhận xét không đúng về đáp ứng miễn dich:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Luôn luôn có lợi cho vật chủ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có thể gây tai biến chết người"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có thể chống lại chính bản thân cơ thể chủ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tùy vào từng hoàn cảnh, đáp ứng miễn dịch có thể có lợi hoặc có hại cho cơ thể chủ"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Chức năng của hệ MD?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bảo vệ cơ thể chống lại các tác nhân gây nhiễm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đề kháng chống ung bướu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đáp ứng chống mảnh ghép"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "Chức năng chính của hệ MD?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bảo vệ cơ thể chống lại các tác nhân gây nhiễm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đề kháng chống ung bướu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đáp ứng chống mảnh ghép"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "Tế bào nào sau đây không phải là của miễn dịch bẩm sinh?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào mast"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào tua gai"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tương bào"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Tế bào nào sau đây vừa thuộc MDBS vừa thuộc MDTB?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tương bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hệ bổ thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "MDĐH gồm :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "MD thể dịch"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MD tế bào"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MD thích nghi"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A,B đúng"
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Lympho T giúp đở Th có chức năng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giúp thải trừ vsv bị thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giúp giết chế tb bị nhiễm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cả A,B"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Miễn dịch đặc hiệu luôn cần phải qua bước trình diện kháng nguyên"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MD chủ động là cơ thể tiếp xúc với kháng nguyên và hệ MD tạo ra đáp ứng MD chống lại"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "MD thụ động điển hình là việc khi trẻ từ trong bụng mẹ thì kháng thể truyền từ mẹ sang con"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "Có bao nhiêu đặc điểm của đáp ứng MD thích nghi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "5"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "6"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "7"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Phân biệt được hàng triệu kháng nguyên khác nhau là đặc điểm nào của MD thích nghi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đa dạng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Trí nhớ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chọn lọc clone"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "Đáp ứng MD nguyên phát tạo ra đáp ưng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1-3 tuần"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2-7 ngày"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "1-2 giời"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "1-3 tháng"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 61,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Đáp ứng MD thứ phát tạo ra đáp ứng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "1-3 tuần"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "2-7 ngày"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "1-2 giời"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "1-3 tháng"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 62,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Phát biểu sai với đáp ứng MD thứ phát:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nhanh hơn, mạnh hơn khi tiếp xúc lần sau với cùng KN"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tạo ra đáp ứng MD : 2-7 ngày"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không thay đổi không mạnh hơn khi tiếp xúc lần sau vơi cùng KN"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 63,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Tế bào nào sau đây có chức năng trình diên kháng nguyên:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào tua gai"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đại thực bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 64,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Lympho t điều hòa Treg có chức năng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ức chế MD"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giết chết tb"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thải trừ VSV bị thực bào"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 65,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "Quá trình biệt hóa trưởng thành cùa lympho T xảy ra ở đâu:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tuyến ức"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tủy xương"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tuyến tụy"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hạch bạch huyết"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 66,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Đặc điểm nào sau đây không phải của đáp ứng MD thích nghi:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đặc hiệu"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đa dạng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Biệt hóa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng dần về cân bằng nội mô"
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 67,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Tế bào T hành sự:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là tế bào chưa được hoạt hóa"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là tế bào đã được hoạt hóa"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Là tế bào lympho T đã qua giai đoạn trình diện kháng nguyên phù hợp"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "B,C đúng"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "sau khi nhận diện được kháng nguyên phải tăng sinh, biệt hóa → hành sự",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 68,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Lympho B có ở đâu trong cấu trúc Hạch :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vùng vỏ"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vùng cận vỏ"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vùng tủy"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 69,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Nhận định : « MDBS tạo ra đáp ứng MD ngay tức thì »",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đúng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sai"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 70,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Phát biểu sai :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lymphocyte là tế bào MD chủ yếu của MD thích nghi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "MD thích nghi qua trung gian lymphocyte được kích thích bởi KN đặc hiệu sẽ tạo ra đáp ứng kém hiệu quả hơn"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng thể sẽ trung hóa và thải trừ các VSV ngoại bào và độc tố"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

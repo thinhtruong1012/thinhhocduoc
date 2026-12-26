@@ -1,0 +1,1607 @@
+{
+  "id": "de8",
+  "nhan": "Đề 8",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Bài 9: Kháng thể và miễn dịch dịch thể",
+  "nguonFile": "Bài-9.pdf",
+  "soCauGoc": 60,
+  "soCauDaChuyen": 60,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Phần 1 - Câu 1",
+      "noiDung": "Chọn ý đúng về cấu trúc của kháng thể:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "2 dạng chuỗi nhẹ: Ƙ và α"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "5 lớp chuỗi nặng: γ;δ;ε;μ;α"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "5 lớp chuỗi nặng: γ;δ;ε;μ; λ"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chuỗi nặng và chuỗi nhẹ giống nhau"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Phần 1 - Câu 2",
+      "noiDung": "Cấu trúc của kháng thể Ig A là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "δ2Κ2 hay δ2α2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "γ2Κ2 hoặc γ2λ2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "δ2Κ2 hay γ2Κ2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "δ2Κ2 hay δ2λ2"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Phần 1 - Câu 3",
+      "noiDung": "Kháng thể có nhiều trong dịch tiết:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgD"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Phần 1 - Câu 4",
+      "noiDung": "Kháng thể truyền qua nhau thai là",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgD"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Phần 1 - Câu 5",
+      "noiDung": "Kháng thể có ái lực cao với tế bào Mast là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgD"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Phần 1 - Câu 6",
+      "noiDung": "Kháng thể gắn trên tế bào B là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgA"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Phần 1 - Câu 7",
+      "noiDung": "Sự kết hợp kháng nguyên, kháng thể có các liên kết, Ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Liên kết ion"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Liên kết Hydro"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tương tác kị nước"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Liên kết đồng hóa trị."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Phần 1 - Câu 8",
+      "noiDung": "Ý nào sau đây là SAI:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chức năng sinh học do Fc quyết định"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chức năng nhận diện kháng nguyên do vùng VH VL tham gia"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Kháng thể chỉ kết hợp đặc hiệu kháng nguyên tạo ra nó"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tập trung Kháng nguyên do phản ứng kết tủa"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "KT thay đổi cấu trúc hóa học khi kết hợp với KN để tạo liên kết đặc hiệu"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Phần 1 - Câu 9",
+      "noiDung": "Kháng thể tham gia vào quá trình cố định bổ thể theo đường cổ điển là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG IgA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM và IgG"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgA và IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgG và IgD"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Phần 1 - Câu 10",
+      "noiDung": "ở người trưởng thành, thụ thể FcRn tồn tại ở đâu",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào ruột"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào nội mô"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào hồng cầu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào thần kinh"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Phần 1 - Câu 11",
+      "noiDung": "Ý nào sau đây là đúng về đáp ứng kháng thể không phụ thuộc vào Lympho T:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có hiện tượng chuyển lớp chuỗi nặng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tạo Kt có ái lực cao"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "KN có bản chất là protein"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tạo ra KT IgM"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Phần 1 - Câu 12",
+      "noiDung": "Trong hoạt hóa Lympho B, bổ theermcos nồng độ cao nhất là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C3d"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "C2b"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C5a"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C3b"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Phần 1 - Câu 13",
+      "noiDung": "Phân tử hoạt hóa Lympho b tăng sinh và biệt hóa là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "CD4"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CD2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "CD40"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "CD4"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án (lưu ý A và D đều ghi CD4)"
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Phần 1 - Câu 14",
+      "noiDung": "Cơ chế điều hòa sản xuất kháng thể là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đa số lympho T chết sau khi sản xuất kháng thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phần đuôi Fc truyền tín hiệu kết thúc đáp ứng lympho B"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nồng độ IgA tăng cao quá mức"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Phần Fab được các tế bào khác nhận diện"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Phần 1 - Câu 15",
+      "noiDung": "Kháng thể có thời gian hoạt hóa 23-27 ngày là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "IgD"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Phần 1 - Câu 16",
+      "noiDung": "Đáp ứng miễn dịch đặc hiệu đối với kháng thể không phụ thuộc tuyến ức có cá đặc điểm sau, Ngoại trừ",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Không có sự kết hợp giữa Lympho B và T"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Không có chuyển lớp kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có ái lực cao"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Kháng thể tạo ra đáp ứng miễn dịch lần 2 lag IgM"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Phần 1 - Câu 17",
+      "noiDung": "Phần Fc thực hiện chức năng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thực bào"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Quyết định thuộc tính sinh học của Kháng thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Quyết định thuộc tính đặc hiệu của kháng thể"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thời gian bán hủy của kháng thể"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Phần 1 - Câu 18",
+      "noiDung": "Tế bào lympho B có đặc điểm:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ở người được biệt hóa ở tủy vàng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có phân tử HLA lớp 1 trên bề mặt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có giai đoạn biệt hóa tuyến ức rất quan trọng"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Epstein-Barr virus gắn trên tế bào"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Phần 1 - Câu 19",
+      "noiDung": "Một bệnh nhân mắc bệnh mắc đỏ do nhiễm khuẩn streptococcus, Bệnh nhân đã nhiều lần mắc bệnh, Kháng thể nào được tìm thấy nhiều :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgM"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgD"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Phần 1 - Câu 20",
+      "noiDung": "Các kháng thể tham gia hoạt hóa bổ thể theo đường tắt là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgE,IgA"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM, IgG"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgA, IgG"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgG, IgE"
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc (Bài-9.pdf Phần 1) không đánh dấu đáp án"
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Phần 2 - Câu 1",
+      "noiDung": "Về Kháng thể , chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là phân tử có khả năng kết hợp đặc hiệu với KN."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có ở huyết tương, thể dịch và các tế bào lympo B."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Được tạo ra do kích thích của kháng nguyên."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không thể tạo ra ngẫu nhiên, độc lập với KN."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Phần 2 - Câu 2",
+      "noiDung": "Về cấu trúc cơ bản của phân tử kháng thể, Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có 2 dạng chuỗi nhẹ Kappa (қ) và Lamda (λ )"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Có 5 dạng chuỗi nặng γ,δ,ε,μ, α."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các chuỗi popypeptit cuộn lại thành búi: domen."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trong phân tử, hai chuỗi nặng và nhẹ có thể khác nhau."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Phần 2 - Câu 3",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chuỗi nhẹ có 2 domen: VL và CL."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "CL và CH có các aa tương đối hằng định."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "VH và VL có aa có tần suất thay đổi lớn."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Mảnh Fc của IgG có khả năng kết hợp KN và nhận diện đặc hiệu kháng nguyên."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Phần 2 - Câu 4",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ig G có thể truyền qua nhau thai."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ig M và Ig D có trong huyết tương."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE và IgA gắn trên tế bào mast."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ig G và IgA có trong sữa non."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Phần 2 - Câu 5",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chức năng nhận diện đặc hiệu kháng nguyên do Fab xác định."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Fc quyết định thuộc tính sinh học của kháng thể."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Sự kết hợp kháng thể - kháng nguyên chỉ có các liên kết đồng hóa trị tham gia (như lk ion, lk hidro,..)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chức năng nhận diện kháng nguyên có vùng VH và VL tham gia."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Phần 2 - Câu 6",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "KT chỉ kết hợp đặc hiệu với KN tạo ra nó."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Sau khi kết hợp và phân ly, cấu trúc hóa học của kháng thể và kháng khuyên có thể có sự thay đổi."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Một KT nhất định có thể kết hợp với nhiều epitop có cấu hình không gian tương tự nhau."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Một epitop cũng có thể kết hợp với 1 hay nhiều vị trí kết hợp Kháng nguyên của các Kháng thể khác nhau."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Phần 2 - Câu 7",
+      "noiDung": "về chức năng của KT,Chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Sự kết hợp Kháng thể-Kháng nguyên có thể bất hoạt các phân tử có hoạt tính."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bất hoạt VSV làm chúng mất khả năng di động, rối loạn quá trình trao đổi chất hoặc tiêu diệt trực tiếp các VSV."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tập trung Kháng nguyên do các phản ứng kết tủa hay ngưng kết."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Phần 2 - Câu 8",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ig G có thời gian bán hủy khoảng 21-23 ngày."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgA và IgM có thời gian bán hủy khoảng 1-3 ngày."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ig G là Kháng nguyên duy nhất có thể truyền qua nhau thai."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cơ chế vận chuyển IgG thông qua nhờ FcRn ( thụ thể đối với Fc của Ig G ở thai nhi)."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Phần 2 - Câu 9",
+      "noiDung": "Chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "FcγRI, FcγRII, FcγRIII có trên BC đơn nhân, BC trung tính, TB giết tự nhiên, Lympho B và Lympho T."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thụ thể với Fc ở thai nhi(FcRn) : có ở TB nhau và ruột của trẻ sơ sinh để vận chuyển IgG qua các TB này."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "ở người trưởng thành, FcRn có ở TB nội mô giúp IgG tồn tại lâu trong cơ thể."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A, B đúng."
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A, B, C đúng."
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Phần 2 - Câu 10",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "FcεRI của IgE tìm thấy trên tế bào mast, basophil."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "FcεRII của IgE trên Lymphocyt, monocyt, eosinophil."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch dịch thể do tế bào lympo B và lympo T đáp ứng."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "MD dịch thể tạo Kháng thể đáp ứng với Kháng nguyên có bản chất là lipid và polysaccharide."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Phần 2 - Câu 11",
+      "noiDung": "Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đáp ứng miễn dịch qua trung gian tế bào là do tế bào lympo T đáp ứng."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Kháng nguyên của đáp ứng miễn dịch qua trung gian tế bào có bản chất là protein."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có 2 loại đáp ứng miễn dịch dịch thể : Loại ko phụ thuộc tuyến ức và loại phụ thuộc tuyến ức."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Ở Đáp ứng tạo KT phụ thuộc lympho T còn gọi là phụ thuộc tuyến ức thì Kháng thể được tạo ra nhiều và có tác dụng mạnh khi không có sự hỗ trợ của lympo T."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Phần 2 - Câu 12",
+      "noiDung": "Đặc điểm của đáp ứng tạo kháng thể không phụ thuộc tuyến ức, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Các Kháng thể có bản chất là polysaccharide,lipid, chất có kích thước nhỏ (không phải protein) kích thích lympo B tạo ra kháng thể."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thường ít có hiện tượng chuyển lớp chuỗi nặng."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ít tạo kháng nguyên ái lực cao."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nếu tiếp xúc lặp đi lặp lại với cùng 1 Kháng nguyên thì thường tạo ra Kháng thể có ái lực cao hơn."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Phần 2 - Câu 13",
+      "noiDung": "Về đáp ứng MD dịch thể,Chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ở đáp ứng kì đầu, lympo B tạo kháng thể ít về chất lượng và số lượng."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đáp ứng kì sau cần thiết đối với Kháng nguyên là protein."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Ở đáp ứng kì sau, lympo B tạo Kháng thể gia tăng về số lượng và chất lượng."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Phần 2 - Câu 14",
+      "noiDung": "Bổ thể có nồng độ cao nhất và có vai trò quan trọng trong hoạt hóa lympo B là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C1."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "C2."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C3"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C4"
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Phần 2 - Câu 15",
+      "noiDung": "Về sự biến đổi chức năng sau khi hoạt hóa của lympo B, dưới tác động của KN, Chọn câu sai:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympo B tăng sinh và biệt hóa."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tổng hợp IgM"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đáp ứng mạnh hơn nếu KN đó là đa giá."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng tiết chemokines giúp lympo B đã hoạt hóa ra vùng rìa nang lympo."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Phần 2 - Câu 16",
+      "noiDung": "Về sự biến đổi chức năng sau khi hoạt hóa của lympo B, dưới tác động của lympo T, Chọn câu đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lympo T giúp đỡ (CD4) tăng sinh và biệt hóa nhờ nhận diện KN từ lympo B."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lympo T sau khi hoạt hóa di chuyển đến vùng rìa trong các nang lympo cùng thời với lympo B."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lympo T hoạt hóa lympo B bằng cách biểu lộ ra phối tử CD40 và tiết cytonkine."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Phần 2 - Câu 17",
+      "noiDung": "Bản chất hóa học của KN phụ thuộc tuyến ức là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Protein"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Glycolipid."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Polysaccharide."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tất cả đều đúng."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Phần 2 - Câu 18",
+      "noiDung": "Sau khi KT được tạo ra đạt số lượng cần thiết, đáp ứng MDDT bắt đầu bị ức chế nhờ :",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đa số lympo B chết dần sau khi sản xuất kháng thể."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cơ chế phản hồi của KT."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phần đuôi Fc có tác dụng truyền tín hiệu (-) cho các tế bào B kết thúc các quá trình đáp ứng."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "A, B đúng"
+        },
+        {
+          "kyHieu": "E",
+          "noiDung": "A,B,C đúng."
+        }
+      ],
+      "dapAnDung": "E",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Phần 2 - Câu 19",
+      "noiDung": "Lớp globulin miễn dịch chiếm ưu thế trong huyết tương, dịch gian bào, dịch não tủy, dịch màng bụng là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgA"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgM"
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Phần 2 - Câu 20",
+      "noiDung": "Lớp globulinh miễn dịch chủ yếu trong các dịch tiết như nước bọt, dịch nhầy, mồ hôi, dịch vị, sữa là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgA"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgM"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Phần 3 - Câu 1",
+      "noiDung": "Bản chất của kháng thể là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Glycoprotein."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Albumin."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lipoprotein."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Globulin."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Phần 3 - Câu 2",
+      "noiDung": "Kháng thể đơn dòng là kháng thể:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Từ tế bào lympho B."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Từ một tế bào ung thư."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Từ một dòng chuột."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Từ một tế bào ngoại lai."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Phần 3 - Câu 3",
+      "noiDung": "Khả năng tạo ra nhiều đặc hiệu ở VL và VH chủ yếu là do:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đột biến của các gen vùng này."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Do ghép nối ngẫu nhiên giữa các gen nhỏ V,J và V,D,L."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Do gắn thêm một vài nucleotid khi ghép nối nhờ men TDT."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Do thay đổi một vài nucleotid khi ghép nối."
+        }
+      ],
+      "dapAnDung": "cần kiểm tra",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đề gốc không đánh dấu đáp án"
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Phần 3 - Câu 4",
+      "noiDung": "Kháng thể bề mặt Lympho bào B ở người có vai trò:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là thụ thể dành cho kháng nguyên của lympho bào B."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Là vị trí tương tác trực tiếp của lympho bào B và T."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Là vị trí để lympho bào B trình diện kháng nguyên."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Đóng vai trò bào vệ lympho bào B."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Phần 3 - Câu 5",
+      "noiDung": "Đáp ứng miễn dịch đối với kháng nguyên không phụ thuộc lympho bào T,kháng thể sinh ra thường là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgA."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgG."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgM."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgE."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Phần 3 - Câu 6",
+      "noiDung": "Lớp kháng thể nào có nồng độ huyết thanh cao nhất:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgG."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgA."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgD."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Phần 3 - Câu 7",
+      "noiDung": "IgE có vai trò trong cơ chế phản vệ do:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Nồng độ thấp trong máu."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thời gian sống dài trong tổ chức."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Có thụ thể FceR trên tế bào mast."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Các dị nguyên là những hapten."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Phần 3 - Câu 8",
+      "noiDung": "So với đáp ứng miễn dịch lần 1, thì đáp ứng miễn dịch lần 2 ( cũng 1 loại kháng nguyên) có:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Thời gian tiềm tàng như nhau, thời gian tồn tại dài hơn và cường độ lớn hơn."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thời gian tiềm tàng dài hơn, thời gian tồn tại dài hơn và cường độ lớn hơn."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thời gian tiềm tàng ngắn hơn, thời gian tồn tại dài hơn và cường độ lớn hơn."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Thời gian tiềm tàng ngắn hơn, thời gian tồn tại ngăn hơn và cường độ lớn hơn."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Phần 3 - Câu 9",
+      "noiDung": "Hai phân tử kháng thể IgG đặc hiệu với cùng 1 quyết định kháng nguyên, lấy từ hai cơ thể khác gen cùng loài:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giong nhau hoàn toàn về cấu trúc phân tử."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giong nhau về cấu trúc chuỗi nặng."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giong nhau về vị trí gắn kháng nguyên."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Giong nhau về tính kháng nguyên."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Phần 3 - Câu 10",
+      "noiDung": "Đối với chức năng của kháng thể, để cố định bổ thể, điều nào sau đây là đúng:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Theo con đường cổ điền: IgG1, IgG2, IgG3 và IgM có thụ thể với C3b. Thụ thể nằm ở CH2, được ẩn dấu khi chưa có tác động, khi có tác động là kháng thể kết hợp với kháng nguyên thì hoạt động."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Theo con đường cổ điền: IgG1, IgG2, IgG3 và IgM có thụ thể với C5a. Thụ thể nằm ở CH2, được ẩn dấu khi chưa có tác động, khi có tác động là kháng thể kết hợp với kháng nguyên thì hoạt động."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Theo con đường tắt được hoạt hóa bởi IgG hay IgA vón tụ nhờ cố định C3b."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Theo con đường tắt được hoạt hóa bởi IgG hay IgA vón tụ nhờ cố định C1q."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Phần 3 - Câu 11",
+      "noiDung": "Kháng thể nào có nhiều nhất trong sữa non:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgA."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgD."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Phần 3 - Câu 12",
+      "noiDung": "Kết quả sinh học của sự kết hợp kháng nguyên – kháng thể, ngoại trừ:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Bất hoạt vi sinh vật làm mất khả năng di động của vi sinh vật, tiêu diệt gián tiếp vi sinh vật."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hạn chế khả năng lan rộng của kháng nguyên, quy tụ các cơ chế bảo vệ không đặc hiệu vào nơi kháng nguyên tập trung."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bất hoạt các phân tử có hoạt tính cao."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Bất hoạt vi sinh vật làm rồi loạn quá trình trao đổi chất qua màng, rối loạn chuyển hóa nội bào của vi sinh vật gây chết."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Phần 3 - Câu 13",
+      "noiDung": "Thụ thể với Fc của IgE:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "FcεRI tìm thấy trên tế bào mast, basophil."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "FcεRI tìm thấy trên lymphocyte, monocyte, eosinophil."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "FεRII tìm thấy trên tế bào mast, basophil."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "FεRII tìm thấy trên hàng rào nhau thai."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Phần 3 - Câu 14",
+      "noiDung": "Vai trò của hệ thống bổ thể trong hoạt hóa lympho B:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Có tác dụng hoạt hóa qua thụ thể trê lympho B."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Bổ thể có nồng độ cao nhất là C3a."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Bổ thể có nồng độ cao nhất là C3d."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C3d bám vào vi sinh vật thông qua thụ thể CR1 để hoạt hóa lympho B."
+        }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Phần 3 - Câu 15",
+      "noiDung": "So với đáp ứng miễn dịch thì 1, pha bình ổn ở đáp ứng miễn dịch thì 2 có thời gian:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Ngắnhơn."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dài hơn."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Không đổi."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tùy vào bản chất kháng nguyên của nó."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Phần 3 - Câu 16",
+      "noiDung": "Đối với đáp ứng miễn dịch phụ thuộc lympho T thì:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Kháng nguyên là polysaccaride, lipid, protein."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Liên kết chéo đủ mạnh để hoạt hóa lympho B,tác động tăng sinh và không biệt hóa lympho B."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Giamr đáp ứng các kì sau."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Gắn vào phân tử MHC, tạo kháng thể nhiều và mạnh hơn."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Phần 3 - Câu 17",
+      "noiDung": "Khi ngưng quá trình sản xuất kháng thể thì:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Xuất hiện ngay phức hợp kháng thể - kháng nguyên."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Phần đuôi Fc được lympho cùng loại nhận diện."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Phần đuôi Fc truyền tín hiệu dương có tác dụng kết thúc các đáp ứng của lympho B."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Qúa trình phức hợp kháng nguyên – kháng thể giúp tăng tạo thêm kháng nguyên."
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Phần 3 - Câu 18",
+      "noiDung": "Cơ chế hình thành kháng thể miễn dịch:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Việc hình thành KT là một quá trình rất phức tạp đòi hỏi có sự tham gia của nhiều tế bào: tế bào T, tế bào B và tế bào trình diện KN (TCR) và phải có mối tương tác giữa các phân tử bề mặt (TCR, MHC, kháng thể bề mặt tế bào B)."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Khi KN vào cơ thể sẽ theo dòng máu và hệ bạch huyết vào hạch lympho, lách và gan. KN sẽ được tạo thành ở lách và hạch lympho. Trước hết KN phải được APC trình diện. APC là đại thực bào hoặc cũng có thể là tế bào B."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "APC là tế bào B thông qua thụ thể là KT bề mặt sẽ nhận diện KN. KN vào tế bào rồi tiêu hóa trong endoxom. Các peptit được tạo thành sẽ kết hợp với phân tử MHC-I đi ra bề mặt tế bào để tương tác với TCR."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "APC là đại thực bào cũng hoạt động như vậy nhưng không có thụ thể dành cho KN. Đại thực bào thâu tóm KN, tiêu hóa và giải phóng peptit. Peptit cũng gắn với MHC-II để đưa ra bề mặt trình diện tế bào TH như trường hợp với APC là tế bào B."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Phần 3 - Câu 19",
+      "noiDung": "Điều nào sau đây là sai về kháng thể:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IgA chiếm khoảng 5-10% các immunoglobulin trong máu, nó chủ yếu được tiết tại các mô niêm nhầy .Nó còn được tiết trong sữa, nước mắt và nước bọt. Lớp immunoglobulin này chống lại các tác nhân gây bệnh tại những nơi chúng được tiết ra."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IgM tạo nên các polymer do các immunoglobulin liên kết với nhau bằng các cầu nối đồng hóa trị disulfide, thường là với dạng pentamer hoặc hexamer. Vì là một phân tử lớn, IgM không có khả năng xuyên thấm, nó chỉ tồn tại với lượng rất nhỏ trong dịch kẽ. IgM chủ yếu ở trong huyết tương. Nhờ tính chất polymer, IgM rất \"háu\" kháng nguyên và rất hiệu quả trong việc hoạt hóa bổ thể."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IgE là loại immunoglobulin monomer trong đó carbonhydrate chiếm tỷ lệ khá lớn. IgE có trên màng bào tương của bạch cầu ái kiềm và tế bào mast ở mô liên kết. IgE giữ một vai trò trong phản ứng quá mẫn cấp cũng như trong cơ chế miễn dịch chống ký sinh trùng. Kháng thể loại IgE cũng có trong các dịch tiết, không hoạt hóa bổ thể và là loại immunoglobulin dễ bị hủy bởi nhiệt."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IgD là loại immunoglobulin monomer chiếm chưa đầy 1% trên màng tế bào lympho B. Chức năng của IgD chưa được hiểu biết đầy đủ, nó thường biểu hiện đồng thời với IgM và được xem như một chỉ dấu (marker) của tế bào B trưởng thành nhưng chưa tiếp xúc kháng nguyên. Có lẽ nó tham gia vào cơ chế biệt hóa của tế bào B thành tương bào và tế bào B ghi nhớ."
+        }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Phần 3 - Câu 20",
+      "noiDung": "Sự khác biệt giữa miễn dịch tế bào và miễn dịch dịch thể là:",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tạo kháng thể không đặc hiệu với kháng nguyên của nó còn miễn dịch dịch thể thì không."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cơ chế tác dụng là kháng nguyên bao bọc vi sinh vật hay lắng kết độc tố của vi sinh vật."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Miễn dịch tế bào có sự tham gia của tế bào độc B."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Cơ chế tác dụng của miễn dịch tế bào là tế bào T độc tiết protein độc làm tan tế bào bị nhiễm, làm virut không nhân lên được gây chết."
+        }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "",
+      "canKiemTra": false
+    }
+  ]
+}

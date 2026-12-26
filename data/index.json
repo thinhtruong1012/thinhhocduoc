@@ -1,0 +1,145 @@
+[
+  {
+    "id": "de1",
+    "file": "data/de1.json",
+    "nhan": "Đề 1",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 1: Miễn dịch đại cương",
+    "nguonFile": "Bài-1-1.pdf",
+    "soCau": 70,
+    "soCauCoDapAn": 69,
+    "soCauCanKiemTra": 1
+  },
+  {
+    "id": "de2",
+    "file": "data/de2.json",
+    "nhan": "Đề 2",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 2: Tế bào và cơ quan miễn dịch",
+    "nguonFile": "Bài-2-1.pdf",
+    "soCau": 60,
+    "soCauCoDapAn": 53,
+    "soCauCanKiemTra": 7
+  },
+  {
+    "id": "de3",
+    "file": "data/de3.json",
+    "nhan": "Đề 3",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 3: Miễn dịch bẩm sinh",
+    "nguonFile": "Bài-3.pdf",
+    "soCau": 80,
+    "soCauCoDapAn": 76,
+    "soCauCanKiemTra": 4
+  },
+  {
+    "id": "de4",
+    "file": "data/de4.json",
+    "nhan": "Đề 4",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 4: Viêm cấp tính",
+    "nguonFile": "Bài-4.pdf",
+    "soCau": 58,
+    "soCauCoDapAn": 55,
+    "soCauCanKiemTra": 3
+  },
+  {
+    "id": "de5",
+    "file": "data/de5.json",
+    "nhan": "Đề 5",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 5: Viêm mạn tính, tái tạo mô, lành sẹo và xơ hóa",
+    "nguonFile": "Bài-5.pdf",
+    "soCau": 60,
+    "soCauCoDapAn": 60,
+    "soCauCanKiemTra": 0
+  },
+  {
+    "id": "de6",
+    "file": "data/de6.json",
+    "nhan": "Đề 6",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 6: Trình diện kháng nguyên",
+    "nguonFile": "Bài-6.pdf",
+    "soCau": 60,
+    "soCauCoDapAn": 56,
+    "soCauCanKiemTra": 4
+  },
+  {
+    "id": "de7",
+    "file": "data/de7.json",
+    "nhan": "Đề 7",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 7-8: Miễn dịch tế bào qua trung gian lympho T",
+    "nguonFile": "Bài-7-8.pdf",
+    "soCau": 120,
+    "soCauCoDapAn": 109,
+    "soCauCanKiemTra": 11
+  },
+  {
+    "id": "de8",
+    "file": "data/de8.json",
+    "nhan": "Đề 8",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 9: Kháng thể và miễn dịch dịch thể",
+    "nguonFile": "Bài-9.pdf",
+    "soCau": 60,
+    "soCauCoDapAn": 40,
+    "soCauCanKiemTra": 20
+  },
+  {
+    "id": "de9",
+    "file": "data/de9.json",
+    "nhan": "Đề 9",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 10: Dung nạp miễn dịch và bệnh lý tự miễn",
+    "nguonFile": "Bài-10.pdf",
+    "soCau": 30,
+    "soCauCoDapAn": 28,
+    "soCauCanKiemTra": 2
+  },
+  {
+    "id": "de10",
+    "file": "data/de10.json",
+    "nhan": "Đề 10",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 11: Quá mẫn cảm",
+    "nguonFile": "Bài-11.pdf",
+    "soCau": 60,
+    "soCauCoDapAn": 55,
+    "soCauCanKiemTra": 5
+  },
+  {
+    "id": "de11",
+    "file": "data/de11.json",
+    "nhan": "Đề 11",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 12: Suy giảm miễn dịch",
+    "nguonFile": "Bài-12.pdf",
+    "soCau": 60,
+    "soCauCoDapAn": 59,
+    "soCauCanKiemTra": 1
+  },
+  {
+    "id": "de12",
+    "file": "data/de12.json",
+    "nhan": "Đề 12",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Bài 13: Đáp ứng miễn dịch chống ung thư",
+    "nguonFile": "Bài-13.pdf",
+    "soCau": 60,
+    "soCauCoDapAn": 59,
+    "soCauCanKiemTra": 1
+  },
+  {
+    "id": "de13",
+    "file": "data/de13.json",
+    "nhan": "Đề 13",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Tổng hợp trắc nghiệm Sinh lý bệnh - Miễn dịch",
+    "nguonFile": "Trắc nghiệm SLB.pdf",
+    "soCau": 184,
+    "soCauCoDapAn": 171,
+    "soCauCanKiemTra": 13
+  }
+]
