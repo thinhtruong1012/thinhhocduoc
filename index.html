@@ -370,6 +370,32 @@
           </div>
 
           <div id="q-feedback" class="feedback-box hidden" aria-live="polite"></div>
+
+          <section id="ai-tutor-box" class="ai-tutor-box hidden" aria-label="Trợ lý AI giải thích">
+            <div class="ai-tutor-head">
+              <div class="ai-tutor-title">
+                <span class="ai-spark" aria-hidden="true">✨</span>
+                <span>Trợ lý AI giải thích</span>
+              </div>
+              <label class="ai-auto-toggle" title="Tự động gọi AI khi chọn đáp án">
+                <input id="ai-auto-toggle" type="checkbox" checked />
+                <span>Tự động</span>
+              </label>
+            </div>
+
+            <div id="ai-inline-body" class="ai-tutor-body"></div>
+
+            <div id="ai-inline-chips" class="ai-quick-chips hidden">
+              <button class="ai-chip" type="button" data-prompt="Giải thích lại thật ngắn gọn và dễ hiểu hơn giúp mình.">Giải thích dễ hiểu hơn</button>
+              <button class="ai-chip" type="button" data-prompt="Phân tích ngắn gọn vì sao từng đáp án còn lại sai.">Phân tích từng đáp án</button>
+              <button class="ai-chip" type="button" data-prompt="Cho mình 1 mẹo nhớ nhanh câu này để không bị nhầm khi đi thi.">Mẹo nhớ nhanh</button>
+            </div>
+
+            <form id="ai-inline-form" class="ai-chat-form hidden" novalidate>
+              <input id="ai-inline-input" type="text" placeholder="Còn khúc mắc? Hỏi thêm AI về câu này…" maxlength="500" autocomplete="off" />
+              <button id="btn-ai-inline-send" class="btn btn-primary ai-send-btn" type="submit">Gửi</button>
+            </form>
+          </section>
         </article>
       </main>
 
@@ -588,6 +614,28 @@
           <button id="btn-close-move-modal" class="icon-btn" type="button">Đóng</button>
         </div>
         <div id="move-subject-list" class="move-list"></div>
+      </div>
+    </div>
+
+    <!-- ========== NGĂN KÉO TRỢ LÝ AI (TỪ TRANG KẾT QUẢ) ========== -->
+    <div id="ai-drawer-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel ai-drawer-panel" role="dialog" aria-modal="true" aria-label="Trợ lý AI hỏi đáp câu hỏi">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3 id="ai-drawer-title">✨ Trợ lý AI</h3>
+          <button id="btn-close-ai-drawer" class="icon-btn" type="button">Đóng</button>
+        </div>
+        <div id="ai-drawer-qsummary" class="ai-drawer-qsummary"></div>
+        <div id="ai-drawer-body" class="ai-tutor-body ai-drawer-scroll"></div>
+        <div id="ai-drawer-chips" class="ai-quick-chips hidden">
+          <button class="ai-chip" type="button" data-prompt="Giải thích lại thật ngắn gọn và dễ hiểu hơn giúp mình.">Giải thích dễ hiểu hơn</button>
+          <button class="ai-chip" type="button" data-prompt="Phân tích ngắn gọn vì sao từng đáp án còn lại sai.">Phân tích từng đáp án</button>
+          <button class="ai-chip" type="button" data-prompt="Cho mình 1 mẹo nhớ nhanh câu này để không bị nhầm khi đi thi.">Mẹo nhớ nhanh</button>
+        </div>
+        <form id="ai-drawer-form" class="ai-chat-form ai-drawer-form" novalidate>
+          <input id="ai-drawer-input" type="text" placeholder="Hỏi thêm AI về câu này…" maxlength="500" autocomplete="off" />
+          <button id="btn-ai-drawer-send" class="btn btn-primary ai-send-btn" type="submit">Gửi</button>
+        </form>
       </div>
     </div>
 

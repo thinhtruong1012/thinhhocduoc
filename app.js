@@ -8,6 +8,7 @@
 const REMEMBER_KEY = "tn_remember_me";
 const GUEST_FLAG_KEY = "tn_guest_mode";
 const ACTIVE_SESSION_KEY = "tn_active_exam_v2";
+const AI_AUTO_KEY = "tn_ai_auto_explain";
 const USERNAME_RE = /^[a-z0-9_.-]{3,30}$/;
 
 const SUBJECT_ICONS = ["🧬", "💊", "🧪", "🦠", "🩺", "❤️", "🧠", "📚", "📝", "⭐"];
@@ -110,6 +111,8 @@ const state = {
   modalIcon: SUBJECT_ICONS[0],
   modalColor: SUBJECT_COLORS[0],
   movingExamId: null,
+  aiThreads: {}, // threadKey -> { interactionId, messages, loading, error, errorCode }
+  aiDrawerCtx: null, // { exam, q, userVal, threadKey }
 };
 
 const $ = (id) => document.getElementById(id);
@@ -1792,6 +1795,351 @@ function renderQuestion() {
   const isLast = pos >= total - 1;
   $("btn-next").classList.toggle("hidden", isLast);
   $("btn-submit").classList.toggle("hidden", !isLast);
+
+  const shouldShowAi = session.mode === "practice" && (showInstant || q.canKiemTra);
+  renderInlineAiTutor(exam, q, userVal, shouldShowAi);
+}
+
+/* ---------- AI Tutor (Gemini via Supabase Edge Function) ---------- */
+function getAiAutoExplain() {
+  try {
+    return localStorage.getItem(AI_AUTO_KEY) !== "0";
+  } catch {
+    return true;
+  }
+}
+
+function setAiAutoExplain(flag) {
+  try {
+    localStorage.setItem(AI_AUTO_KEY, flag ? "1" : "0");
+  } catch {}
+}
+
+function getAiThreadKey(examId, q, userVal) {
+  const ansKey = normalizeAnswerList(userVal).join(",") || "none";
+  return `${examId}:${q.soCau}:${ansKey}`;
+}
+
+function getOrCreateAiThread(threadKey) {
+  if (!state.aiThreads[threadKey]) {
+    state.aiThreads[threadKey] = {
+      interactionId: null,
+      messages: [],
+      loading: false,
+      error: null,
+      errorCode: null,
+    };
+  }
+  return state.aiThreads[threadKey];
+}
+
+function formatAiInlineText(escapedLine) {
+  return escapedLine
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s.,;:!?)']|$)/g, "$1<em>$2</em>");
+}
+
+function renderAiMarkdown(raw) {
+  const safe = escapeHtml(String(raw || "").trim());
+  if (!safe) return "";
+  const lines = safe.split(/\r?\n/);
+  const out = [];
+  let inList = false;
+
+  const closeList = () => {
+    if (inList) {
+      out.push("</ul>");
+      inList = false;
+    }
+  };
+
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    if (!line) {
+      closeList();
+      continue;
+    }
+    const bullet = line.match(/^[-*•]\s+(.*)$/);
+    if (bullet) {
+      if (!inList) {
+        out.push("<ul>");
+        inList = true;
+      }
+      out.push(`<li>${formatAiInlineText(bullet[1])}</li>`);
+    } else {
+      closeList();
+      out.push(`<p>${formatAiInlineText(line)}</p>`);
+    }
+  }
+  closeList();
+  return out.join("");
+}
+
+function buildAiQuestionPayload(exam, q, userVal) {
+  return {
+    monHoc: exam.monHoc || "",
+    tieuDe: exam.tieuDe || "",
+    soCau: q.soCau,
+    nhanGoc: q.nhanGoc || "",
+    noiDung: q.noiDung || "",
+    luaChon: (q.luaChon || []).map((o) => ({ kyHieu: o.kyHieu, noiDung: o.noiDung })),
+    dapAnDung: q.dapAnDung,
+    canKiemTra: Boolean(q.canKiemTra),
+    lyDoKiemTra: q.lyDoKiemTra || "",
+    giaiThich: q.giaiThich || "",
+    userAnswer: normalizeAnswerList(userVal),
+  };
+}
+
+function refreshAiSurfaces(threadKey) {
+  if (
+    state.currentExam &&
+    state.session &&
+    $("view-quiz").classList.contains("active") &&
+    state.session.mode === "practice"
+  ) {
+    const q = getCurrentQuestion();
+    const qKey = String(q.soCau);
+    const userVal = state.session.answers[qKey];
+    const showInstant = Boolean(state.session.checked[qKey]);
+    if (
+      (showInstant || q.canKiemTra) &&
+      getAiThreadKey(state.currentExam.id, q, userVal) === threadKey
+    ) {
+      renderInlineAiTutor(state.currentExam, q, userVal, true);
+    }
+  }
+  if (
+    state.aiDrawerCtx &&
+    state.aiDrawerCtx.threadKey === threadKey &&
+    !$("ai-drawer-backdrop").classList.contains("hidden")
+  ) {
+    renderAiDrawer();
+  }
+}
+
+async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage = "" }) {
+  if (!SUPA_CFG.url || !SUPA_CFG.publishableKey) {
+    const t = getOrCreateAiThread(threadKey);
+    t.loading = false;
+    t.error = "Chưa cấu hình máy chủ Supabase để gọi AI.";
+    t.errorCode = "MISSING_CONFIG";
+    refreshAiSurfaces(threadKey);
+    return;
+  }
+
+  const thread = getOrCreateAiThread(threadKey);
+  if (thread.loading) return;
+
+  thread.loading = true;
+  thread.error = null;
+  thread.errorCode = null;
+  if (mode === "chat" && userMessage) {
+    thread.messages.push({ role: "user", text: userMessage });
+  }
+  refreshAiSurfaces(threadKey);
+
+  try {
+    const history = thread.messages.slice(0, mode === "chat" ? -1 : undefined).slice(-8);
+    const res = await fetch(`${SUPA_CFG.url}/functions/v1/ai-tutor`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        apikey: SUPA_CFG.publishableKey,
+      },
+      body: JSON.stringify({
+        mode,
+        question: buildAiQuestionPayload(exam, q, userVal),
+        userMessage,
+        previousInteractionId: mode === "chat" ? thread.interactionId : null,
+        history,
+      }),
+    });
+
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data.reply) {
+      thread.errorCode = data.code || `HTTP_${res.status}`;
+      thread.error =
+        data.error || "Không nhận được phản hồi từ Trợ lý AI. Vui lòng thử lại.";
+      if (mode === "chat" && userMessage && thread.messages.length && thread.messages[thread.messages.length - 1].role === "user") {
+        // Keep user message visible? Store for retry on error so user doesn't lose what they typed
+        thread.lastFailedUserMessage = userMessage;
+      }
+      return;
+    }
+
+    thread.lastFailedUserMessage = null;
+    if (data.interactionId) thread.interactionId = data.interactionId;
+    thread.messages.push({ role: "assistant", text: data.reply });
+  } catch {
+    thread.errorCode = "NETWORK";
+    thread.error = "Không kết nối được tới Trợ lý AI. Vui lòng kiểm tra mạng và thử lại.";
+    if (mode === "chat" && userMessage) {
+      thread.lastFailedUserMessage = userMessage;
+    }
+  } finally {
+    thread.loading = false;
+    refreshAiSurfaces(threadKey);
+  }
+}
+
+function requestAiExplain(exam, q, userVal, threadKey) {
+  return callAiTutorApi({ mode: "explain", exam, q, userVal, threadKey });
+}
+
+function sendAiFollowup(exam, q, userVal, threadKey, text) {
+  const clean = String(text || "").trim();
+  if (!clean) return;
+  return callAiTutorApi({ mode: "chat", exam, q, userVal, threadKey, userMessage: clean });
+}
+
+function buildAiThreadHtml(thread, { showTriggerIfEmpty }) {
+  if (!thread) {
+    if (showTriggerIfEmpty) {
+      return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Giải thích chi tiết bằng AI</button>`;
+    }
+    return "";
+  }
+
+  const parts = [];
+  for (const m of thread.messages) {
+    if (m.role === "user") {
+      parts.push(`<div class="ai-msg ai-msg-user">${escapeHtml(m.text)}</div>`);
+    } else {
+      parts.push(`<div class="ai-msg ai-msg-ai">${renderAiMarkdown(m.text)}</div>`);
+    }
+  }
+
+  if (thread.loading) {
+    const label = thread.messages.length ? "AI đang trả lời…" : "AI đang giải thích…";
+    parts.push(
+      `<div class="ai-loading" role="status"><span class="ai-dots" aria-hidden="true"><span></span><span></span><span></span></span><span>${label}</span></div>`,
+    );
+  }
+
+  if (thread.error) {
+    const retryAction = thread.lastFailedUserMessage ? "retry-chat" : "explain";
+    parts.push(
+      `<div class="ai-error-box" role="alert">` +
+        `<div>${escapeHtml(thread.error)}</div>` +
+        `<button class="ai-retry-btn" type="button" data-ai-action="${retryAction}">Thử lại</button>` +
+      `</div>`,
+    );
+  }
+
+  if (!parts.length && showTriggerIfEmpty) {
+    return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Giải thích chi tiết bằng AI</button>`;
+  }
+
+  return parts.join("");
+}
+
+function bindAiBodyActions(container, ctx) {
+  container.querySelectorAll("[data-ai-action]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const action = btn.dataset.aiAction;
+      if (action === "explain") {
+        requestAiExplain(ctx.exam, ctx.q, ctx.userVal, ctx.threadKey);
+      } else if (action === "retry-chat") {
+        const t = getOrCreateAiThread(ctx.threadKey);
+        const msg = t.lastFailedUserMessage;
+        if (msg) {
+          // Remove trailing duplicate user msg before retrying
+          if (t.messages.length && t.messages[t.messages.length - 1].role === "user" && t.messages[t.messages.length - 1].text === msg) {
+            t.messages.pop();
+          }
+          sendAiFollowup(ctx.exam, ctx.q, ctx.userVal, ctx.threadKey, msg);
+        }
+      }
+    });
+  });
+}
+
+function renderInlineAiTutor(exam, q, userVal, shouldShow) {
+  const box = $("ai-tutor-box");
+  if (!box) return;
+  if (!shouldShow) {
+    box.classList.add("hidden");
+    return;
+  }
+
+  box.classList.remove("hidden");
+  const autoOn = getAiAutoExplain();
+  $("ai-auto-toggle").checked = autoOn;
+
+  const threadKey = getAiThreadKey(exam.id, q, userVal);
+  let thread = state.aiThreads[threadKey];
+
+  if (!thread && autoOn) {
+    thread = getOrCreateAiThread(threadKey);
+    requestAiExplain(exam, q, userVal, threadKey);
+    return;
+  }
+
+  const bodyEl = $("ai-inline-body");
+  bodyEl.innerHTML = buildAiThreadHtml(thread, { showTriggerIfEmpty: !autoOn });
+  bindAiBodyActions(bodyEl, { exam, q, userVal, threadKey });
+
+  const hasContent = Boolean(thread && thread.messages.length > 0);
+  const busy = Boolean(thread && thread.loading);
+  const chipsEl = $("ai-inline-chips");
+  const formEl = $("ai-inline-form");
+  const inputEl = $("ai-inline-input");
+  const sendBtn = $("btn-ai-inline-send");
+
+  chipsEl.classList.toggle("hidden", !hasContent);
+  chipsEl.querySelectorAll(".ai-chip").forEach((c) => { c.disabled = busy; });
+
+  formEl.classList.remove("hidden");
+  inputEl.disabled = busy;
+  sendBtn.disabled = busy;
+}
+
+function openAiDrawer(realIdx) {
+  if (!state.lastResult || !state.lastResult.exam) return;
+  const exam = state.lastResult.exam;
+  const item = state.lastResult.items.find((it) => it.realIdx === realIdx);
+  if (!item) return;
+
+  const threadKey = getAiThreadKey(exam.id, item.q, item.userVal);
+  state.aiDrawerCtx = { exam, q: item.q, userVal: item.userVal, threadKey };
+
+  $("ai-drawer-title").textContent = `✨ Trợ lý AI — Câu ${item.q.soCau}`;
+  $("ai-drawer-qsummary").textContent = item.q.noiDung || "";
+  $("ai-drawer-input").value = "";
+  setBackdropVisible("ai-drawer-backdrop", true);
+
+  if (!state.aiThreads[threadKey]) {
+    getOrCreateAiThread(threadKey);
+    requestAiExplain(exam, item.q, item.userVal, threadKey);
+  } else {
+    renderAiDrawer();
+  }
+}
+
+function closeAiDrawer() {
+  setBackdropVisible("ai-drawer-backdrop", false);
+  state.aiDrawerCtx = null;
+}
+
+function renderAiDrawer() {
+  const ctx = state.aiDrawerCtx;
+  if (!ctx) return;
+  const thread = state.aiThreads[ctx.threadKey];
+  const bodyEl = $("ai-drawer-body");
+  bodyEl.innerHTML = buildAiThreadHtml(thread, { showTriggerIfEmpty: true });
+  bindAiBodyActions(bodyEl, ctx);
+  bodyEl.scrollTop = bodyEl.scrollHeight;
+
+  const hasContent = Boolean(thread && thread.messages.length > 0);
+  const busy = Boolean(thread && thread.loading);
+  const chipsEl = $("ai-drawer-chips");
+  chipsEl.classList.toggle("hidden", !hasContent);
+  chipsEl.querySelectorAll(".ai-chip").forEach((c) => { c.disabled = busy; });
+
+  $("ai-drawer-input").disabled = busy;
+  $("btn-ai-drawer-send").disabled = busy;
 }
 
 function handleSelectOption(q, key) {
@@ -2067,10 +2415,15 @@ function renderReviewList(items) {
           <div class="rv-ans"><strong>Bạn chọn:</strong> ${escapeHtml(userText)}</div>
           <div class="rv-ans"><strong>Đáp án đúng:</strong> ${escapeHtml(keyText)}</div>
           ${q.giaiThich ? `<div class="rv-expl"><strong>Giải thích:</strong> ${escapeHtml(q.giaiThich)}</div>` : ""}
+          <button class="btn-rv-ai" type="button" data-rv-idx="${it.realIdx}">✨ Hỏi AI về câu này</button>
         </div>
       `;
     })
     .join("");
+
+  wrap.querySelectorAll(".btn-rv-ai").forEach((btn) => {
+    btn.addEventListener("click", () => openAiDrawer(Number(btn.dataset.rvIdx)));
+  });
 }
 
 function renderHistoryList(container, hist) {
@@ -2194,6 +2547,68 @@ function bindEvents() {
     if (e.target === $("move-exam-backdrop")) closeMoveExamModal();
   });
 
+  // AI Tutor (Inline Quiz)
+  $("ai-auto-toggle").addEventListener("change", (e) => {
+    const on = Boolean(e.target.checked);
+    setAiAutoExplain(on);
+    showToast(on ? "Đã bật tự động giải thích bằng AI" : "Đã tắt tự động — bấm nút để hỏi AI");
+    if (state.currentExam && state.session) {
+      const q = getCurrentQuestion();
+      const qKey = String(q.soCau);
+      const userVal = state.session.answers[qKey];
+      const showInstant = state.session.mode === "practice" && Boolean(state.session.checked[qKey]);
+      renderInlineAiTutor(state.currentExam, q, userVal, state.session.mode === "practice" && (showInstant || q.canKiemTra));
+    }
+  });
+
+  $("ai-inline-chips").querySelectorAll(".ai-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      if (!state.currentExam || !state.session) return;
+      const q = getCurrentQuestion();
+      const userVal = state.session.answers[String(q.soCau)];
+      const threadKey = getAiThreadKey(state.currentExam.id, q, userVal);
+      sendAiFollowup(state.currentExam, q, userVal, threadKey, chip.dataset.prompt);
+    });
+  });
+
+  $("ai-inline-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (!state.currentExam || !state.session) return;
+    const inp = $("ai-inline-input");
+    const txt = (inp.value || "").trim();
+    if (!txt) return;
+    inp.value = "";
+    const q = getCurrentQuestion();
+    const userVal = state.session.answers[String(q.soCau)];
+    const threadKey = getAiThreadKey(state.currentExam.id, q, userVal);
+    sendAiFollowup(state.currentExam, q, userVal, threadKey, txt);
+  });
+
+  // AI Tutor Drawer (Result Review)
+  $("btn-close-ai-drawer").addEventListener("click", closeAiDrawer);
+  $("ai-drawer-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("ai-drawer-backdrop")) closeAiDrawer();
+  });
+
+  $("ai-drawer-chips").querySelectorAll(".ai-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      if (!state.aiDrawerCtx) return;
+      const { exam, q, userVal, threadKey } = state.aiDrawerCtx;
+      sendAiFollowup(exam, q, userVal, threadKey, chip.dataset.prompt);
+    });
+  });
+
+  $("ai-drawer-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (!state.aiDrawerCtx) return;
+    const inp = $("ai-drawer-input");
+    const txt = (inp.value || "").trim();
+    if (!txt) return;
+    inp.value = "";
+    const { exam, q, userVal, threadKey } = state.aiDrawerCtx;
+    sendAiFollowup(exam, q, userVal, threadKey, txt);
+  });
+
   // Quiz
   $("btn-quiz-back").addEventListener("click", async () => {
     saveProgress();
@@ -2301,11 +2716,15 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (!$("ai-drawer-backdrop").classList.contains("hidden")) return closeAiDrawer();
       if (!$("subject-modal-backdrop").classList.contains("hidden")) return closeSubjectModal();
       if (!$("assign-modal-backdrop").classList.contains("hidden")) return closeAssignModal();
       if (!$("move-exam-backdrop").classList.contains("hidden")) return closeMoveExamModal();
       if (!$("palette-backdrop").classList.contains("hidden")) return closePalette();
     }
+    const tag = e.target && e.target.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (!$("ai-drawer-backdrop").classList.contains("hidden")) return;
     if (!$("view-quiz").classList.contains("active")) return;
     if (!$("palette-backdrop").classList.contains("hidden")) return;
     if (e.key === "ArrowLeft") $("btn-prev").click();
