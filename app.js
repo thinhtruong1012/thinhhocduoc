@@ -723,14 +723,9 @@ async function enterSignedInUser(supaUser) {
 
   await ensureManifest();
   await loadUserCloudData(supaUser.id);
+  setActiveExam(null);
   renderHome();
   showView("view-home");
-
-  const activeId = getActiveExam();
-  if (activeId && getProgress(activeId)) {
-    state.quizReturnView = "view-home";
-    startExam(activeId);
-  }
 }
 
 async function enterGuestMode() {
@@ -745,14 +740,9 @@ async function enterGuestMode() {
 
   await ensureManifest();
   loadGuestSubjects();
+  setActiveExam(null);
   renderHome();
   showView("view-home");
-
-  const activeId = getActiveExam();
-  if (activeId && getProgress(activeId)) {
-    state.quizReturnView = "view-home";
-    startExam(activeId);
-  }
 }
 
 function mapLoginError(err) {
