@@ -2457,3 +2457,307 @@ input {
 [data-theme="dark"] .sheet-backdrop {
   background: rgba(0, 0, 0, 0.65);
 }
+
+/* ========== COUNTDOWN TIMER ALERT STATES ========== */
+.quiz-timer.timer-warn {
+  display: inline-flex;
+  align-items: center;
+  background: var(--warn-soft);
+  color: var(--warn);
+  border: 1px solid var(--warn-border);
+  padding: 1px 8px;
+  border-radius: 999px;
+}
+
+.quiz-timer.timer-danger {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bad-soft);
+  color: var(--bad);
+  border: 1px solid var(--bad-border);
+  padding: 1px 8px;
+  border-radius: 999px;
+  animation: timerPulse 1s ease-in-out infinite;
+}
+
+@keyframes timerPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.62; }
+}
+
+/* ========== EXAM SETUP MODAL ========== */
+.exam-setup-panel {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.exam-setup-summary {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.exam-setup-summary strong {
+  color: var(--text);
+}
+
+.setup-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.preset-pill {
+  min-height: 34px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease, transform 0.1s ease;
+}
+
+.preset-pill:active {
+  transform: scale(0.97);
+}
+
+.preset-pill.active {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary-dark);
+}
+
+.setup-input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.setup-input-row input {
+  width: 112px;
+  flex-shrink: 0;
+  height: 44px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.setup-unit {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.setup-ai-toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 0.88rem;
+  color: var(--text);
+  line-height: 1.4;
+  cursor: pointer;
+  padding: 9px 11px;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  border: 1px solid rgba(15, 118, 110, 0.25);
+}
+
+.setup-ai-toggle input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--primary);
+  flex-shrink: 0;
+}
+
+.balance-profiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.balance-profiles.disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.balance-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 9px 6px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.12s ease, background 0.12s ease, transform 0.1s ease;
+}
+
+.balance-card:active {
+  transform: scale(0.97);
+}
+
+.balance-card.active {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.bc-title {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.balance-card.active .bc-title {
+  color: var(--primary-dark);
+}
+
+.bc-sub {
+  font-size: 0.68rem;
+  line-height: 1.25;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.exam-setup-preview {
+  margin-top: 6px;
+  padding: 9px 11px;
+  border-radius: 11px;
+  background: var(--surface-soft);
+  border: 1px dashed var(--border);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.exam-setup-preview strong {
+  color: var(--text);
+}
+
+/* ========== RESULT DIFFICULTY BREAKDOWN & BADGES ========== */
+.res-diff-box {
+  margin-top: 12px;
+  padding: 11px 12px;
+  border-radius: 14px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.res-diff-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.res-diff-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.res-diff-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 8px 6px;
+  border-radius: 11px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.rd-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.rd-val {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.rd-sub {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.res-diff-chip.diff-easy {
+  background: var(--ok-soft);
+  border-color: var(--ok-border);
+}
+.res-diff-chip.diff-easy .rd-label { color: var(--ok); }
+
+.res-diff-chip.diff-medium {
+  background: var(--warn-soft);
+  border-color: var(--warn-border);
+}
+.res-diff-chip.diff-medium .rd-label { color: var(--warn); }
+
+.res-diff-chip.diff-hard {
+  background: var(--bad-soft);
+  border-color: var(--bad-border);
+}
+.res-diff-chip.diff-hard .rd-label { color: var(--bad); }
+
+.badge-diff-easy {
+  background: var(--ok-soft);
+  color: var(--ok);
+  border: 1px solid var(--ok-border);
+}
+
+.badge-diff-medium {
+  background: var(--warn-soft);
+  color: var(--warn);
+  border: 1px solid var(--warn-border);
+}
+
+.badge-diff-hard {
+  background: var(--bad-soft);
+  color: var(--bad);
+  border: 1px solid var(--bad-border);
+}
+
+[data-theme="dark"] .setup-ai-toggle {
+  border-color: rgba(45, 212, 191, 0.35);
+}
+
+[data-theme="dark"] .balance-card.active {
+  border-color: #2dd4bf;
+}
+
+[data-theme="dark"] .res-diff-chip.diff-easy .rd-val,
+[data-theme="dark"] .res-diff-chip.diff-medium .rd-val,
+[data-theme="dark"] .res-diff-chip.diff-hard .rd-val {
+  color: #eaf2f6;
+}
+
+[data-theme="dark"] .badge-diff-easy {
+  color: #86efac;
+}
+
+[data-theme="dark"] .badge-diff-medium {
+  color: #fde68a;
+}
+
+[data-theme="dark"] .badge-diff-hard {
+  color: #fecaca;
+}

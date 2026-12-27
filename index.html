@@ -469,6 +469,11 @@
             </div>
           </div>
 
+          <div id="res-difficulty-box" class="res-diff-box hidden">
+            <div id="res-diff-title" class="res-diff-title"></div>
+            <div id="res-diff-grid" class="res-diff-grid"></div>
+          </div>
+
           <p id="res-review-note" class="res-review-note hidden"></p>
 
           <div class="result-actions">
@@ -657,6 +662,80 @@
         <form id="ai-drawer-form" class="ai-chat-form ai-drawer-form" novalidate>
           <input id="ai-drawer-input" type="text" placeholder="Hỏi thêm Mặp địt húi về câu này…" maxlength="500" autocomplete="off" />
           <button id="btn-ai-drawer-send" class="btn btn-primary ai-send-btn" type="submit">Gửi</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ========== MODAL CẤU HÌNH THI THỬ ========== -->
+    <div id="exam-setup-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel exam-setup-panel" role="dialog" aria-modal="true" aria-label="Cấu hình chế độ Thi thử">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3>⚙️ Cấu hình Thi thử</h3>
+          <button id="btn-close-exam-setup" class="icon-btn" type="button">Đóng</button>
+        </div>
+
+        <div id="exam-setup-summary" class="exam-setup-summary"></div>
+
+        <form id="form-exam-setup" class="modal-form" novalidate>
+          <div class="field-group">
+            <label for="exam-setup-count">Số câu muốn làm</label>
+            <div id="exam-count-presets" class="setup-presets"></div>
+            <div class="setup-input-row">
+              <input id="exam-setup-count" type="number" inputmode="numeric" min="1" max="200" value="20" required />
+              <span class="setup-unit">câu</span>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="exam-setup-minutes">Thời gian làm bài (đếm ngược)</label>
+            <div id="exam-time-presets" class="setup-presets">
+              <button class="preset-pill" type="button" data-min="5">5 phút</button>
+              <button class="preset-pill" type="button" data-min="10">10 phút</button>
+              <button class="preset-pill" type="button" data-min="15">15 phút</button>
+              <button class="preset-pill" type="button" data-min="20">20 phút</button>
+              <button class="preset-pill" type="button" data-min="30">30 phút</button>
+              <button class="preset-pill" type="button" data-min="45">45 phút</button>
+              <button class="preset-pill" type="button" data-min="60">60 phút</button>
+            </div>
+            <div class="setup-input-row">
+              <input id="exam-setup-minutes" type="number" inputmode="numeric" min="1" max="180" value="15" required />
+              <span class="setup-unit">phút (hết giờ tự nộp)</span>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="setup-ai-toggle">
+              <input id="exam-setup-ai-balance" type="checkbox" checked />
+              <span><strong>✨ Mặp địt húi cân bằng độ khó</strong> (tự phân loại Dễ / TB / Khó &amp; random đều)</span>
+            </label>
+
+            <div id="exam-balance-profiles" class="balance-profiles" role="radiogroup" aria-label="Tỷ lệ độ khó">
+              <button class="balance-card active" type="button" data-preset="balanced" aria-pressed="true">
+                <span class="bc-title">Cân bằng</span>
+                <span class="bc-sub">30% Dễ • 40% TB • 30% Khó</span>
+              </button>
+              <button class="balance-card" type="button" data-preset="gentle" aria-pressed="false">
+                <span class="bc-title">Ôn nhẹ</span>
+                <span class="bc-sub">50% Dễ • 35% TB • 15% Khó</span>
+              </button>
+              <button class="balance-card" type="button" data-preset="hard" aria-pressed="false">
+                <span class="bc-title">Thử thách</span>
+                <span class="bc-sub">15% Dễ • 35% TB • 50% Khó</span>
+              </button>
+            </div>
+
+            <div id="exam-setup-preview" class="exam-setup-preview"></div>
+          </div>
+
+          <div id="exam-setup-status" class="ai-loading hidden" role="status"></div>
+          <div id="exam-setup-error" class="alert-box alert-bad hidden" role="alert"></div>
+
+          <div class="sheet-footer">
+            <button id="btn-start-custom-exam" class="btn btn-primary btn-block" type="submit">
+              Bắt đầu thi thử
+            </button>
+          </div>
         </form>
       </div>
     </div>

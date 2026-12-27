@@ -10,8 +10,21 @@ const GUEST_FLAG_KEY = "tn_guest_mode";
 const ACTIVE_SESSION_KEY = "tn_active_exam_v2";
 const AI_AUTO_KEY = "tn_ai_auto_explain_v2";
 const THEME_KEY = "tn_theme_mode";
+const DIFF_CACHE_PREFIX = "tn_diff_cache_v1_";
 const AI_BOT_NAME = "Mặp địt húi";
 const USERNAME_RE = /^[a-z0-9_.-]{3,30}$/;
+
+const BALANCE_PRESETS = {
+  balanced: { label: "Cân bằng", ratios: { easy: 0.3, medium: 0.4, hard: 0.3 } },
+  gentle: { label: "Ôn nhẹ", ratios: { easy: 0.5, medium: 0.35, hard: 0.15 } },
+  hard: { label: "Thử thách", ratios: { easy: 0.15, medium: 0.35, hard: 0.5 } },
+};
+
+const DIFF_LABELS = {
+  easy: "Dễ",
+  medium: "Trung bình",
+  hard: "Khó",
+};
 
 const SUBJECT_ICONS = ["🧬", "💊", "🧪", "🦠", "🩺", "❤️", "🧠", "📚", "📝", "⭐"];
 const SUBJECT_COLORS = ["#0f766e", "#1d4ed8", "#4f46e5", "#be123c", "#b45309", "#047857"];
@@ -115,6 +128,11 @@ const state = {
   movingExamId: null,
   aiThreads: {}, // threadKey -> { interactionId, messages, loading, error, errorCode }
   aiDrawerCtx: null, // { exam, q, userVal, threadKey }
+  difficultyCache: {}, // examId -> { map, source }
+  examSetupPreset: "balanced",
+  examSetupBusy: false,
+  examSetupTimeTouched: false,
+  submittingExam: false,
 };
 
 const $ = (id) => document.getElementById(id);
@@ -1591,12 +1609,26 @@ function stopTimer() {
   }
 }
 
+function getCountdownRemainingSec(session) {
+  const totalSec = Number(session?.examConfig?.totalSec || 0);
+  if (session?.mode !== "exam" || totalSec <= 0) return null;
+  return Math.max(0, totalSec - (session.elapsedSec || 0));
+}
+
 function syncTimerDisplay() {
   const el = $("quiz-timer");
   if (!state.session) return;
+  el.classList.remove("timer-warn", "timer-danger");
   if (state.session.mode === "exam") {
     el.classList.remove("hidden");
-    el.textContent = formatTime(state.session.elapsedSec);
+    const rem = getCountdownRemainingSec(state.session);
+    if (rem !== null) {
+      el.textContent = `⏱ ${formatTime(rem)}`;
+      if (rem <= 60) el.classList.add("timer-danger");
+      else if (rem <= 120) el.classList.add("timer-warn");
+    } else {
+      el.textContent = formatTime(state.session.elapsedSec);
+    }
   } else {
     el.classList.add("hidden");
   }
@@ -1610,12 +1642,483 @@ function startTimerIfNeeded() {
     if (!state.session) return;
     state.session.elapsedSec = (state.session.elapsedSec || 0) + 1;
     if (state.session.mode === "exam") {
-      $("quiz-timer").textContent = formatTime(state.session.elapsedSec);
+      syncTimerDisplay();
+      const rem = getCountdownRemainingSec(state.session);
+      if (rem !== null && rem <= 0) {
+        stopTimer();
+        submitExam({ autoTimeout: true });
+        return;
+      }
     }
     if (state.session.elapsedSec % 10 === 0) {
       saveProgress();
     }
   }, 1000);
+}
+
+/* ---------- Difficulty Classification & Balanced Sampling ---------- */
+function shuffleArray(arr) {
+  const out = arr.slice();
+  for (let i = out.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = out[i];
+    out[i] = out[j];
+    out[j] = tmp;
+  }
+  return out;
+}
+
+function heuristicClassifyClient(q) {
+  let score = 0;
+  const stem = String(q?.noiDung || "").replace(/\s+/g, " ").trim();
+  const len = stem.length;
+
+  if (isMultiAnswer(q)) score += 3;
+  if (q?.hinhAnh) score += 2;
+  if ((q?.luaChon?.length || 4) >= 5) score += 1;
+
+  if (len > 170) score += 2;
+  else if (len > 105) score += 1;
+  else if (len < 55) score -= 1;
+
+  if (/bệnh nhân|lâm sàng|trường hợp|chẩn đoán|điều trị|xét nghiệm|phản ứng quá mẫn|tổ hợp/i.test(stem)) {
+    score += 2;
+  } else if (/cơ chế|tất cả đều đúng|ngoại trừ|không đúng|ngoài trừ|sai khi nói|phân biệt|so sánh/i.test(stem)) {
+    score += 1;
+  }
+
+  if (score >= 3) return "hard";
+  if (score >= 1) return "medium";
+  return "easy";
+}
+
+function countDiffMap(map) {
+  let easy = 0;
+  let medium = 0;
+  let hard = 0;
+  Object.values(map || {}).forEach((lvl) => {
+    if (lvl === "easy") easy += 1;
+    else if (lvl === "hard") hard += 1;
+    else medium += 1;
+  });
+  return { easy, medium, hard };
+}
+
+function readLocalDiffCache(examId) {
+  try {
+    const raw = localStorage.getItem(DIFF_CACHE_PREFIX + examId);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed.map !== "object") return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+function writeLocalDiffCache(examId, map, source) {
+  if (source !== "ai" && source !== "cache") return;
+  try {
+    localStorage.setItem(
+      DIFF_CACHE_PREFIX + examId,
+      JSON.stringify({ map, source, savedAt: Date.now() }),
+    );
+  } catch {}
+}
+
+function hasCompleteDiffCache(exam, map) {
+  if (!exam || !map) return false;
+  return exam.cauHoi.every((q) => {
+    const lvl = map[String(q.soCau)];
+    return lvl === "easy" || lvl === "medium" || lvl === "hard";
+  });
+}
+
+function getCachedExamDifficulty(exam) {
+  if (!exam) return null;
+  const mem = state.difficultyCache[exam.id];
+  if (mem && (mem.source === "ai" || mem.source === "cache") && hasCompleteDiffCache(exam, mem.map)) {
+    return mem;
+  }
+  const local = readLocalDiffCache(exam.id);
+  if (local && (local.source === "ai" || local.source === "cache") && hasCompleteDiffCache(exam, local.map)) {
+    state.difficultyCache[exam.id] = { map: local.map, source: local.source };
+    return state.difficultyCache[exam.id];
+  }
+  return null;
+}
+
+async function classifyExamQuestions(exam) {
+  const cached = getCachedExamDifficulty(exam);
+  if (cached) {
+    return { map: cached.map, source: "cache", counts: countDiffMap(cached.map) };
+  }
+
+  const buildHeuristicFallback = () => {
+    const map = {};
+    exam.cauHoi.forEach((q) => {
+      map[String(q.soCau)] = heuristicClassifyClient(q);
+    });
+    return { map, source: "heuristic", counts: countDiffMap(map) };
+  };
+
+  if (!SUPA_CFG.url || !SUPA_CFG.publishableKey) {
+    return buildHeuristicFallback();
+  }
+
+  try {
+    const questions = exam.cauHoi.map((q) => ({
+      soCau: Number(q.soCau),
+      noiDung: q.noiDung || "",
+      optionCount: Array.isArray(q.luaChon) ? q.luaChon.length : 4,
+      isMulti: isMultiAnswer(q),
+      hasImage: Boolean(q.hinhAnh),
+      canKiemTra: Boolean(q.canKiemTra),
+    }));
+
+    const res = await fetch(`${SUPA_CFG.url}/functions/v1/ai-tutor`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        apikey: SUPA_CFG.publishableKey,
+      },
+      body: JSON.stringify({
+        mode: "classify",
+        examId: exam.id,
+        monHoc: exam.monHoc || "",
+        tieuDe: exam.tieuDe || "",
+        questions,
+      }),
+    });
+
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data?.difficultyMap || typeof data.difficultyMap !== "object") {
+      return buildHeuristicFallback();
+    }
+
+    const map = {};
+    exam.cauHoi.forEach((q) => {
+      const k = String(q.soCau);
+      const v = data.difficultyMap[k];
+      if (v === "easy" || v === "medium" || v === "hard") {
+        map[k] = v;
+      } else {
+        map[k] = heuristicClassifyClient(q);
+      }
+    });
+
+    const source = data.source || "ai";
+    if (source === "ai" || source === "cache") {
+      state.difficultyCache[exam.id] = { map, source };
+      writeLocalDiffCache(exam.id, map, source);
+    }
+    return { map, source, counts: countDiffMap(map) };
+  } catch {
+    return buildHeuristicFallback();
+  }
+}
+
+function computeTargetQuotas(count, presetKey) {
+  const preset = BALANCE_PRESETS[presetKey] || BALANCE_PRESETS.balanced;
+  const levels = ["easy", "medium", "hard"];
+  const raw = levels.map((lvl) => {
+    const exact = count * preset.ratios[lvl];
+    return { lvl, floor: Math.floor(exact), frac: exact - Math.floor(exact) };
+  });
+  const quotas = {};
+  let sum = 0;
+  raw.forEach((r) => {
+    quotas[r.lvl] = r.floor;
+    sum += r.floor;
+  });
+  raw
+    .slice()
+    .sort((a, b) => b.frac - a.frac)
+    .forEach((r) => {
+      if (sum < count) {
+        quotas[r.lvl] += 1;
+        sum += 1;
+      }
+    });
+  return quotas;
+}
+
+function pickBalancedRandomIndices(exam, count, presetKey, diffMap, useAiBalance) {
+  const gradable = [];
+  const reviewOnly = [];
+  exam.cauHoi.forEach((q, idx) => {
+    if (q.canKiemTra) reviewOnly.push(idx);
+    else gradable.push(idx);
+  });
+
+  const targetCount = Math.max(1, Math.min(count, exam.cauHoi.length));
+  let pool;
+  if (targetCount <= gradable.length) {
+    pool = gradable;
+  } else {
+    pool = gradable.concat(shuffleArray(reviewOnly).slice(0, targetCount - gradable.length));
+  }
+
+  if (!useAiBalance || !diffMap) {
+    return { indices: shuffleArray(pool).slice(0, targetCount), actualCounts: null };
+  }
+
+  const buckets = { easy: [], medium: [], hard: [] };
+  pool.forEach((idx) => {
+    const q = exam.cauHoi[idx];
+    const lvl = diffMap[String(q.soCau)] || "medium";
+    if (buckets[lvl]) buckets[lvl].push(idx);
+    else buckets.medium.push(idx);
+  });
+
+  buckets.easy = shuffleArray(buckets.easy);
+  buckets.medium = shuffleArray(buckets.medium);
+  buckets.hard = shuffleArray(buckets.hard);
+
+  const quotas = computeTargetQuotas(targetCount, presetKey);
+  const selected = [];
+  const leftovers = [];
+
+  ["easy", "medium", "hard"].forEach((lvl) => {
+    const list = buckets[lvl];
+    const take = Math.min(quotas[lvl] || 0, list.length);
+    for (let i = 0; i < take; i += 1) selected.push(list[i]);
+    for (let i = take; i < list.length; i += 1) leftovers.push(list[i]);
+  });
+
+  const shuffledLeft = shuffleArray(leftovers);
+  for (let i = 0; i < shuffledLeft.length && selected.length < targetCount; i += 1) {
+    selected.push(shuffledLeft[i]);
+  }
+
+  const actualCounts = { easy: 0, medium: 0, hard: 0 };
+  selected.forEach((idx) => {
+    const lvl = diffMap[String(exam.cauHoi[idx].soCau)] || "medium";
+    if (actualCounts[lvl] !== undefined) actualCounts[lvl] += 1;
+    else actualCounts.medium += 1;
+  });
+
+  return { indices: shuffleArray(selected), actualCounts };
+}
+
+/* ---------- Exam Setup Modal ---------- */
+function suggestExamMinutes(count) {
+  const est = Math.max(1, Math.round(count * 0.75));
+  const snaps = [5, 10, 15, 20, 30, 45, 60];
+  for (const s of snaps) {
+    if (Math.abs(s - est) <= 2) return s;
+  }
+  return Math.min(180, est);
+}
+
+function syncPresetPillStates() {
+  const curCount = Number($("exam-setup-count").value || 0);
+  const curMin = Number($("exam-setup-minutes").value || 0);
+  $("exam-count-presets").querySelectorAll(".preset-pill").forEach((btn) => {
+    btn.classList.toggle("active", Number(btn.dataset.count) === curCount);
+  });
+  $("exam-time-presets").querySelectorAll(".preset-pill").forEach((btn) => {
+    btn.classList.toggle("active", Number(btn.dataset.min) === curMin);
+  });
+  const aiOn = Boolean($("exam-setup-ai-balance").checked);
+  $("exam-balance-profiles").classList.toggle("disabled", !aiOn);
+  $("exam-balance-profiles").querySelectorAll(".balance-card").forEach((btn) => {
+    const active = btn.dataset.preset === state.examSetupPreset;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+}
+
+function updateExamSetupPreview() {
+  const exam = state.currentExam;
+  const preview = $("exam-setup-preview");
+  if (!exam || !preview) return;
+
+  const total = exam.cauHoi.length;
+  const rawCount = Number($("exam-setup-count").value || 0);
+  const count = Math.max(1, Math.min(total, Number.isFinite(rawCount) ? Math.floor(rawCount) : 1));
+  const aiOn = Boolean($("exam-setup-ai-balance").checked);
+  const cached = getCachedExamDifficulty(exam);
+
+  if (!aiOn) {
+    preview.innerHTML =
+      `Hệ thống sẽ <strong>chọn ngẫu nhiên ${count} câu</strong> trong đề (không phân tầng độ khó AI).`;
+    syncPresetPillStates();
+    return;
+  }
+
+  const q = computeTargetQuotas(count, state.examSetupPreset);
+  const cacheNote = cached
+    ? `<span> • Đã có dữ liệu độ khó từ ${AI_BOT_NAME} (vào thi ngay).</span>`
+    : `<span> • Lần đầu sẽ nhờ ${AI_BOT_NAME} phân tích &amp; lưu lại cho mọi lần sau.</span>`;
+
+  preview.innerHTML =
+    `Dự kiến: <strong>${q.easy} Dễ</strong> • <strong>${q.medium} Trung bình</strong> • <strong>${q.hard} Khó</strong> (trộn ngẫu nhiên)${cacheNote}`;
+  syncPresetPillStates();
+}
+
+function openExamSetupModal() {
+  const exam = state.currentExam;
+  if (!exam || state.examSetupBusy) return;
+
+  const total = exam.cauHoi.length;
+  const gradable = exam.cauHoi.filter((q) => !q.canKiemTra).length;
+  const curCfg = state.session && state.session.examId === exam.id ? state.session.examConfig : null;
+
+  state.examSetupTimeTouched = false;
+  state.examSetupPreset = curCfg?.preset && BALANCE_PRESETS[curCfg.preset] ? curCfg.preset : "balanced";
+
+  const summaryExtra = gradable < total
+    ? ` (${gradable} câu tính điểm, ưu tiên bốc trước)`
+    : "";
+  $("exam-setup-summary").innerHTML =
+    `<strong>${escapeHtml(exam.nhan)} — ${escapeHtml(exam.tieuDe)}</strong> • ${total} câu${summaryExtra}`;
+
+  const presetsWrap = $("exam-count-presets");
+  const candidates = [10, 20, 30, 40, 50].filter((n) => n < total);
+  const countPills = candidates.map(
+    (n) => `<button class="preset-pill" type="button" data-count="${n}">${n} câu</button>`,
+  );
+  countPills.push(`<button class="preset-pill" type="button" data-count="${total}">Tất cả (${total})</button>`);
+  presetsWrap.innerHTML = countPills.join("");
+  presetsWrap.querySelectorAll(".preset-pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const n = Number(btn.dataset.count);
+      $("exam-setup-count").value = String(n);
+      if (!state.examSetupTimeTouched) {
+        $("exam-setup-minutes").value = String(suggestExamMinutes(n));
+      }
+      updateExamSetupPreview();
+    });
+  });
+
+  const defaultCount = curCfg?.count
+    ? Math.max(1, Math.min(total, Number(curCfg.count)))
+    : Math.min(20, total);
+  const defaultMin = curCfg?.durationMin
+    ? Math.max(1, Math.min(180, Number(curCfg.durationMin)))
+    : suggestExamMinutes(defaultCount);
+
+  const countInput = $("exam-setup-count");
+  countInput.max = String(total);
+  countInput.value = String(defaultCount);
+  $("exam-setup-minutes").value = String(defaultMin);
+  $("exam-setup-ai-balance").checked = curCfg ? Boolean(curCfg.useAiBalance) : true;
+
+  $("exam-setup-status").classList.add("hidden");
+  $("exam-setup-status").innerHTML = "";
+  $("exam-setup-error").classList.add("hidden");
+  $("exam-setup-error").textContent = "";
+  $("btn-start-custom-exam").disabled = false;
+  $("btn-start-custom-exam").textContent = "Bắt đầu thi thử";
+
+  updateExamSetupPreview();
+  setBackdropVisible("exam-setup-backdrop", true);
+}
+
+function closeExamSetupModal() {
+  if (state.examSetupBusy) return;
+  setBackdropVisible("exam-setup-backdrop", false);
+}
+
+async function handleExamSetupSubmit(e) {
+  e.preventDefault();
+  const exam = state.currentExam;
+  if (!exam || state.examSetupBusy) return;
+
+  const total = exam.cauHoi.length;
+  const count = Math.floor(Number($("exam-setup-count").value));
+  const minutes = Math.floor(Number($("exam-setup-minutes").value));
+  const useAiBalance = Boolean($("exam-setup-ai-balance").checked);
+  const errEl = $("exam-setup-error");
+  const statusEl = $("exam-setup-status");
+  const startBtn = $("btn-start-custom-exam");
+
+  errEl.classList.add("hidden");
+  if (!Number.isFinite(count) || count < 1 || count > total) {
+    errEl.textContent = `Số câu phải từ 1 đến ${total}.`;
+    errEl.classList.remove("hidden");
+    return;
+  }
+  if (!Number.isFinite(minutes) || minutes < 1 || minutes > 180) {
+    errEl.textContent = "Thời gian làm bài phải từ 1 đến 180 phút.";
+    errEl.classList.remove("hidden");
+    return;
+  }
+
+  let diffRes = null;
+  if (useAiBalance) {
+    const cached = getCachedExamDifficulty(exam);
+    if (!cached) {
+      state.examSetupBusy = true;
+      startBtn.disabled = true;
+      startBtn.textContent = "Đang cân bằng đề…";
+      statusEl.innerHTML =
+        `<span class="ai-dots" aria-hidden="true"><span></span><span></span><span></span></span>` +
+        `<span>${AI_BOT_NAME} đang phân tích độ khó các câu trong đề…</span>`;
+      statusEl.classList.remove("hidden");
+    }
+
+    try {
+      diffRes = await classifyExamQuestions(exam);
+    } finally {
+      state.examSetupBusy = false;
+      startBtn.disabled = false;
+      startBtn.textContent = "Bắt đầu thi thử";
+      statusEl.classList.add("hidden");
+    }
+  }
+
+  const presetKey = useAiBalance ? state.examSetupPreset : "random";
+  const picked = pickBalancedRandomIndices(
+    exam,
+    count,
+    state.examSetupPreset,
+    diffRes ? diffRes.map : null,
+    useAiBalance,
+  );
+
+  stopTimer();
+  state.session = {
+    examId: exam.id,
+    mode: "exam",
+    indices: picked.indices,
+    answers: {},
+    checked: {},
+    flags: {},
+    currentIdx: 0,
+    elapsedSec: 0,
+    isRetryWrong: false,
+    isCustomExam: true,
+    examConfig: {
+      count: picked.indices.length,
+      durationMin: minutes,
+      totalSec: minutes * 60,
+      preset: presetKey,
+      useAiBalance,
+      source: useAiBalance && diffRes ? diffRes.source : "random",
+      actualCounts: picked.actualCounts,
+    },
+    difficultyMap: diffRes ? diffRes.map : null,
+    updatedAt: Date.now(),
+  };
+
+  saveProgress();
+  setActiveExam(exam.id);
+  closeExamSetupModal();
+  showView("view-quiz");
+  renderQuestion();
+  startTimerIfNeeded();
+
+  if (useAiBalance && picked.actualCounts) {
+    const ac = picked.actualCounts;
+    const tag = diffRes?.source === "heuristic" ? " (phân loại nhanh)" : "";
+    showToast(
+      `Đề Thi thử ${picked.indices.length} câu (${ac.easy} Dễ • ${ac.medium} TB • ${ac.hard} Khó)${tag} — ${minutes} phút!`,
+    );
+  } else {
+    showToast(`Đã tạo đề ngẫu nhiên ${picked.indices.length} câu — ${minutes} phút!`);
+  }
 }
 
 /* ---------- Start / Reset Exam ---------- */
@@ -1641,6 +2144,9 @@ async function startExam(examId, opts = {}) {
         currentIdx: 0,
         elapsedSec: 0,
         isRetryWrong: Boolean(opts.isRetryWrong),
+        isCustomExam: false,
+        examConfig: null,
+        difficultyMap: null,
         updatedAt: Date.now(),
       };
       saveProgress();
@@ -1649,6 +2155,13 @@ async function startExam(examId, opts = {}) {
     setActiveExam(examId);
     showView("view-quiz");
     renderQuestion();
+
+    const rem = getCountdownRemainingSec(state.session);
+    if (state.session.mode === "exam" && rem !== null && rem <= 0) {
+      stopTimer();
+      submitExam({ autoTimeout: true });
+      return;
+    }
     startTimerIfNeeded();
   } catch (err) {
     showToast("Không mở được đề: " + err.message);
@@ -1656,12 +2169,17 @@ async function startExam(examId, opts = {}) {
 }
 
 function switchMode(newMode) {
-  if (!state.session || state.session.mode === newMode) return;
+  if (!state.session) return;
+  if (newMode === "exam") {
+    openExamSetupModal();
+    return;
+  }
+  if (state.session.mode === newMode) return;
   state.session.mode = newMode;
   saveProgress();
   syncTimerDisplay();
   renderQuestion();
-  showToast(newMode === "exam" ? "Đã chuyển sang Thi thử" : "Đã chuyển sang Luyện tập");
+  showToast("Đã chuyển sang Luyện tập");
 }
 
 function getCurrentQuestion() {
@@ -1684,7 +2202,19 @@ function renderQuestion() {
   $("mode-exam").classList.toggle("active", session.mode === "exam");
   $("mode-practice").setAttribute("aria-selected", session.mode === "practice");
   $("mode-exam").setAttribute("aria-selected", session.mode === "exam");
-  $("quiz-subset-badge").classList.toggle("hidden", !session.isRetryWrong);
+
+  const subsetBadge = $("quiz-subset-badge");
+  if (session.isRetryWrong) {
+    subsetBadge.textContent = "Làm lại câu sai";
+    subsetBadge.classList.remove("hidden");
+  } else if (session.isCustomExam) {
+    subsetBadge.textContent = session.examConfig?.useAiBalance
+      ? `Thi thử AI • ${total} câu`
+      : `Thi thử • ${total} câu`;
+    subsetBadge.classList.remove("hidden");
+  } else {
+    subsetBadge.classList.add("hidden");
+  }
 
   const answeredCnt = session.indices.filter((ri) => {
     const item = exam.cauHoi[ri];
@@ -1697,7 +2227,8 @@ function renderQuestion() {
   $("palette-count").textContent = `${answeredCnt}/${total}`;
   $("progress-fill").style.width = `${Math.round(((pos + 1) / total) * 100)}%`;
 
-  $("q-number-badge").textContent = session.isRetryWrong
+  const useSeqNum = Boolean(session.isRetryWrong || session.isCustomExam);
+  $("q-number-badge").textContent = useSeqNum
     ? `Câu ${pos + 1} (gốc ${q.soCau})`
     : `Câu ${q.soCau}`;
   $("q-orig-badge").textContent = q.nhanGoc || "";
@@ -2234,7 +2765,8 @@ function renderPalette() {
         cls.push("answered");
       }
 
-      return `<button class="${cls.join(" ")}" type="button" data-pos="${pos}">${session.isRetryWrong ? pos + 1 : q.soCau}</button>`;
+      const useSeqNum = Boolean(session.isRetryWrong || session.isCustomExam);
+      return `<button class="${cls.join(" ")}" type="button" data-pos="${pos}">${useSeqNum ? pos + 1 : q.soCau}</button>`;
     })
     .filter(Boolean);
 
@@ -2253,103 +2785,175 @@ function renderPalette() {
 }
 
 /* ---------- Submit & Results ---------- */
-async function submitExam() {
+async function submitExam(opts = {}) {
   const { currentExam: exam, session } = state;
-  if (!exam || !session) return;
+  if (!exam || !session || state.submittingExam) return;
 
-  const unanswered = session.indices.filter((ri) => {
-    const v = session.answers[String(exam.cauHoi[ri].soCau)];
-    return !(Array.isArray(v) ? v.length > 0 : Boolean(v));
-  }).length;
+  const isAutoTimeout = Boolean(opts && opts.autoTimeout === true);
 
-  if (unanswered > 0 && !confirm(`Bạn còn ${unanswered} câu chưa trả lời. Vẫn nộp bài nhé?`)) {
-    return;
+  if (!isAutoTimeout) {
+    const unanswered = session.indices.filter((ri) => {
+      const v = session.answers[String(exam.cauHoi[ri].soCau)];
+      return !(Array.isArray(v) ? v.length > 0 : Boolean(v));
+    }).length;
+
+    if (unanswered > 0 && !confirm(`Bạn còn ${unanswered} câu chưa trả lời. Vẫn nộp bài nhé?`)) {
+      return;
+    }
   }
 
-  closePalette();
-  stopTimer();
+  state.submittingExam = true;
+  try {
+    closePalette();
+    stopTimer();
 
-  let correct = 0;
-  let wrong = 0;
-  let skip = 0;
-  let reviewCount = 0;
-  const wrongIndices = [];
-  const items = [];
-
-  session.indices.forEach((ri, pos) => {
-    const q = exam.cauHoi[ri];
-    const qKey = String(q.soCau);
-    const userVal = session.answers[qKey];
-    const hasAns = Array.isArray(userVal) ? userVal.length > 0 : Boolean(userVal);
-    let status = "skip";
-
-    if (q.canKiemTra) {
-      reviewCount += 1;
-      status = "review";
-    } else if (!hasAns) {
-      skip += 1;
-      status = "skip";
-      wrongIndices.push(ri);
-    } else if (isAnswerCorrect(q, userVal)) {
-      correct += 1;
-      status = "correct";
-    } else {
-      wrong += 1;
-      status = "wrong";
-      wrongIndices.push(ri);
+    if (isAutoTimeout) {
+      showToast("⏰ Hết giờ! Hệ thống đã tự động nộp bài.");
     }
 
-    items.push({
-      pos: pos + 1,
-      realIdx: ri,
-      q,
-      userVal,
-      status,
-      flagged: Boolean(session.flags[qKey]),
+    let correct = 0;
+    let wrong = 0;
+    let skip = 0;
+    let reviewCount = 0;
+    const wrongIndices = [];
+    const items = [];
+
+    session.indices.forEach((ri, pos) => {
+      const q = exam.cauHoi[ri];
+      const qKey = String(q.soCau);
+      const userVal = session.answers[qKey];
+      const hasAns = Array.isArray(userVal) ? userVal.length > 0 : Boolean(userVal);
+      let status = "skip";
+
+      if (q.canKiemTra) {
+        reviewCount += 1;
+        status = "review";
+      } else if (!hasAns) {
+        skip += 1;
+        status = "skip";
+        wrongIndices.push(ri);
+      } else if (isAnswerCorrect(q, userVal)) {
+        correct += 1;
+        status = "correct";
+      } else {
+        wrong += 1;
+        status = "wrong";
+        wrongIndices.push(ri);
+      }
+
+      items.push({
+        pos: pos + 1,
+        realIdx: ri,
+        q,
+        userVal,
+        status,
+        flagged: Boolean(session.flags[qKey]),
+      });
     });
-  });
 
-  const totalGradable = correct + wrong + skip;
-  const score = totalGradable > 0 ? Math.round(((correct / totalGradable) * 10) * 10) / 10 : 0;
+    const totalGradable = correct + wrong + skip;
+    const score = totalGradable > 0 ? Math.round(((correct / totalGradable) * 10) * 10) / 10 : 0;
+    const totalSecLimit = Number(session.examConfig?.totalSec || 0);
+    const durationSec = isAutoTimeout && totalSecLimit > 0
+      ? totalSecLimit
+      : session.elapsedSec || 0;
 
-  const entry = {
-    examId: exam.id,
-    nhan: exam.nhan,
-    tieuDe: exam.tieuDe,
-    mode: session.mode,
-    isRetryWrong: session.isRetryWrong,
-    score,
-    correct,
-    wrong,
-    skip,
-    reviewCount,
-    totalGradable,
-    durationSec: session.elapsedSec || 0,
-    timestamp: Date.now(),
-  };
+    const entry = {
+      examId: exam.id,
+      nhan: exam.nhan,
+      tieuDe: exam.tieuDe,
+      mode: session.mode,
+      isRetryWrong: session.isRetryWrong,
+      score,
+      correct,
+      wrong,
+      skip,
+      reviewCount,
+      totalGradable,
+      durationSec,
+      timestamp: Date.now(),
+    };
 
-  clearProgress(exam.id);
-  setActiveExam(null);
-  await addHistory(entry);
-  await flushProgressNow();
+    const savedExamConfig = session.examConfig || null;
+    const savedDiffMap = session.difficultyMap || state.difficultyCache[exam.id]?.map || null;
 
-  state.lastResult = { exam, entry, items, wrongIndices };
-  state.reviewFilter = "all";
-  renderResult();
-  showView("view-result");
+    clearProgress(exam.id);
+    setActiveExam(null);
+    await addHistory(entry);
+    await flushProgressNow();
+
+    state.lastResult = {
+      exam,
+      entry,
+      items,
+      wrongIndices,
+      examConfig: savedExamConfig,
+      difficultyMap: savedDiffMap,
+      autoTimeout: isAutoTimeout,
+    };
+    state.reviewFilter = "all";
+    renderResult();
+    showView("view-result");
+  } finally {
+    state.submittingExam = false;
+  }
 }
 
 function renderResult() {
-  const { exam, entry, items, wrongIndices } = state.lastResult;
+  const { exam, entry, items, wrongIndices, examConfig, difficultyMap, autoTimeout } = state.lastResult;
   $("result-exam-name").textContent = `${exam.nhan} — ${exam.tieuDe}${entry.isRetryWrong ? " (Làm lại câu sai)" : ""}`;
   $("result-score").textContent = entry.score.toFixed(1);
   $("result-score-sub").textContent = `/ 10 điểm (${entry.correct}/${entry.totalGradable} câu tính điểm)`;
-  $("result-mode-tag").textContent = entry.mode === "exam" ? "Thi thử" : "Luyện tập";
+
+  let modeTagText = entry.mode === "exam" ? "Thi thử" : "Luyện tập";
+  if (entry.mode === "exam" && examConfig) {
+    const presetLabel = examConfig.useAiBalance
+      ? `Cân bằng ${BALANCE_PRESETS[examConfig.preset]?.label || "AI"}`
+      : "Ngẫu nhiên";
+    modeTagText = `Thi thử • ${presetLabel} • ${examConfig.count} câu${autoTimeout ? " • Hết giờ" : ""}`;
+  }
+  $("result-mode-tag").textContent = modeTagText;
 
   $("res-correct").textContent = entry.correct;
   $("res-wrong").textContent = entry.wrong;
   $("res-skip").textContent = entry.skip;
   $("res-time").textContent = formatTime(entry.durationSec);
+
+  const diffBox = $("res-difficulty-box");
+  if (difficultyMap && examConfig?.useAiBalance) {
+    const stats = {
+      easy: { ok: 0, total: 0 },
+      medium: { ok: 0, total: 0 },
+      hard: { ok: 0, total: 0 },
+    };
+    items.forEach((it) => {
+      if (it.status === "review") return;
+      const lvl = difficultyMap[String(it.q.soCau)];
+      if (!lvl || !stats[lvl]) return;
+      stats[lvl].total += 1;
+      if (it.status === "correct") stats[lvl].ok += 1;
+    });
+    const srcLabel = examConfig.source === "heuristic"
+      ? "Phân loại độ khó nhanh (dự phòng)"
+      : `Cân bằng độ khó bởi ✨ ${AI_BOT_NAME}`;
+    $("res-diff-title").textContent = srcLabel;
+    $("res-diff-grid").innerHTML = ["easy", "medium", "hard"]
+      .map((lvl) => {
+        const s = stats[lvl];
+        const pct = s.total > 0 ? `${Math.round((s.ok / s.total) * 100)}%` : "—";
+        return `
+          <div class="res-diff-chip diff-${lvl}">
+            <span class="rd-label">${DIFF_LABELS[lvl]}</span>
+            <span class="rd-val">${s.ok}/${s.total}</span>
+            <span class="rd-sub">${pct} đúng</span>
+          </div>
+        `;
+      })
+      .join("");
+    diffBox.classList.remove("hidden");
+  } else {
+    diffBox.classList.add("hidden");
+  }
 
   const noteEl = $("res-review-note");
   if (entry.reviewCount > 0) {
@@ -2366,6 +2970,8 @@ function renderResult() {
   } else {
     retryBtn.classList.add("hidden");
   }
+
+  $("btn-retry-all").textContent = entry.mode === "exam" ? "Thi thử đề mới" : "Làm lại cả đề";
 
   document.querySelectorAll("#review-filters .pill").forEach((p) => {
     p.classList.toggle("active", p.dataset.filter === state.reviewFilter);
@@ -2409,6 +3015,10 @@ function renderReviewList(items) {
           ? `<span class="badge badge-neutral">Bỏ trống</span>`
           : `<span class="badge badge-warn">Cần kiểm tra</span>`;
       const flagB = it.flagged ? `<span class="badge badge-warn">⚑ Phân vân</span>` : "";
+      const diffLvl = state.lastResult?.difficultyMap?.[String(q.soCau)];
+      const diffB = diffLvl && DIFF_LABELS[diffLvl]
+        ? `<span class="badge badge-diff-${diffLvl}">${DIFF_LABELS[diffLvl]}</span>`
+        : "";
 
       const userArr = normalizeAnswerList(it.userVal);
       const userText = userArr.length
@@ -2429,6 +3039,7 @@ function renderReviewList(items) {
             <span class="badge badge-primary">Câu ${q.soCau}</span>
             ${q.nhanGoc ? `<span class="badge badge-neutral">${escapeHtml(q.nhanGoc)}</span>` : ""}
             ${badge}
+            ${diffB}
             ${flagB}
           </div>
           <div class="rv-stem">${escapeHtml(q.noiDung)}</div>
@@ -2649,6 +3260,10 @@ function bindEvents() {
 
   $("btn-quiz-reset").addEventListener("click", async () => {
     if (!state.session) return;
+    if (state.session.mode === "exam") {
+      openExamSetupModal();
+      return;
+    }
     if (confirm("Xoá bài đang làm và bắt đầu lại từ Câu 1?")) {
       const mode = state.session.mode;
       const examId = state.session.examId;
@@ -2661,6 +3276,38 @@ function bindEvents() {
 
   $("mode-practice").addEventListener("click", () => switchMode("practice"));
   $("mode-exam").addEventListener("click", () => switchMode("exam"));
+
+  // Exam Setup Modal
+  $("btn-close-exam-setup").addEventListener("click", closeExamSetupModal);
+  $("exam-setup-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("exam-setup-backdrop")) closeExamSetupModal();
+  });
+  $("exam-setup-count").addEventListener("input", () => {
+    const n = Number($("exam-setup-count").value || 0);
+    if (!state.examSetupTimeTouched && Number.isFinite(n) && n >= 1) {
+      $("exam-setup-minutes").value = String(suggestExamMinutes(n));
+    }
+    updateExamSetupPreview();
+  });
+  $("exam-setup-minutes").addEventListener("input", () => {
+    state.examSetupTimeTouched = true;
+    syncPresetPillStates();
+  });
+  $("exam-time-presets").querySelectorAll(".preset-pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.examSetupTimeTouched = true;
+      $("exam-setup-minutes").value = String(Number(btn.dataset.min));
+      syncPresetPillStates();
+    });
+  });
+  $("exam-setup-ai-balance").addEventListener("change", updateExamSetupPreview);
+  $("exam-balance-profiles").querySelectorAll(".balance-card").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.examSetupPreset = btn.dataset.preset;
+      updateExamSetupPreview();
+    });
+  });
+  $("form-exam-setup").addEventListener("submit", handleExamSetupSubmit);
 
   $("btn-flag").addEventListener("click", () => {
     const q = getCurrentQuestion();
@@ -2730,6 +3377,11 @@ function bindEvents() {
 
   $("btn-retry-all").addEventListener("click", () => {
     if (!state.lastResult) return;
+    if (state.lastResult.entry.mode === "exam") {
+      state.currentExam = state.lastResult.exam;
+      openExamSetupModal();
+      return;
+    }
     startExam(state.lastResult.exam.id, {
       fresh: true,
       mode: state.lastResult.entry.mode,
@@ -2746,6 +3398,7 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (!$("exam-setup-backdrop").classList.contains("hidden")) return closeExamSetupModal();
       if (!$("ai-drawer-backdrop").classList.contains("hidden")) return closeAiDrawer();
       if (!$("subject-modal-backdrop").classList.contains("hidden")) return closeSubjectModal();
       if (!$("assign-modal-backdrop").classList.contains("hidden")) return closeAssignModal();
@@ -2754,6 +3407,7 @@ function bindEvents() {
     }
     const tag = e.target && e.target.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (!$("exam-setup-backdrop").classList.contains("hidden")) return;
     if (!$("ai-drawer-backdrop").classList.contains("hidden")) return;
     if (!$("view-quiz").classList.contains("active")) return;
     if (!$("palette-backdrop").classList.contains("hidden")) return;
