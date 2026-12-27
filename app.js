@@ -9,6 +9,7 @@ const REMEMBER_KEY = "tn_remember_me";
 const GUEST_FLAG_KEY = "tn_guest_mode";
 const ACTIVE_SESSION_KEY = "tn_active_exam_v2";
 const AI_AUTO_KEY = "tn_ai_auto_explain_v2";
+const AI_EXPLAIN_CACHE_KEY = "tn_ai_explain_cache_v1";
 const THEME_KEY = "tn_theme_mode";
 const DIFF_CACHE_PREFIX = "tn_diff_cache_v1_";
 const AI_BOT_NAME = "Mặp địt húi quắc";
@@ -2625,6 +2626,44 @@ function setAiAutoExplain(flag) {
   } catch {}
 }
 
+function readAiExplainCache(threadKey) {
+  try {
+    const raw = localStorage.getItem(AI_EXPLAIN_CACHE_KEY);
+    if (!raw) return null;
+    const map = JSON.parse(raw);
+    const entry = map && typeof map === "object" ? map[threadKey] : null;
+    if (entry && typeof entry.reply === "string" && entry.reply.trim()) {
+      return { reply: entry.reply, interactionId: entry.interactionId || null };
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+function writeAiExplainCache(threadKey, reply, interactionId) {
+  const clean = String(reply || "").trim();
+  if (!clean) return;
+  try {
+    const raw = localStorage.getItem(AI_EXPLAIN_CACHE_KEY);
+    const map = raw ? JSON.parse(raw) : {};
+    const safeMap = map && typeof map === "object" ? map : {};
+    safeMap[threadKey] = {
+      reply: clean,
+      interactionId: interactionId || null,
+      ts: Date.now(),
+    };
+    const keys = Object.keys(safeMap);
+    if (keys.length > 120) {
+      keys
+        .sort((a, b) => (safeMap[a]?.ts || 0) - (safeMap[b]?.ts || 0))
+        .slice(0, keys.length - 120)
+        .forEach((k) => { delete safeMap[k]; });
+    }
+    localStorage.setItem(AI_EXPLAIN_CACHE_KEY, JSON.stringify(safeMap));
+  } catch {}
+}
+
 function getAiThreadKey(examId, q, userVal) {
   const ansKey = normalizeAnswerList(userVal).join(",") || "none";
   return `${examId}:${q.soCau}:${ansKey}`;
@@ -2730,17 +2769,30 @@ function refreshAiSurfaces(threadKey) {
 }
 
 async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage = "" }) {
+  const thread = getOrCreateAiThread(threadKey);
+  if (thread.loading) return;
+
+  if (mode === "explain") {
+    const cached = readAiExplainCache(threadKey);
+    if (cached) {
+      thread.loading = false;
+      thread.error = null;
+      thread.errorCode = null;
+      thread.lastFailedUserMessage = null;
+      thread.interactionId = cached.interactionId;
+      thread.messages = [{ role: "assistant", text: cached.reply }];
+      refreshAiSurfaces(threadKey);
+      return;
+    }
+  }
+
   if (!SUPA_CFG.url || !SUPA_CFG.publishableKey) {
-    const t = getOrCreateAiThread(threadKey);
-    t.loading = false;
-    t.error = "Chưa cấu hình máy chủ Supabase để gọi AI.";
-    t.errorCode = "MISSING_CONFIG";
+    thread.loading = false;
+    thread.error = "Chưa cấu hình máy chủ Supabase để gọi AI.";
+    thread.errorCode = "MISSING_CONFIG";
     refreshAiSurfaces(threadKey);
     return;
   }
-
-  const thread = getOrCreateAiThread(threadKey);
-  if (thread.loading) return;
 
   thread.loading = true;
   thread.error = null;
@@ -2749,6 +2801,20 @@ async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage =
     thread.messages.push({ role: "user", text: userMessage });
   }
   refreshAiSurfaces(threadKey);
+
+  let rafPending = false;
+  const scheduleRefresh = () => {
+    if (rafPending) return;
+    rafPending = true;
+    const run = () => {
+      rafPending = false;
+      refreshAiSurfaces(threadKey);
+    };
+    if (typeof requestAnimationFrame === "function") requestAnimationFrame(run);
+    else setTimeout(run, 16);
+  };
+
+  let streamMsg = null;
 
   try {
     const history = thread.messages.slice(0, mode === "chat" ? -1 : undefined).slice(-8);
@@ -2760,6 +2826,7 @@ async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage =
       },
       body: JSON.stringify({
         mode,
+        stream: true,
         question: buildAiQuestionPayload(exam, q, userVal),
         userMessage,
         previousInteractionId: mode === "chat" ? thread.interactionId : null,
@@ -2767,13 +2834,70 @@ async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage =
       }),
     });
 
+    const ct = (res.headers.get("content-type") || "").toLowerCase();
+    if (res.ok && ct.includes("text/event-stream") && res.body) {
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = "";
+
+      const handleLine = (rawLine) => {
+        const line = rawLine.trim();
+        if (!line.startsWith("data:")) return;
+        const payload = line.slice(5).trim();
+        if (!payload || payload === "[DONE]") return;
+        try {
+          const evt = JSON.parse(payload);
+          if (evt.type === "delta" && typeof evt.text === "string" && evt.text) {
+            if (!streamMsg) {
+              streamMsg = { role: "assistant", text: "", streaming: true };
+              thread.messages.push(streamMsg);
+            }
+            streamMsg.text += evt.text;
+            scheduleRefresh();
+          } else if (evt.type === "error") {
+            thread.error = evt.error || `Không nhận được phản hồi từ ${AI_BOT_NAME}.`;
+          } else if (evt.type === "done" && evt.interactionId) {
+            thread.interactionId = evt.interactionId;
+          }
+        } catch {}
+      };
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true });
+        const lines = buffer.split(/\r?\n/);
+        buffer = lines.pop() ?? "";
+        for (const line of lines) handleLine(line);
+      }
+      buffer += decoder.decode();
+      if (buffer.trim()) handleLine(buffer);
+
+      if (streamMsg) streamMsg.streaming = false;
+
+      if (!streamMsg || !streamMsg.text.trim()) {
+        if (!thread.error) {
+          thread.error = `Không nhận được phản hồi từ ${AI_BOT_NAME}. Vui lòng thử lại.`;
+        }
+        if (mode === "chat" && userMessage) {
+          thread.lastFailedUserMessage = userMessage;
+        }
+        return;
+      }
+
+      thread.lastFailedUserMessage = null;
+      if (mode === "explain") {
+        writeAiExplainCache(threadKey, streamMsg.text, thread.interactionId);
+      }
+      return;
+    }
+
     const data = await res.json().catch(() => ({}));
     if (!res.ok || !data.reply) {
       thread.errorCode = data.code || `HTTP_${res.status}`;
       thread.error =
         data.error || `Không nhận được phản hồi từ ${AI_BOT_NAME}. Vui lòng thử lại.`;
       if (mode === "chat" && userMessage && thread.messages.length && thread.messages[thread.messages.length - 1].role === "user") {
-        // Keep user message visible? Store for retry on error so user doesn't lose what they typed
         thread.lastFailedUserMessage = userMessage;
       }
       return;
@@ -2782,13 +2906,20 @@ async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage =
     thread.lastFailedUserMessage = null;
     if (data.interactionId) thread.interactionId = data.interactionId;
     thread.messages.push({ role: "assistant", text: data.reply });
+    if (mode === "explain") {
+      writeAiExplainCache(threadKey, data.reply, data.interactionId || thread.interactionId);
+    }
   } catch {
-    thread.errorCode = "NETWORK";
-    thread.error = `Không kết nối được tới ${AI_BOT_NAME}. Vui lòng kiểm tra mạng và thử lại.`;
-    if (mode === "chat" && userMessage) {
-      thread.lastFailedUserMessage = userMessage;
+    if (streamMsg) streamMsg.streaming = false;
+    if (!streamMsg || !streamMsg.text.trim()) {
+      thread.errorCode = "NETWORK";
+      thread.error = `Không kết nối được tới ${AI_BOT_NAME}. Vui lòng kiểm tra mạng và thử lại.`;
+      if (mode === "chat" && userMessage) {
+        thread.lastFailedUserMessage = userMessage;
+      }
     }
   } finally {
+    if (streamMsg) streamMsg.streaming = false;
     thread.loading = false;
     refreshAiSurfaces(threadKey);
   }
@@ -2813,15 +2944,18 @@ function buildAiThreadHtml(thread, { showTriggerIfEmpty }) {
   }
 
   const parts = [];
+  let hasStreamingMsg = false;
   for (const m of thread.messages) {
     if (m.role === "user") {
       parts.push(`<div class="ai-msg ai-msg-user">${escapeHtml(m.text)}</div>`);
     } else {
-      parts.push(`<div class="ai-msg ai-msg-ai">${renderAiMarkdown(m.text)}</div>`);
+      if (m.streaming) hasStreamingMsg = true;
+      const cls = m.streaming ? "ai-msg ai-msg-ai ai-msg-streaming" : "ai-msg ai-msg-ai";
+      parts.push(`<div class="${cls}">${renderAiMarkdown(m.text)}</div>`);
     }
   }
 
-  if (thread.loading) {
+  if (thread.loading && !hasStreamingMsg) {
     const label = thread.messages.length
       ? `${AI_BOT_NAME} đang trả lời…`
       : `${AI_BOT_NAME} đang giải thích…`;

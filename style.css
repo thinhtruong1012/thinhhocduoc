@@ -2133,6 +2133,18 @@ input {
   40% { opacity: 1; transform: scale(1.05); }
 }
 
+.ai-msg-streaming::after {
+  content: "▍";
+  display: inline-block;
+  margin-left: 2px;
+  color: var(--primary);
+  animation: aiCursorBlink 0.9s steps(2, start) infinite;
+}
+
+@keyframes aiCursorBlink {
+  to { opacity: 0; }
+}
+
 .ai-error-box {
   display: flex;
   flex-direction: column;
