@@ -396,13 +396,13 @@
 
           <div id="q-feedback" class="feedback-box hidden" aria-live="polite"></div>
 
-          <section id="ai-tutor-box" class="ai-tutor-box hidden" aria-label="Mặp địt húi giải thích">
+          <section id="ai-tutor-box" class="ai-tutor-box hidden" aria-label="Mặp địt húi quắc giải thích">
             <div class="ai-tutor-head">
               <div class="ai-tutor-title">
                 <span class="ai-spark" aria-hidden="true">✨</span>
-                <span>Mặp địt húi</span>
+                <span>Mặp địt húi quắc</span>
               </div>
-              <label class="ai-auto-toggle" title="Bật để Mặp địt húi tự giải thích ngay khi chọn đáp án">
+              <label class="ai-auto-toggle" title="Bật để Mặp địt húi quắc tự giải thích ngay khi chọn đáp án">
                 <input id="ai-auto-toggle" type="checkbox" />
                 <span>Tự động</span>
               </label>
@@ -417,7 +417,7 @@
             </div>
 
             <form id="ai-inline-form" class="ai-chat-form hidden" novalidate>
-              <input id="ai-inline-input" type="text" placeholder="Còn khúc mắc? Hỏi thêm Mặp địt húi về câu này…" maxlength="500" autocomplete="off" />
+              <input id="ai-inline-input" type="text" placeholder="Còn khúc mắc? Hỏi thêm Mặp địt húi quắc về câu này…" maxlength="500" autocomplete="off" />
               <button id="btn-ai-inline-send" class="btn btn-primary ai-send-btn" type="submit">Gửi</button>
             </form>
           </section>
@@ -650,12 +650,12 @@
       </div>
     </div>
 
-    <!-- ========== NGĂN KÉO MẶP ĐỊT HÚI (TỪ TRANG KẾT QUẢ) ========== -->
+    <!-- ========== NGĂN KÉO MẶP ĐỊT HÚI QUẮC (TỪ TRANG KẾT QUẢ) ========== -->
     <div id="ai-drawer-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
-      <div class="sheet-panel ai-drawer-panel" role="dialog" aria-modal="true" aria-label="Mặp địt húi hỏi đáp câu hỏi">
+      <div class="sheet-panel ai-drawer-panel" role="dialog" aria-modal="true" aria-label="Mặp địt húi quắc hỏi đáp câu hỏi">
         <div class="sheet-handle"></div>
         <div class="sheet-header">
-          <h3 id="ai-drawer-title">✨ Mặp địt húi</h3>
+          <h3 id="ai-drawer-title">✨ Mặp địt húi quắc</h3>
           <button id="btn-close-ai-drawer" class="icon-btn" type="button">Đóng</button>
         </div>
         <div id="ai-drawer-qsummary" class="ai-drawer-qsummary"></div>
@@ -666,7 +666,7 @@
           <button class="ai-chip" type="button" data-prompt="Cho mình 1 mẹo nhớ nhanh câu này để không bị nhầm khi đi thi.">Mẹo nhớ nhanh</button>
         </div>
         <form id="ai-drawer-form" class="ai-chat-form ai-drawer-form" novalidate>
-          <input id="ai-drawer-input" type="text" placeholder="Hỏi thêm Mặp địt húi về câu này…" maxlength="500" autocomplete="off" />
+          <input id="ai-drawer-input" type="text" placeholder="Hỏi thêm Mặp địt húi quắc về câu này…" maxlength="500" autocomplete="off" />
           <button id="btn-ai-drawer-send" class="btn btn-primary ai-send-btn" type="submit">Gửi</button>
         </form>
       </div>
@@ -711,9 +711,23 @@
           </div>
 
           <div class="field-group">
+            <label>Cách chấm điểm khi thi</label>
+            <div id="exam-grading-modes" class="grading-mode-grid" role="radiogroup" aria-label="Chọn cách chấm điểm">
+              <button class="balance-card active" type="button" data-grading="end" aria-pressed="true">
+                <span class="bc-title">📝 Nộp bài mới chấm</span>
+                <span class="bc-sub">Làm hết mới biết đúng/sai &amp; điểm</span>
+              </button>
+              <button class="balance-card" type="button" data-grading="instant" aria-pressed="false">
+                <span class="bc-title">⚡ Hiện đúng/sai liền</span>
+                <span class="bc-sub">Chọn câu nào chấm đúng/sai ngay câu đó</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="field-group">
             <label class="setup-ai-toggle">
               <input id="exam-setup-ai-balance" type="checkbox" checked />
-              <span><strong>✨ Mặp địt húi cân bằng độ khó</strong> (tự phân loại Dễ / TB / Khó &amp; random đều)</span>
+              <span><strong>✨ Mặp địt húi quắc cân bằng độ khó</strong> (tự phân loại Dễ / TB / Khó &amp; random đều)</span>
             </label>
 
             <div id="exam-balance-profiles" class="balance-profiles" role="radiogroup" aria-label="Tỷ lệ độ khó">

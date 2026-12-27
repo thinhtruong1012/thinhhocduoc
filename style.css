@@ -2587,6 +2587,12 @@ input {
   margin-top: 6px;
 }
 
+.grading-mode-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
 .balance-profiles.disabled {
   opacity: 0.45;
   pointer-events: none;

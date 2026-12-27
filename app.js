@@ -11,7 +11,7 @@ const ACTIVE_SESSION_KEY = "tn_active_exam_v2";
 const AI_AUTO_KEY = "tn_ai_auto_explain_v2";
 const THEME_KEY = "tn_theme_mode";
 const DIFF_CACHE_PREFIX = "tn_diff_cache_v1_";
-const AI_BOT_NAME = "Mặp địt húi";
+const AI_BOT_NAME = "Mặp địt húi quắc";
 const USERNAME_RE = /^[a-z0-9_.-]{3,30}$/;
 
 const BALANCE_PRESETS = {
@@ -130,6 +130,7 @@ const state = {
   aiDrawerCtx: null, // { exam, q, userVal, threadKey }
   difficultyCache: {}, // examId -> { map, source }
   examSetupPreset: "balanced",
+  examSetupGradingMode: "end",
   examSetupBusy: false,
   examSetupTimeTouched: false,
   submittingExam: false,
@@ -1921,6 +1922,11 @@ function syncPresetPillStates() {
   $("exam-time-presets").querySelectorAll(".preset-pill").forEach((btn) => {
     btn.classList.toggle("active", Number(btn.dataset.min) === curMin);
   });
+  $("exam-grading-modes").querySelectorAll(".balance-card").forEach((btn) => {
+    const active = btn.dataset.grading === state.examSetupGradingMode;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
   const aiOn = Boolean($("exam-setup-ai-balance").checked);
   $("exam-balance-profiles").classList.toggle("disabled", !aiOn);
   $("exam-balance-profiles").querySelectorAll(".balance-card").forEach((btn) => {
@@ -1968,6 +1974,7 @@ function openExamSetupModal() {
 
   state.examSetupTimeTouched = false;
   state.examSetupPreset = curCfg?.preset && BALANCE_PRESETS[curCfg.preset] ? curCfg.preset : "balanced";
+  state.examSetupGradingMode = curCfg?.gradingMode === "instant" ? "instant" : "end";
 
   const summaryExtra = gradable < total
     ? ` (${gradable} câu tính điểm, ưu tiên bốc trước)`
@@ -2096,6 +2103,7 @@ async function handleExamSetupSubmit(e) {
       durationMin: minutes,
       totalSec: minutes * 60,
       preset: presetKey,
+      gradingMode: state.examSetupGradingMode,
       useAiBalance,
       source: useAiBalance && diffRes ? diffRes.source : "random",
       actualCounts: picked.actualCounts,
@@ -2111,14 +2119,15 @@ async function handleExamSetupSubmit(e) {
   renderQuestion();
   startTimerIfNeeded();
 
+  const gradeSuffix = state.examSetupGradingMode === "instant" ? " • Chấm liền" : "";
   if (useAiBalance && picked.actualCounts) {
     const ac = picked.actualCounts;
     const tag = diffRes?.source === "heuristic" ? " (phân loại nhanh)" : "";
     showToast(
-      `Đề Thi thử ${picked.indices.length} câu (${ac.easy} Dễ • ${ac.medium} TB • ${ac.hard} Khó)${tag} — ${minutes} phút!`,
+      `Đề Thi thử ${picked.indices.length} câu (${ac.easy} Dễ • ${ac.medium} TB • ${ac.hard} Khó)${tag}${gradeSuffix} — ${minutes} phút!`,
     );
   } else {
-    showToast(`Đã tạo đề ngẫu nhiên ${picked.indices.length} câu — ${minutes} phút!`);
+    showToast(`Đã tạo đề ngẫu nhiên ${picked.indices.length} câu${gradeSuffix} — ${minutes} phút!`);
   }
 }
 
@@ -2409,6 +2418,12 @@ function switchMode(newMode) {
   showToast("Đã chuyển sang Luyện tập");
 }
 
+function isInstantFeedbackEnabled(session) {
+  if (!session) return false;
+  if (session.mode === "practice") return true;
+  return session.mode === "exam" && session.examConfig?.gradingMode === "instant";
+}
+
 function getCurrentQuestion() {
   const realIdx = state.session.indices[state.session.currentIdx];
   return state.currentExam.cauHoi[realIdx];
@@ -2448,9 +2463,13 @@ function renderQuestion() {
     subsetBadge.textContent = "Làm lại câu sai";
     subsetBadge.classList.remove("hidden");
   } else if (session.isCustomExam) {
-    subsetBadge.textContent = session.examConfig?.useAiBalance
-      ? `Thi thử AI • ${total} câu`
-      : `Thi thử • ${total} câu`;
+    if (session.examConfig?.gradingMode === "instant") {
+      subsetBadge.textContent = `Chấm liền • ${total} câu`;
+    } else if (session.examConfig?.useAiBalance) {
+      subsetBadge.textContent = `Thi thử AI • ${total} câu`;
+    } else {
+      subsetBadge.textContent = `Thi thử • ${total} câu`;
+    }
     subsetBadge.classList.remove("hidden");
   } else {
     subsetBadge.classList.add("hidden");
@@ -2491,7 +2510,8 @@ function renderQuestion() {
   }
 
   const multi = isMultiAnswer(q);
-  const showInstant = session.mode === "practice" && Boolean(session.checked[qKey]);
+  const instant = isInstantFeedbackEnabled(session);
+  const showInstant = instant && Boolean(session.checked[qKey]);
   const userVal = session.answers[qKey];
   const userArr = normalizeAnswerList(userVal);
   const keyArr = normalizeAnswerList(q.dapAnDung);
@@ -2530,11 +2550,11 @@ function renderQuestion() {
   const actionRow = $("q-action-row");
   actionRow.classList.toggle(
     "hidden",
-    !(session.mode === "practice" && multi && !showInstant && !q.canKiemTra),
+    !(instant && multi && !showInstant && !q.canKiemTra),
   );
 
   const fb = $("q-feedback");
-  if (session.mode === "practice" && (showInstant || q.canKiemTra)) {
+  if (instant && (showInstant || q.canKiemTra)) {
     if (q.canKiemTra) {
       fb.className = "feedback-box fb-warn";
       fb.innerHTML =
@@ -2559,7 +2579,7 @@ function renderQuestion() {
   $("btn-next").classList.toggle("hidden", isLast);
   $("btn-submit").classList.toggle("hidden", !isLast);
 
-  const shouldShowAi = session.mode === "practice" && (showInstant || q.canKiemTra);
+  const shouldShowAi = instant && (showInstant || q.canKiemTra);
   renderInlineAiTutor(exam, q, userVal, shouldShowAi);
 }
 
@@ -2687,7 +2707,7 @@ function refreshAiSurfaces(threadKey) {
     state.currentExam &&
     state.session &&
     $("view-quiz").classList.contains("active") &&
-    state.session.mode === "practice"
+    isInstantFeedbackEnabled(state.session)
   ) {
     const q = getCurrentQuestion();
     const qKey = String(q.soCau);
@@ -2945,10 +2965,10 @@ function handleSelectOption(q, key) {
     const arr = Array.from(cur).sort();
     if (arr.length) session.answers[qKey] = arr;
     else delete session.answers[qKey];
-    if (session.mode === "practice") delete session.checked[qKey];
+    if (isInstantFeedbackEnabled(session)) delete session.checked[qKey];
   } else {
     session.answers[qKey] = key;
-    if (session.mode === "practice") {
+    if (isInstantFeedbackEnabled(session)) {
       session.checked[qKey] = true;
     }
   }
@@ -2999,7 +3019,7 @@ function renderPalette() {
       if (pos === session.currentIdx) cls.push("current");
       if (flagged) cls.push("flagged");
 
-      if (session.mode === "practice" && session.checked[qKey] && !q.canKiemTra) {
+      if (isInstantFeedbackEnabled(session) && session.checked[qKey] && !q.canKiemTra) {
         cls.push(isAnswerCorrect(q, ans) ? "correct" : "wrong");
       } else if (hasAns) {
         cls.push("answered");
@@ -3152,10 +3172,11 @@ function renderResult() {
   if (entry.mode === "practice" && practiceRange) {
     modeTagText = `Luyện tập • Câu ${practiceRange.start}–${practiceRange.end}`;
   } else if (entry.mode === "exam" && examConfig) {
+    const gradeTag = examConfig.gradingMode === "instant" ? "Chấm liền" : "Nộp mới chấm";
     const presetLabel = examConfig.useAiBalance
       ? `${BALANCE_PRESETS[examConfig.preset]?.label || "Cân bằng"} (AI)`
       : "Ngẫu nhiên";
-    modeTagText = `Thi thử • ${presetLabel} • ${examConfig.count} câu${autoTimeout ? " • Hết giờ" : ""}`;
+    modeTagText = `Thi thử • ${gradeTag} • ${presetLabel} • ${examConfig.count} câu${autoTimeout ? " • Hết giờ" : ""}`;
   }
   $("result-mode-tag").textContent = modeTagText;
 
@@ -3457,8 +3478,9 @@ function bindEvents() {
       const q = getCurrentQuestion();
       const qKey = String(q.soCau);
       const userVal = state.session.answers[qKey];
-      const showInstant = state.session.mode === "practice" && Boolean(state.session.checked[qKey]);
-      renderInlineAiTutor(state.currentExam, q, userVal, state.session.mode === "practice" && (showInstant || q.canKiemTra));
+      const instant = isInstantFeedbackEnabled(state.session);
+      const showInstant = instant && Boolean(state.session.checked[qKey]);
+      renderInlineAiTutor(state.currentExam, q, userVal, instant && (showInstant || q.canKiemTra));
     }
   });
 
@@ -3598,6 +3620,12 @@ function bindEvents() {
     btn.addEventListener("click", () => {
       state.examSetupTimeTouched = true;
       $("exam-setup-minutes").value = String(Number(btn.dataset.min));
+      syncPresetPillStates();
+    });
+  });
+  $("exam-grading-modes").querySelectorAll(".balance-card").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.examSetupGradingMode = btn.dataset.grading === "instant" ? "instant" : "end";
       syncPresetPillStates();
     });
   });
