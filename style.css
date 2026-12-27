@@ -1167,6 +1167,7 @@ input {
 
 .quiz-controls-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
@@ -1948,7 +1949,7 @@ input {
     grid-template-columns: repeat(2, 1fr);
   }
   .result-actions {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   }
   .palette-grid {
     grid-template-columns: repeat(10, 1fr);
@@ -2307,7 +2308,9 @@ input {
 .quiz-controls-right {
   display: flex;
   align-items: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
   flex-shrink: 0;
 }
 
@@ -2760,4 +2763,166 @@ input {
 
 [data-theme="dark"] .badge-diff-hard {
   color: #fecaca;
+}
+
+/* ========== PRACTICE RANGE SLICING ========== */
+.range-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 32px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease, transform 0.1s ease;
+}
+
+.range-pill-btn:active {
+  transform: scale(0.97);
+}
+
+.range-pill-btn.active {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary-dark);
+}
+
+.btn-accent {
+  background: #0284c7;
+  color: #ffffff;
+  border: 1px solid #0284c7;
+}
+
+.btn-accent:hover {
+  background: #0369a1;
+  border-color: #0369a1;
+}
+
+.range-modal-panel {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.range-chunk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 6px;
+  max-height: 204px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+@media (min-width: 640px) {
+  .range-chunk-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.range-chunk-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 9px 11px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.12s ease, background 0.12s ease, transform 0.1s ease;
+}
+
+.range-chunk-card:active {
+  transform: scale(0.98);
+}
+
+.range-chunk-card.active {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.rc-title {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.range-chunk-card.active .rc-title {
+  color: var(--primary-dark);
+}
+
+.rc-range {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.rc-meta {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.range-inputs-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.range-input-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.range-input-lbl {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.range-input-col input {
+  width: 100%;
+  height: 44px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.range-dash {
+  padding-bottom: 10px;
+  font-weight: 800;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.range-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+[data-theme="dark"] .range-pill-btn.active {
+  border-color: #2dd4bf;
+}
+
+[data-theme="dark"] .range-chunk-card.active {
+  border-color: #2dd4bf;
+}
+
+[data-theme="dark"] .btn-accent {
+  background: #0ea5e9;
+  border-color: #0ea5e9;
+  color: #07131d;
 }

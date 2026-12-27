@@ -345,6 +345,9 @@
             </button>
           </div>
           <div class="quiz-controls-right">
+            <button id="btn-practice-range" class="range-pill-btn" type="button" title="Chọn khoảng câu muốn học trong đề">
+              ✂️ Chia phần
+            </button>
             <div id="quiz-subset-badge" class="subset-badge hidden">Làm lại câu sai</div>
             <button class="theme-pill-btn theme-pill-sm js-theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">🌙 Tối</button>
           </div>
@@ -477,6 +480,9 @@
           <p id="res-review-note" class="res-review-note hidden"></p>
 
           <div class="result-actions">
+            <button id="btn-next-range" class="btn btn-accent hidden" type="button">
+              Học tiếp phần sau →
+            </button>
             <button id="btn-retry-wrong" class="btn btn-danger" type="button">
               Làm lại câu sai
             </button>
@@ -734,6 +740,55 @@
           <div class="sheet-footer">
             <button id="btn-start-custom-exam" class="btn btn-primary btn-block" type="submit">
               Bắt đầu thi thử
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ========== MODAL CHIA PHẦN ÔN TẬP ========== -->
+    <div id="practice-range-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel range-modal-panel" role="dialog" aria-modal="true" aria-label="Chia phần ôn tập theo khoảng câu">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3>✂️ Chia phần ôn tập</h3>
+          <button id="btn-close-range-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+
+        <div id="range-modal-summary" class="exam-setup-summary"></div>
+
+        <form id="form-practice-range" class="modal-form" novalidate>
+          <div class="field-group">
+            <label>Chia nhanh theo số câu mỗi phần</label>
+            <div id="range-chunk-sizes" class="setup-presets"></div>
+            <div id="range-chunk-list" class="range-chunk-grid"></div>
+          </div>
+
+          <div class="field-group">
+            <label>Hoặc tự nhập khoảng câu tùy ý</label>
+            <div class="range-inputs-row">
+              <div class="range-input-col">
+                <span class="range-input-lbl">Từ câu</span>
+                <input id="range-start-input" type="number" inputmode="numeric" min="1" max="200" value="1" required />
+              </div>
+              <span class="range-dash" aria-hidden="true">→</span>
+              <div class="range-input-col">
+                <span class="range-input-lbl">Đến câu</span>
+                <input id="range-end-input" type="number" inputmode="numeric" min="1" max="200" value="70" required />
+              </div>
+            </div>
+            <div id="range-quick-actions" class="range-quick-actions">
+              <button id="btn-range-next-shortcut" class="preset-pill hidden" type="button">Học tiếp phần sau</button>
+              <button id="btn-range-full-shortcut" class="preset-pill" type="button">Cả đề</button>
+            </div>
+            <div id="range-modal-preview" class="exam-setup-preview"></div>
+          </div>
+
+          <div id="range-modal-error" class="alert-box alert-bad hidden" role="alert"></div>
+
+          <div class="sheet-footer">
+            <button id="btn-apply-range" class="btn btn-primary btn-block" type="submit">
+              Áp dụng đoạn học
             </button>
           </div>
         </form>

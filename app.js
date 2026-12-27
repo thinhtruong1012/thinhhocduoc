@@ -133,6 +133,7 @@ const state = {
   examSetupBusy: false,
   examSetupTimeTouched: false,
   submittingExam: false,
+  rangeChunkSize: 50,
 };
 
 const $ = (id) => document.getElementById(id);
@@ -2121,6 +2122,213 @@ async function handleExamSetupSubmit(e) {
   }
 }
 
+/* ---------- Practice Range Slicing ---------- */
+function getDefaultChunkSize(total) {
+  if (total > 90) return 50;
+  if (total > 45) return 30;
+  if (total > 20) return 20;
+  return Math.max(1, Math.ceil(total / 2));
+}
+
+function getChunkSizeOptions(total) {
+  if (total <= 1) return [];
+  const base = total <= 20 ? [5, 10, 15] : [20, 30, 50, 70];
+  const filtered = base.filter((n) => n < total);
+  if (!filtered.length) return [Math.max(1, Math.ceil(total / 2))];
+  return filtered;
+}
+
+function countAnsweredInSlice(exam, session, start, end) {
+  if (!exam || !session || session.examId !== exam.id || !session.answers) return 0;
+  let cnt = 0;
+  for (let i = start - 1; i < end && i < exam.cauHoi.length; i += 1) {
+    const q = exam.cauHoi[i];
+    const v = session.answers[String(q.soCau)];
+    if (Array.isArray(v) ? v.length > 0 : Boolean(v)) cnt += 1;
+  }
+  return cnt;
+}
+
+function renderRangeChunks() {
+  const exam = state.currentExam;
+  if (!exam) return;
+  const total = exam.cauHoi.length;
+  const chunkSize = Math.max(1, state.rangeChunkSize || getDefaultChunkSize(total));
+  const curStart = Math.floor(Number($("range-start-input").value));
+  const curEnd = Math.floor(Number($("range-end-input").value));
+
+  const sizesWrap = $("range-chunk-sizes");
+  const sizeOpts = getChunkSizeOptions(total);
+  sizesWrap.innerHTML = sizeOpts
+    .map(
+      (n) =>
+        `<button class="preset-pill ${n === chunkSize ? "active" : ""}" type="button" data-chunk-size="${n}">${n} câu/phần</button>`,
+    )
+    .join("");
+  sizesWrap.querySelectorAll(".preset-pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.rangeChunkSize = Number(btn.dataset.chunkSize);
+      renderRangeChunks();
+    });
+  });
+
+  const listWrap = $("range-chunk-list");
+  const cards = [];
+  let partIdx = 1;
+  for (let s = 1; s <= total; s += chunkSize) {
+    const e = Math.min(total, s + chunkSize - 1);
+    const len = e - s + 1;
+    const done = countAnsweredInSlice(exam, state.session, s, e);
+    const active = curStart === s && curEnd === e;
+    const meta = done > 0 ? `Đã làm ${done}/${len}` : `${len} câu`;
+    cards.push(
+      `<button class="range-chunk-card ${active ? "active" : ""}" type="button" data-rstart="${s}" data-rend="${e}">` +
+        `<span class="rc-title">Phần ${partIdx}</span>` +
+        `<span class="rc-range">Câu ${s} – ${e}</span>` +
+        `<span class="rc-meta">${meta}</span>` +
+      `</button>`,
+    );
+    partIdx += 1;
+  }
+  listWrap.innerHTML = cards.join("");
+  listWrap.querySelectorAll(".range-chunk-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      $("range-start-input").value = String(Number(card.dataset.rstart));
+      $("range-end-input").value = String(Number(card.dataset.rend));
+      updateRangePreview();
+    });
+  });
+}
+
+function updateRangePreview() {
+  const exam = state.currentExam;
+  if (!exam) return;
+  const total = exam.cauHoi.length;
+  const s = Math.floor(Number($("range-start-input").value));
+  const e = Math.floor(Number($("range-end-input").value));
+  const errEl = $("range-modal-error");
+  const previewEl = $("range-modal-preview");
+  const applyBtn = $("btn-apply-range");
+
+  if (!Number.isFinite(s) || !Number.isFinite(e) || s < 1 || e > total || s > e) {
+    errEl.textContent = `Vui lòng nhập khoảng hợp lệ từ câu 1 đến ${total} (Từ câu ≤ Đến câu).`;
+    errEl.classList.remove("hidden");
+    previewEl.textContent = "Khoảng câu chưa hợp lệ.";
+    applyBtn.disabled = true;
+    applyBtn.textContent = "Áp dụng đoạn học";
+  } else {
+    errEl.classList.add("hidden");
+    applyBtn.disabled = false;
+    const count = e - s + 1;
+    const done = countAnsweredInSlice(exam, state.session, s, e);
+    const doneNote = done > 0 ? ` • Đã làm sẵn ${done}/${count} câu (giữ nguyên)` : "";
+    if (s === 1 && e === total) {
+      previewEl.innerHTML = `Sẽ học <strong>toàn bộ đề (${total} câu)</strong>${doneNote}.`;
+      applyBtn.textContent = `Học cả đề (1 – ${total})`;
+    } else {
+      previewEl.innerHTML =
+        `Sẽ học từ <strong>câu ${s} đến câu ${e}</strong> (${count} câu)${doneNote}. Các câu đã chọn vẫn được giữ nguyên.`;
+      applyBtn.textContent = `Học câu ${s} – ${e} (${count} câu)`;
+    }
+  }
+
+  $("range-chunk-list").querySelectorAll(".range-chunk-card").forEach((card) => {
+    const cs = Number(card.dataset.rstart);
+    const ce = Number(card.dataset.rend);
+    card.classList.toggle("active", cs === s && ce === e);
+  });
+}
+
+function openPracticeRangeModal() {
+  const exam = state.currentExam;
+  if (!exam || !state.session) return;
+  const total = exam.cauHoi.length;
+  if (total <= 1) {
+    showToast("Đề này chỉ có 1 câu, không cần chia phần.");
+    return;
+  }
+
+  const curRange = state.session.practiceRange;
+  const initStart = curRange ? Math.max(1, Math.min(total, curRange.start)) : 1;
+  const initEnd = curRange ? Math.max(initStart, Math.min(total, curRange.end)) : total;
+
+  const sizeOpts = getChunkSizeOptions(total);
+  const curLen = curRange ? curRange.end - curRange.start + 1 : 0;
+  state.rangeChunkSize = sizeOpts.includes(curLen) ? curLen : getDefaultChunkSize(total);
+
+  $("range-modal-summary").innerHTML =
+    `<strong>${escapeHtml(exam.nhan)} — ${escapeHtml(exam.tieuDe)}</strong> • Tổng ${total} câu` +
+    (curRange ? ` (đang ôn câu ${curRange.start}–${curRange.end})` : "");
+
+  const startInput = $("range-start-input");
+  const endInput = $("range-end-input");
+  startInput.max = String(total);
+  endInput.max = String(total);
+  startInput.value = String(initStart);
+  endInput.value = String(initEnd);
+
+  const nextShortcut = $("btn-range-next-shortcut");
+  if (curRange && curRange.end < total) {
+    const nextStart = curRange.end + 1;
+    const nextEnd = Math.min(total, curRange.end + (curRange.end - curRange.start + 1));
+    nextShortcut.textContent = `Học tiếp câu ${nextStart}–${nextEnd}`;
+    nextShortcut.dataset.start = String(nextStart);
+    nextShortcut.dataset.end = String(nextEnd);
+    nextShortcut.classList.remove("hidden");
+  } else {
+    nextShortcut.classList.add("hidden");
+  }
+
+  $("btn-range-full-shortcut").textContent = `Cả đề (1–${total})`;
+  $("range-modal-error").classList.add("hidden");
+
+  renderRangeChunks();
+  updateRangePreview();
+  setBackdropVisible("practice-range-backdrop", true);
+}
+
+function closePracticeRangeModal() {
+  setBackdropVisible("practice-range-backdrop", false);
+}
+
+function applyPracticeRange(start, end) {
+  const exam = state.currentExam;
+  const session = state.session;
+  if (!exam || !session) return;
+  const total = exam.cauHoi.length;
+  const s = Math.floor(Number(start));
+  const e = Math.floor(Number(end));
+  if (!Number.isFinite(s) || !Number.isFinite(e) || s < 1 || e > total || s > e) {
+    return;
+  }
+
+  const prevRealIdx = session.indices[session.currentIdx];
+  const newIndices = [];
+  for (let i = s - 1; i < e; i += 1) newIndices.push(i);
+
+  const isFull = s === 1 && e === total;
+  session.mode = "practice";
+  session.indices = newIndices;
+  session.isRetryWrong = false;
+  session.isCustomExam = false;
+  session.examConfig = null;
+  session.practiceRange = isFull ? null : { start: s, end: e };
+  const keepPos = newIndices.indexOf(prevRealIdx);
+  session.currentIdx = keepPos >= 0 ? keepPos : 0;
+
+  saveProgress();
+  closePracticeRangeModal();
+  syncTimerDisplay();
+  renderQuestion();
+  window.scrollTo({ top: 0, behavior: "instant" });
+
+  showToast(
+    isFull
+      ? `Đã chuyển về học cả đề (1–${total})`
+      : `Đang ôn đoạn Câu ${s}–${e} (${newIndices.length} câu)`,
+  );
+}
+
 /* ---------- Start / Reset Exam ---------- */
 async function startExam(examId, opts = {}) {
   try {
@@ -2131,9 +2339,27 @@ async function startExam(examId, opts = {}) {
     if (existing && Array.isArray(existing.indices) && existing.indices.length) {
       state.session = existing;
     } else {
-      const indices = opts.subsetIndices
-        ? opts.subsetIndices
-        : exam.cauHoi.map((_, i) => i);
+      const total = exam.cauHoi.length;
+      let indices;
+      let practiceRange = null;
+      if (opts.subsetIndices) {
+        indices = opts.subsetIndices;
+      } else if (
+        opts.practiceRange &&
+        Number.isInteger(opts.practiceRange.start) &&
+        Number.isInteger(opts.practiceRange.end) &&
+        opts.practiceRange.start >= 1 &&
+        opts.practiceRange.end <= total &&
+        opts.practiceRange.start <= opts.practiceRange.end
+      ) {
+        const s = opts.practiceRange.start;
+        const e = opts.practiceRange.end;
+        indices = [];
+        for (let i = s - 1; i < e; i += 1) indices.push(i);
+        practiceRange = s === 1 && e === total ? null : { start: s, end: e };
+      } else {
+        indices = exam.cauHoi.map((_, i) => i);
+      }
       state.session = {
         examId: exam.id,
         mode: opts.mode || "practice",
@@ -2147,6 +2373,7 @@ async function startExam(examId, opts = {}) {
         isCustomExam: false,
         examConfig: null,
         difficultyMap: null,
+        practiceRange,
         updatedAt: Date.now(),
       };
       saveProgress();
@@ -2202,6 +2429,19 @@ function renderQuestion() {
   $("mode-exam").classList.toggle("active", session.mode === "exam");
   $("mode-practice").setAttribute("aria-selected", session.mode === "practice");
   $("mode-exam").setAttribute("aria-selected", session.mode === "exam");
+
+  const rangeBtn = $("btn-practice-range");
+  if (rangeBtn) {
+    const canSlice = session.mode === "practice" && exam.cauHoi.length > 1;
+    rangeBtn.classList.toggle("hidden", !canSlice);
+    if (session.practiceRange) {
+      rangeBtn.textContent = `📌 Câu ${session.practiceRange.start}–${session.practiceRange.end}`;
+      rangeBtn.classList.add("active");
+    } else {
+      rangeBtn.textContent = "✂️ Chia phần";
+      rangeBtn.classList.remove("active");
+    }
+  }
 
   const subsetBadge = $("quiz-subset-badge");
   if (session.isRetryWrong) {
@@ -2876,6 +3116,7 @@ async function submitExam(opts = {}) {
 
     const savedExamConfig = session.examConfig || null;
     const savedDiffMap = session.difficultyMap || state.difficultyCache[exam.id]?.map || null;
+    const savedPracticeRange = session.practiceRange || null;
 
     clearProgress(exam.id);
     setActiveExam(null);
@@ -2889,6 +3130,7 @@ async function submitExam(opts = {}) {
       wrongIndices,
       examConfig: savedExamConfig,
       difficultyMap: savedDiffMap,
+      practiceRange: savedPracticeRange,
       autoTimeout: isAutoTimeout,
     };
     state.reviewFilter = "all";
@@ -2900,19 +3142,37 @@ async function submitExam(opts = {}) {
 }
 
 function renderResult() {
-  const { exam, entry, items, wrongIndices, examConfig, difficultyMap, autoTimeout } = state.lastResult;
-  $("result-exam-name").textContent = `${exam.nhan} — ${exam.tieuDe}${entry.isRetryWrong ? " (Làm lại câu sai)" : ""}`;
+  const { exam, entry, items, wrongIndices, examConfig, difficultyMap, practiceRange, autoTimeout } = state.lastResult;
+  const rangeSuffix = practiceRange ? ` (Câu ${practiceRange.start}–${practiceRange.end})` : "";
+  $("result-exam-name").textContent = `${exam.nhan} — ${exam.tieuDe}${entry.isRetryWrong ? " (Làm lại câu sai)" : rangeSuffix}`;
   $("result-score").textContent = entry.score.toFixed(1);
   $("result-score-sub").textContent = `/ 10 điểm (${entry.correct}/${entry.totalGradable} câu tính điểm)`;
 
   let modeTagText = entry.mode === "exam" ? "Thi thử" : "Luyện tập";
-  if (entry.mode === "exam" && examConfig) {
+  if (entry.mode === "practice" && practiceRange) {
+    modeTagText = `Luyện tập • Câu ${practiceRange.start}–${practiceRange.end}`;
+  } else if (entry.mode === "exam" && examConfig) {
     const presetLabel = examConfig.useAiBalance
       ? `${BALANCE_PRESETS[examConfig.preset]?.label || "Cân bằng"} (AI)`
       : "Ngẫu nhiên";
     modeTagText = `Thi thử • ${presetLabel} • ${examConfig.count} câu${autoTimeout ? " • Hết giờ" : ""}`;
   }
   $("result-mode-tag").textContent = modeTagText;
+
+  const nextRangeBtn = $("btn-next-range");
+  if (nextRangeBtn) {
+    if (entry.mode === "practice" && practiceRange && practiceRange.end < exam.cauHoi.length) {
+      const chunkLen = practiceRange.end - practiceRange.start + 1;
+      const nextStart = practiceRange.end + 1;
+      const nextEnd = Math.min(exam.cauHoi.length, practiceRange.end + chunkLen);
+      nextRangeBtn.textContent = `Học tiếp câu ${nextStart}–${nextEnd} (${nextEnd - nextStart + 1} câu)`;
+      nextRangeBtn.dataset.start = String(nextStart);
+      nextRangeBtn.dataset.end = String(nextEnd);
+      nextRangeBtn.classList.remove("hidden");
+    } else {
+      nextRangeBtn.classList.add("hidden");
+    }
+  }
 
   $("res-correct").textContent = entry.correct;
   $("res-wrong").textContent = entry.wrong;
@@ -3264,18 +3524,59 @@ function bindEvents() {
       openExamSetupModal();
       return;
     }
-    if (confirm("Xoá bài đang làm và bắt đầu lại từ Câu 1?")) {
+    const r = state.session.practiceRange;
+    const msg = r
+      ? `Xoá bài đang làm và bắt đầu lại đoạn Câu ${r.start}–${r.end}?`
+      : "Xoá bài đang làm và bắt đầu lại từ Câu 1?";
+    if (confirm(msg)) {
       const mode = state.session.mode;
       const examId = state.session.examId;
       clearProgress(examId);
       await flushProgressNow();
-      startExam(examId, { fresh: true, mode });
+      startExam(examId, { fresh: true, mode, practiceRange: r || null });
       showToast("Đã làm mới bài thi");
     }
   });
 
   $("mode-practice").addEventListener("click", () => switchMode("practice"));
   $("mode-exam").addEventListener("click", () => switchMode("exam"));
+
+  // Practice Range Modal
+  $("btn-practice-range").addEventListener("click", openPracticeRangeModal);
+  $("btn-close-range-modal").addEventListener("click", closePracticeRangeModal);
+  $("practice-range-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("practice-range-backdrop")) closePracticeRangeModal();
+  });
+  $("range-start-input").addEventListener("input", updateRangePreview);
+  $("range-end-input").addEventListener("input", updateRangePreview);
+  $("btn-range-next-shortcut").addEventListener("click", () => {
+    const btn = $("btn-range-next-shortcut");
+    $("range-start-input").value = btn.dataset.start;
+    $("range-end-input").value = btn.dataset.end;
+    updateRangePreview();
+  });
+  $("btn-range-full-shortcut").addEventListener("click", () => {
+    if (!state.currentExam) return;
+    $("range-start-input").value = "1";
+    $("range-end-input").value = String(state.currentExam.cauHoi.length);
+    updateRangePreview();
+  });
+  $("form-practice-range").addEventListener("submit", (e) => {
+    e.preventDefault();
+    applyPracticeRange($("range-start-input").value, $("range-end-input").value);
+  });
+  $("btn-next-range").addEventListener("click", () => {
+    if (!state.lastResult) return;
+    const btn = $("btn-next-range");
+    const start = Number(btn.dataset.start);
+    const end = Number(btn.dataset.end);
+    if (!Number.isFinite(start) || !Number.isFinite(end)) return;
+    startExam(state.lastResult.exam.id, {
+      fresh: true,
+      mode: "practice",
+      practiceRange: { start, end },
+    });
+  });
 
   // Exam Setup Modal
   $("btn-close-exam-setup").addEventListener("click", closeExamSetupModal);
@@ -3398,6 +3699,7 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (!$("practice-range-backdrop").classList.contains("hidden")) return closePracticeRangeModal();
       if (!$("exam-setup-backdrop").classList.contains("hidden")) return closeExamSetupModal();
       if (!$("ai-drawer-backdrop").classList.contains("hidden")) return closeAiDrawer();
       if (!$("subject-modal-backdrop").classList.contains("hidden")) return closeSubjectModal();
@@ -3407,6 +3709,7 @@ function bindEvents() {
     }
     const tag = e.target && e.target.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (!$("practice-range-backdrop").classList.contains("hidden")) return;
     if (!$("exam-setup-backdrop").classList.contains("hidden")) return;
     if (!$("ai-drawer-backdrop").classList.contains("hidden")) return;
     if (!$("view-quiz").classList.contains("active")) return;
