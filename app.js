@@ -8,7 +8,9 @@
 const REMEMBER_KEY = "tn_remember_me";
 const GUEST_FLAG_KEY = "tn_guest_mode";
 const ACTIVE_SESSION_KEY = "tn_active_exam_v2";
-const AI_AUTO_KEY = "tn_ai_auto_explain";
+const AI_AUTO_KEY = "tn_ai_auto_explain_v2";
+const THEME_KEY = "tn_theme_mode";
+const AI_BOT_NAME = "Mặp địt húi";
 const USERNAME_RE = /^[a-z0-9_.-]{3,30}$/;
 
 const SUBJECT_ICONS = ["🧬", "💊", "🧪", "🦠", "🩺", "❤️", "🧠", "📚", "📝", "⭐"];
@@ -1800,12 +1802,39 @@ function renderQuestion() {
   renderInlineAiTutor(exam, q, userVal, shouldShowAi);
 }
 
+/* ---------- Theme (Light / Dark Mode) ---------- */
+function getThemeMode() {
+  try {
+    return localStorage.getItem(THEME_KEY) === "dark" ? "dark" : "light";
+  } catch {
+    return "light";
+  }
+}
+
+function applyTheme(mode) {
+  const isDark = mode === "dark";
+  document.documentElement.dataset.theme = isDark ? "dark" : "light";
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", isDark ? "#0b1218" : "#0f766e");
+  document.querySelectorAll(".js-theme-toggle").forEach((btn) => {
+    btn.textContent = isDark ? "☀️ Sáng" : "🌙 Tối";
+    btn.setAttribute("aria-pressed", String(isDark));
+  });
+}
+
+function toggleTheme() {
+  const next = getThemeMode() === "dark" ? "light" : "dark";
+  try { localStorage.setItem(THEME_KEY, next); } catch {}
+  applyTheme(next);
+  showToast(next === "dark" ? "Đã bật chế độ Tối" : "Đã bật chế độ Sáng");
+}
+
 /* ---------- AI Tutor (Gemini via Supabase Edge Function) ---------- */
 function getAiAutoExplain() {
   try {
-    return localStorage.getItem(AI_AUTO_KEY) !== "0";
+    return localStorage.getItem(AI_AUTO_KEY) === "1";
   } catch {
-    return true;
+    return false;
   }
 }
 
@@ -1961,7 +1990,7 @@ async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage =
     if (!res.ok || !data.reply) {
       thread.errorCode = data.code || `HTTP_${res.status}`;
       thread.error =
-        data.error || "Không nhận được phản hồi từ Trợ lý AI. Vui lòng thử lại.";
+        data.error || `Không nhận được phản hồi từ ${AI_BOT_NAME}. Vui lòng thử lại.`;
       if (mode === "chat" && userMessage && thread.messages.length && thread.messages[thread.messages.length - 1].role === "user") {
         // Keep user message visible? Store for retry on error so user doesn't lose what they typed
         thread.lastFailedUserMessage = userMessage;
@@ -1974,7 +2003,7 @@ async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage =
     thread.messages.push({ role: "assistant", text: data.reply });
   } catch {
     thread.errorCode = "NETWORK";
-    thread.error = "Không kết nối được tới Trợ lý AI. Vui lòng kiểm tra mạng và thử lại.";
+    thread.error = `Không kết nối được tới ${AI_BOT_NAME}. Vui lòng kiểm tra mạng và thử lại.`;
     if (mode === "chat" && userMessage) {
       thread.lastFailedUserMessage = userMessage;
     }
@@ -1997,7 +2026,7 @@ function sendAiFollowup(exam, q, userVal, threadKey, text) {
 function buildAiThreadHtml(thread, { showTriggerIfEmpty }) {
   if (!thread) {
     if (showTriggerIfEmpty) {
-      return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Giải thích chi tiết bằng AI</button>`;
+      return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Nhờ ${AI_BOT_NAME} giải thích</button>`;
     }
     return "";
   }
@@ -2012,7 +2041,9 @@ function buildAiThreadHtml(thread, { showTriggerIfEmpty }) {
   }
 
   if (thread.loading) {
-    const label = thread.messages.length ? "AI đang trả lời…" : "AI đang giải thích…";
+    const label = thread.messages.length
+      ? `${AI_BOT_NAME} đang trả lời…`
+      : `${AI_BOT_NAME} đang giải thích…`;
     parts.push(
       `<div class="ai-loading" role="status"><span class="ai-dots" aria-hidden="true"><span></span><span></span><span></span></span><span>${label}</span></div>`,
     );
@@ -2029,7 +2060,7 @@ function buildAiThreadHtml(thread, { showTriggerIfEmpty }) {
   }
 
   if (!parts.length && showTriggerIfEmpty) {
-    return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Giải thích chi tiết bằng AI</button>`;
+    return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Nhờ ${AI_BOT_NAME} giải thích</button>`;
   }
 
   return parts.join("");
@@ -2105,7 +2136,7 @@ function openAiDrawer(realIdx) {
   const threadKey = getAiThreadKey(exam.id, item.q, item.userVal);
   state.aiDrawerCtx = { exam, q: item.q, userVal: item.userVal, threadKey };
 
-  $("ai-drawer-title").textContent = `✨ Trợ lý AI — Câu ${item.q.soCau}`;
+  $("ai-drawer-title").textContent = `✨ ${AI_BOT_NAME} — Câu ${item.q.soCau}`;
   $("ai-drawer-qsummary").textContent = item.q.noiDung || "";
   $("ai-drawer-input").value = "";
   setBackdropVisible("ai-drawer-backdrop", true);
@@ -2415,7 +2446,7 @@ function renderReviewList(items) {
           <div class="rv-ans"><strong>Bạn chọn:</strong> ${escapeHtml(userText)}</div>
           <div class="rv-ans"><strong>Đáp án đúng:</strong> ${escapeHtml(keyText)}</div>
           ${q.giaiThich ? `<div class="rv-expl"><strong>Giải thích:</strong> ${escapeHtml(q.giaiThich)}</div>` : ""}
-          <button class="btn-rv-ai" type="button" data-rv-idx="${it.realIdx}">✨ Hỏi AI về câu này</button>
+          <button class="btn-rv-ai" type="button" data-rv-idx="${it.realIdx}">✨ Hỏi ${AI_BOT_NAME} về câu này</button>
         </div>
       `;
     })
@@ -2547,11 +2578,20 @@ function bindEvents() {
     if (e.target === $("move-exam-backdrop")) closeMoveExamModal();
   });
 
+  // Theme toggles (Light / Dark)
+  document.querySelectorAll(".js-theme-toggle").forEach((btn) => {
+    btn.addEventListener("click", toggleTheme);
+  });
+
   // AI Tutor (Inline Quiz)
   $("ai-auto-toggle").addEventListener("change", (e) => {
     const on = Boolean(e.target.checked);
     setAiAutoExplain(on);
-    showToast(on ? "Đã bật tự động giải thích bằng AI" : "Đã tắt tự động — bấm nút để hỏi AI");
+    showToast(
+      on
+        ? `Đã bật ${AI_BOT_NAME} tự động giải thích`
+        : `Đã tắt tự động — bấm nút để hỏi ${AI_BOT_NAME}`,
+    );
     if (state.currentExam && state.session) {
       const q = getCurrentQuestion();
       const qKey = String(q.soCau);
@@ -2742,6 +2782,7 @@ function bindEvents() {
 
 /* ---------- Init ---------- */
 (async function init() {
+  applyTheme(getThemeMode());
   bindEvents();
 
   if (sb) {

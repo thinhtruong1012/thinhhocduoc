@@ -9,6 +9,17 @@
   <meta name="theme-color" content="#0f766e" />
   <title>Ôn Thi Trắc Nghiệm – Sinh Lý Bệnh &amp; Miễn Dịch</title>
   <link rel="stylesheet" href="./style.css" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("tn_theme_mode") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute("content", "#0b1218");
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -16,6 +27,9 @@
     <section id="view-auth" class="view active" aria-label="Đăng nhập hoặc đăng ký tài khoản">
       <div class="auth-page">
         <div class="auth-card">
+          <div class="auth-top-bar">
+            <button class="theme-pill-btn js-theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">🌙 Tối</button>
+          </div>
           <div class="auth-brand">
             <div class="auth-logo" aria-hidden="true">💊</div>
             <h1 class="auth-title">Ôn Thi Trắc Nghiệm</h1>
@@ -185,9 +199,14 @@
               <h1 class="brand-title">Ôn Thi Trắc Nghiệm</h1>
               <p class="brand-subtitle">Tự tạo &amp; sắp xếp môn học riêng của bạn</p>
             </div>
-            <button id="btn-open-history" class="btn btn-outline-light" type="button">
-              Lịch sử
-            </button>
+            <div class="home-topbar-actions">
+              <button class="btn btn-outline-light btn-theme-light js-theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">
+                🌙 Tối
+              </button>
+              <button id="btn-open-history" class="btn btn-outline-light" type="button">
+                Lịch sử
+              </button>
+            </div>
           </div>
 
           <div class="stats-row" id="home-stats">
@@ -325,7 +344,10 @@
               Thi thử
             </button>
           </div>
-          <div id="quiz-subset-badge" class="subset-badge hidden">Làm lại câu sai</div>
+          <div class="quiz-controls-right">
+            <div id="quiz-subset-badge" class="subset-badge hidden">Làm lại câu sai</div>
+            <button class="theme-pill-btn theme-pill-sm js-theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">🌙 Tối</button>
+          </div>
         </div>
 
         <div class="progress-wrap container">
@@ -371,14 +393,14 @@
 
           <div id="q-feedback" class="feedback-box hidden" aria-live="polite"></div>
 
-          <section id="ai-tutor-box" class="ai-tutor-box hidden" aria-label="Trợ lý AI giải thích">
+          <section id="ai-tutor-box" class="ai-tutor-box hidden" aria-label="Mặp địt húi giải thích">
             <div class="ai-tutor-head">
               <div class="ai-tutor-title">
                 <span class="ai-spark" aria-hidden="true">✨</span>
-                <span>Trợ lý AI giải thích</span>
+                <span>Mặp địt húi</span>
               </div>
-              <label class="ai-auto-toggle" title="Tự động gọi AI khi chọn đáp án">
-                <input id="ai-auto-toggle" type="checkbox" checked />
+              <label class="ai-auto-toggle" title="Bật để Mặp địt húi tự giải thích ngay khi chọn đáp án">
+                <input id="ai-auto-toggle" type="checkbox" />
                 <span>Tự động</span>
               </label>
             </div>
@@ -392,7 +414,7 @@
             </div>
 
             <form id="ai-inline-form" class="ai-chat-form hidden" novalidate>
-              <input id="ai-inline-input" type="text" placeholder="Còn khúc mắc? Hỏi thêm AI về câu này…" maxlength="500" autocomplete="off" />
+              <input id="ai-inline-input" type="text" placeholder="Còn khúc mắc? Hỏi thêm Mặp địt húi về câu này…" maxlength="500" autocomplete="off" />
               <button id="btn-ai-inline-send" class="btn btn-primary ai-send-btn" type="submit">Gửi</button>
             </form>
           </section>
@@ -617,12 +639,12 @@
       </div>
     </div>
 
-    <!-- ========== NGĂN KÉO TRỢ LÝ AI (TỪ TRANG KẾT QUẢ) ========== -->
+    <!-- ========== NGĂN KÉO MẶP ĐỊT HÚI (TỪ TRANG KẾT QUẢ) ========== -->
     <div id="ai-drawer-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
-      <div class="sheet-panel ai-drawer-panel" role="dialog" aria-modal="true" aria-label="Trợ lý AI hỏi đáp câu hỏi">
+      <div class="sheet-panel ai-drawer-panel" role="dialog" aria-modal="true" aria-label="Mặp địt húi hỏi đáp câu hỏi">
         <div class="sheet-handle"></div>
         <div class="sheet-header">
-          <h3 id="ai-drawer-title">✨ Trợ lý AI</h3>
+          <h3 id="ai-drawer-title">✨ Mặp địt húi</h3>
           <button id="btn-close-ai-drawer" class="icon-btn" type="button">Đóng</button>
         </div>
         <div id="ai-drawer-qsummary" class="ai-drawer-qsummary"></div>
@@ -633,7 +655,7 @@
           <button class="ai-chip" type="button" data-prompt="Cho mình 1 mẹo nhớ nhanh câu này để không bị nhầm khi đi thi.">Mẹo nhớ nhanh</button>
         </div>
         <form id="ai-drawer-form" class="ai-chat-form ai-drawer-form" novalidate>
-          <input id="ai-drawer-input" type="text" placeholder="Hỏi thêm AI về câu này…" maxlength="500" autocomplete="off" />
+          <input id="ai-drawer-input" type="text" placeholder="Hỏi thêm Mặp địt húi về câu này…" maxlength="500" autocomplete="off" />
           <button id="btn-ai-drawer-send" class="btn btn-primary ai-send-btn" type="submit">Gửi</button>
         </form>
       </div>
