@@ -2908,7 +2908,7 @@ function renderResult() {
   let modeTagText = entry.mode === "exam" ? "Thi thử" : "Luyện tập";
   if (entry.mode === "exam" && examConfig) {
     const presetLabel = examConfig.useAiBalance
-      ? `Cân bằng ${BALANCE_PRESETS[examConfig.preset]?.label || "AI"}`
+      ? `${BALANCE_PRESETS[examConfig.preset]?.label || "Cân bằng"} (AI)`
       : "Ngẫu nhiên";
     modeTagText = `Thi thử • ${presetLabel} • ${examConfig.count} câu${autoTimeout ? " • Hết giờ" : ""}`;
   }
