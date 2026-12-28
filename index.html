@@ -12,14 +12,28 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=20261228b" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=20261228b" />
   <link rel="manifest" href="./site.webmanifest?v=20261228b" />
-  <link rel="stylesheet" href="./style.css?v=20261228h" />
+  <link rel="stylesheet" href="./style.css?v=20261228i" />
   <script>
     (function () {
       try {
+        var accentMeta = {
+          teal: "#0f766e",
+          pink: "#db2777",
+          green: "#15803d",
+          red: "#dc2626",
+          purple: "#7c3aed",
+          blue: "#2563eb",
+          orange: "#ea580c"
+        };
+        var savedAccent = localStorage.getItem("tn_accent_color");
+        var accent = Object.prototype.hasOwnProperty.call(accentMeta, savedAccent) ? savedAccent : "teal";
+        document.documentElement.dataset.accent = accent;
+        var m = document.querySelector('meta[name="theme-color"]');
         if (localStorage.getItem("tn_theme_mode") === "dark") {
           document.documentElement.dataset.theme = "dark";
-          var m = document.querySelector('meta[name="theme-color"]');
           if (m) m.setAttribute("content", "#0b1218");
+        } else {
+          if (m) m.setAttribute("content", accentMeta[accent]);
         }
       } catch (e) {}
     })();
@@ -32,6 +46,7 @@
       <div class="auth-page">
         <div class="auth-card">
           <div class="auth-top-bar">
+            <button class="theme-pill-btn js-accent-toggle" type="button" aria-label="Đổi màu giao diện" title="Đổi màu giao diện"><span class="accent-btn-dot" aria-hidden="true"></span>Màu</button>
             <button class="theme-pill-btn js-theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">🌙 Tối</button>
           </div>
           <div class="auth-brand">
@@ -204,6 +219,9 @@
               <p class="brand-subtitle">Tự tạo &amp; sắp xếp môn học riêng của bạn</p>
             </div>
             <div class="home-topbar-actions">
+              <button class="btn btn-outline-light btn-theme-light js-accent-toggle" type="button" aria-label="Đổi màu giao diện" title="Đổi màu giao diện">
+                <span class="accent-btn-dot" aria-hidden="true"></span>Màu
+              </button>
               <button class="btn btn-outline-light btn-theme-light js-theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">
                 🌙 Tối
               </button>
@@ -271,6 +289,9 @@
             ← Các môn học
           </button>
           <div class="subject-header-actions">
+            <button class="btn btn-outline-light btn-sm js-accent-toggle" type="button" aria-label="Đổi màu giao diện" title="Đổi màu giao diện">
+              🎨
+            </button>
             <button id="btn-subject-assign" class="btn btn-outline-light btn-sm" type="button">
               + Xếp đề
             </button>
@@ -378,6 +399,7 @@
               ✂️ Chia phần
             </button>
             <div id="quiz-subset-badge" class="subset-badge hidden">Làm lại câu sai</div>
+            <button class="theme-pill-btn theme-pill-sm js-accent-toggle" type="button" aria-label="Đổi màu giao diện" title="Đổi màu giao diện">🎨</button>
             <button class="theme-pill-btn theme-pill-sm js-theme-toggle" type="button" aria-label="Đổi giao diện sáng tối">🌙 Tối</button>
           </div>
         </div>
@@ -1083,11 +1105,60 @@
       </div>
     </div>
 
+    <!-- ========== MODAL ĐỔI MÀU GIAO DIỆN ========== -->
+    <div id="accent-modal-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel accent-modal-panel" role="dialog" aria-modal="true" aria-label="Đổi màu giao diện">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3>🎨 Đổi màu giao diện</h3>
+          <button id="btn-close-accent-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+        <p class="modal-hint" style="margin:0 0 12px;">Chọn màu chủ đạo cho toàn bộ trang web (hỗ trợ cả chế độ Sáng và Tối).</p>
+        <div id="accent-swatch-grid" class="accent-swatch-grid" role="group" aria-label="Chọn màu chủ đạo">
+          <button class="accent-swatch-btn" type="button" data-accent="teal" aria-pressed="false">
+            <span class="accent-swatch-circle" style="background:#0f766e;" aria-hidden="true"></span>
+            <span class="accent-swatch-name">Xanh ngọc</span>
+            <span class="accent-swatch-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="accent-swatch-btn" type="button" data-accent="pink" aria-pressed="false">
+            <span class="accent-swatch-circle" style="background:#db2777;" aria-hidden="true"></span>
+            <span class="accent-swatch-name">Hồng</span>
+            <span class="accent-swatch-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="accent-swatch-btn" type="button" data-accent="green" aria-pressed="false">
+            <span class="accent-swatch-circle" style="background:#15803d;" aria-hidden="true"></span>
+            <span class="accent-swatch-name">Xanh lá</span>
+            <span class="accent-swatch-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="accent-swatch-btn" type="button" data-accent="red" aria-pressed="false">
+            <span class="accent-swatch-circle" style="background:#dc2626;" aria-hidden="true"></span>
+            <span class="accent-swatch-name">Đỏ</span>
+            <span class="accent-swatch-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="accent-swatch-btn" type="button" data-accent="purple" aria-pressed="false">
+            <span class="accent-swatch-circle" style="background:#7c3aed;" aria-hidden="true"></span>
+            <span class="accent-swatch-name">Tím</span>
+            <span class="accent-swatch-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="accent-swatch-btn" type="button" data-accent="blue" aria-pressed="false">
+            <span class="accent-swatch-circle" style="background:#2563eb;" aria-hidden="true"></span>
+            <span class="accent-swatch-name">Xanh dương</span>
+            <span class="accent-swatch-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="accent-swatch-btn" type="button" data-accent="orange" aria-pressed="false">
+            <span class="accent-swatch-circle" style="background:#ea580c;" aria-hidden="true"></span>
+            <span class="accent-swatch-name">Cam</span>
+            <span class="accent-swatch-check" aria-hidden="true">✓</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
     <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
   <script src="./supabase-config.js"></script>
-  <script src="./app.js?v=20261228h"></script>
+  <script src="./app.js?v=20261228i"></script>
 </body>
 </html>

@@ -12,6 +12,16 @@ const AI_AUTO_KEY = "tn_ai_auto_explain_v2";
 const AI_EXPLAIN_CACHE_KEY = "tn_ai_explain_cache_v1";
 const AI_ANSWERS_CACHE_PREFIX = "tn_ai_answers_v1_";
 const THEME_KEY = "tn_theme_mode";
+const ACCENT_KEY = "tn_accent_color";
+const ACCENT_THEMES = {
+  teal:   { name: "Xanh ngọc",  meta: "#0f766e" },
+  pink:   { name: "Hồng",       meta: "#db2777" },
+  green:  { name: "Xanh lá",    meta: "#15803d" },
+  red:    { name: "Đỏ",         meta: "#dc2626" },
+  purple: { name: "Tím",        meta: "#7c3aed" },
+  blue:   { name: "Xanh dương", meta: "#2563eb" },
+  orange: { name: "Cam",        meta: "#ea580c" },
+};
 const DIFF_CACHE_PREFIX = "tn_diff_cache_v1_";
 const AI_BOT_NAME = "Bé Dâu";
 const USERNAME_RE = /^[a-z0-9_.-]{3,30}$/;
@@ -1541,9 +1551,6 @@ function renderExamCardHtml(m, hist, showSubjectTag = false, showFolderBadge = f
   const hasProg = prog && answeredCount > 0;
   const totalProg = prog?.indices?.length || m.soCau;
 
-  const warnBadge = m.soCauCanKiemTra > 0
-    ? `<span class="badge badge-warn">${m.soCauCanKiemTra} cần kiểm tra</span>`
-    : "";
   const fullAttempts = countFullAttempts(m.id, hist, m.soCau);
   const doneBadge = fullAttempts > 0
     ? `<span class="exam-done-badge">✓ ${fullAttempts} lần</span>`
@@ -1574,7 +1581,7 @@ function renderExamCardHtml(m, hist, showSubjectTag = false, showFolderBadge = f
       <button class="exam-card" type="button" data-exam-id="${escapeHtml(m.id)}">
         <div class="exam-card-top">
           <span class="exam-label-pill">${escapeHtml(m.nhan)}</span>
-          <span class="exam-card-badges">${folderBadgeHtml}${doneBadge}${warnBadge}</span>
+          <span class="exam-card-badges">${folderBadgeHtml}${doneBadge}</span>
         </div>
         <h3 class="exam-title">${escapeHtml(m.tieuDe)}</h3>
         <div class="exam-meta-grid">
@@ -1699,7 +1706,7 @@ function renderHome() {
             role="listitem"
             tabindex="0"
             data-subject-id="${escapeHtml(s.id)}"
-            style="--subj-color:${escapeHtml(s.color)}; --subj-tint:${hexToRgba(s.color, 0.13)};"
+            style="${!s.color || s.color.toLowerCase() === "#0f766e" ? "--subj-color:var(--primary); --subj-tint:var(--primary-soft);" : `--subj-color:${escapeHtml(s.color)}; --subj-tint:${hexToRgba(s.color, 0.13)};`}"
           >
             <div class="subject-card-head">
               <div class="subject-card-main">
@@ -1882,7 +1889,8 @@ function renderSubjectView() {
     state.currentFolderId = null;
   }
 
-  $("subject-header").style.setProperty("--subj-color", subj.color || "#0f766e");
+  const isDefaultSubjColor = !subj.color || subj.color.toLowerCase() === "#0f766e";
+  $("subject-header").style.setProperty("--subj-color", isDefaultSubjColor ? "var(--header-grad)" : subj.color);
   $("subject-hero-icon").textContent = subj.icon || "📘";
   $("subject-hero-name").textContent = subj.name;
   $("subject-hero-desc").textContent = subj.description || "";
@@ -2075,7 +2083,7 @@ function renderSubjectView() {
             role="listitem"
             tabindex="0"
             data-folder-id="${escapeHtml(f.id)}"
-            style="--folder-color:${escapeHtml(f.color || "#0f766e")}; --folder-tint:${hexToRgba(f.color || "#0f766e", 0.14)};"
+            style="${!f.color || f.color.toLowerCase() === "#0f766e" ? "--folder-color:var(--primary); --folder-tint:var(--primary-soft);" : `--folder-color:${escapeHtml(f.color)}; --folder-tint:${hexToRgba(f.color, 0.14)};`}"
           >
             <div class="folder-card-top">
               <div class="folder-icon-box" aria-hidden="true">${escapeHtml(f.icon || "📁")}</div>
@@ -2160,7 +2168,8 @@ function renderSubjectView() {
   const folderExams = exams.filter((m) => getExamFolderId(m.id, subj.id) === activeFolder.id);
   foldersSec.classList.add("hidden");
   examsSecHead.classList.add("hidden");
-  activeFolderBar.style.setProperty("--folder-color", activeFolder.color || "#0f766e");
+  const isDefaultFolderColor = !activeFolder.color || activeFolder.color.toLowerCase() === "#0f766e";
+  activeFolderBar.style.setProperty("--folder-color", isDefaultFolderColor ? "var(--primary)" : activeFolder.color);
   activeFolderBar.innerHTML = `
     <div class="active-folder-left">
       <button id="btn-folder-back-all" class="mini-action-btn" type="button">← Tất cả</button>
@@ -4173,7 +4182,7 @@ function renderQuestion() {
     : `Câu ${q.soCau}`;
   $("q-orig-badge").textContent = q.nhanGoc || "";
   $("q-orig-badge").classList.toggle("hidden", !q.nhanGoc);
-  $("q-review-badge").classList.toggle("hidden", !q.canKiemTra);
+  $("q-review-badge").classList.add("hidden");
 
   const isFlagged = Boolean(session.flags[qKey]);
   const flagBtn = $("btn-flag");
@@ -4311,11 +4320,55 @@ function getThemeMode() {
   }
 }
 
+function getAccentColor() {
+  try {
+    const saved = localStorage.getItem(ACCENT_KEY);
+    return saved && Object.prototype.hasOwnProperty.call(ACCENT_THEMES, saved) ? saved : "teal";
+  } catch {
+    return "teal";
+  }
+}
+
+function applyAccentColor(key) {
+  const validKey = Object.prototype.hasOwnProperty.call(ACCENT_THEMES, key) ? key : "teal";
+  document.documentElement.dataset.accent = validKey;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta && getThemeMode() !== "dark") {
+    meta.setAttribute("content", ACCENT_THEMES[validKey].meta);
+  }
+  document.querySelectorAll("#accent-swatch-grid .accent-swatch-btn").forEach((btn) => {
+    const active = btn.dataset.accent === validKey;
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+}
+
+function openAccentModal() {
+  applyAccentColor(getAccentColor());
+  $("accent-modal-backdrop").classList.remove("hidden");
+  $("accent-modal-backdrop").setAttribute("aria-hidden", "false");
+}
+
+function closeAccentModal() {
+  $("accent-modal-backdrop").classList.add("hidden");
+  $("accent-modal-backdrop").setAttribute("aria-hidden", "true");
+}
+
+function selectAccentColor(key) {
+  const validKey = Object.prototype.hasOwnProperty.call(ACCENT_THEMES, key) ? key : "teal";
+  try { localStorage.setItem(ACCENT_KEY, validKey); } catch {}
+  applyAccentColor(validKey);
+  closeAccentModal();
+  showToast(`Đã đổi màu giao diện sang ${ACCENT_THEMES[validKey].name}!`);
+}
+
 function applyTheme(mode) {
   const isDark = mode === "dark";
   document.documentElement.dataset.theme = isDark ? "dark" : "light";
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", isDark ? "#0b1218" : "#0f766e");
+  if (meta) {
+    meta.setAttribute("content", isDark ? "#0b1218" : ACCENT_THEMES[getAccentColor()].meta);
+  }
   document.querySelectorAll(".js-theme-toggle").forEach((btn) => {
     btn.textContent = isDark ? "☀️ Sáng" : "🌙 Tối";
     btn.setAttribute("aria-pressed", String(isDark));
@@ -5709,6 +5762,18 @@ function bindEvents() {
     btn.addEventListener("click", toggleTheme);
   });
 
+  // Accent Color Picker Modal
+  document.querySelectorAll(".js-accent-toggle").forEach((btn) => {
+    btn.addEventListener("click", openAccentModal);
+  });
+  $("btn-close-accent-modal").addEventListener("click", closeAccentModal);
+  $("accent-modal-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("accent-modal-backdrop")) closeAccentModal();
+  });
+  $("accent-swatch-grid").querySelectorAll(".accent-swatch-btn").forEach((btn) => {
+    btn.addEventListener("click", () => selectAccentColor(btn.dataset.accent));
+  });
+
   // AI Tutor (Inline Quiz)
   $("ai-auto-toggle").addEventListener("change", (e) => {
     const on = Boolean(e.target.checked);
@@ -6030,6 +6095,7 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (!$("accent-modal-backdrop").classList.contains("hidden")) return closeAccentModal();
       if (!$("exam-tags-backdrop").classList.contains("hidden")) return closeExamTagsModal();
       if (!$("folder-modal-backdrop").classList.contains("hidden")) return closeFolderModal();
       if (!$("assign-folder-backdrop").classList.contains("hidden")) return closeAssignFolderModal();
@@ -6047,6 +6113,7 @@ function bindEvents() {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const tag = e.target && e.target.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable)) return;
+    if (!$("accent-modal-backdrop").classList.contains("hidden")) return;
     if (!$("exam-tags-backdrop").classList.contains("hidden")) return;
     if (!$("folder-modal-backdrop").classList.contains("hidden")) return;
     if (!$("assign-folder-backdrop").classList.contains("hidden")) return;
@@ -6128,6 +6195,7 @@ function bindEvents() {
 
 /* ---------- Init ---------- */
 (async function init() {
+  applyAccentColor(getAccentColor());
   applyTheme(getThemeMode());
   bindEvents();
 
