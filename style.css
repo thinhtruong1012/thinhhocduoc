@@ -2944,3 +2944,51 @@ input {
   border-color: #0ea5e9;
   color: #07131d;
 }
+
+/* ========== KEYBOARD SHORTCUT BADGES ========== */
+.opt-kbd {
+  display: none;
+  margin-left: auto;
+  flex-shrink: 0;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  align-items: center;
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.kbd-hint-bar {
+  display: none;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.kbd-hint-bar kbd {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .opt-kbd {
+    display: inline-flex;
+  }
+  .kbd-hint-bar {
+    display: block;
+  }
+}

@@ -2524,7 +2524,7 @@ function renderQuestion() {
     optsWrap.innerHTML = `<div class="alert-box alert-warn">Câu này không có phương án A/B/C/D trong đề gốc (dạng Đúng/Sai hoặc trả lời ngắn).</div>`;
   } else {
     optsWrap.innerHTML = q.luaChon
-      .map((opt) => {
+      .map((opt, idx) => {
         const cls = ["option-btn"];
         const isSel = userArr.includes(opt.kyHieu);
         if (showInstant && !q.canKiemTra) {
@@ -2534,10 +2534,12 @@ function renderQuestion() {
           cls.push("selected");
         }
         const disabled = showInstant && !q.canKiemTra ? "disabled" : "";
+        const kbdHtml = idx < 9 ? `<span class="opt-kbd" aria-hidden="true">${idx + 1}</span>` : "";
         return `
           <button class="${cls.join(" ")}" type="button" data-key="${escapeHtml(opt.kyHieu)}" ${disabled}>
             <span class="opt-key">${escapeHtml(opt.kyHieu)}</span>
             <span class="opt-text">${escapeHtml(opt.noiDung)}</span>
+            ${kbdHtml}
           </button>
         `;
       })
@@ -3869,15 +3871,37 @@ function bindEvents() {
       if (!$("move-exam-backdrop").classList.contains("hidden")) return closeMoveExamModal();
       if (!$("palette-backdrop").classList.contains("hidden")) return closePalette();
     }
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
     const tag = e.target && e.target.tagName;
-    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable)) return;
     if (!$("practice-range-backdrop").classList.contains("hidden")) return;
     if (!$("exam-setup-backdrop").classList.contains("hidden")) return;
     if (!$("ai-drawer-backdrop").classList.contains("hidden")) return;
+    if (!$("subject-modal-backdrop").classList.contains("hidden")) return;
+    if (!$("assign-modal-backdrop").classList.contains("hidden")) return;
+    if (!$("move-exam-backdrop").classList.contains("hidden")) return;
     if (!$("view-quiz").classList.contains("active")) return;
     if (!$("palette-backdrop").classList.contains("hidden")) return;
-    if (e.key === "ArrowLeft") $("btn-prev").click();
-    else if (e.key === "ArrowRight") $("btn-next").click();
+    if (e.key === "ArrowLeft") {
+      $("btn-prev").click();
+    } else if (e.key === "ArrowRight") {
+      $("btn-next").click();
+    } else if (/^[1-9]$/.test(e.key)) {
+      const optBtns = $("q-options").querySelectorAll(".option-btn");
+      const targetBtn = optBtns[Number(e.key) - 1];
+      if (targetBtn && !targetBtn.disabled) {
+        e.preventDefault();
+        targetBtn.click();
+      }
+    } else if (e.key === "f" || e.key === "F") {
+      e.preventDefault();
+      $("btn-flag").click();
+    } else if (e.key === "Enter" && tag !== "BUTTON" && tag !== "A") {
+      if (!$("q-action-row").classList.contains("hidden")) {
+        e.preventDefault();
+        $("btn-check-multi").click();
+      }
+    }
   });
 
   window.addEventListener("pagehide", () => {
