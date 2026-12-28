@@ -13,7 +13,7 @@ const AI_EXPLAIN_CACHE_KEY = "tn_ai_explain_cache_v1";
 const AI_ANSWERS_CACHE_PREFIX = "tn_ai_answers_v1_";
 const THEME_KEY = "tn_theme_mode";
 const DIFF_CACHE_PREFIX = "tn_diff_cache_v1_";
-const AI_BOT_NAME = "Mặp địt húi quắc";
+const AI_BOT_NAME = "Bé Dâu";
 const USERNAME_RE = /^[a-z0-9_.-]{3,30}$/;
 
 const BALANCE_PRESETS = {
@@ -4441,7 +4441,7 @@ function sendAiFollowup(exam, q, userVal, threadKey, text) {
 function buildAiThreadHtml(thread, { showTriggerIfEmpty }) {
   if (!thread) {
     if (showTriggerIfEmpty) {
-      return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Nhờ ${AI_BOT_NAME} giải thích</button>`;
+      return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Nhờ ${AI_BOT_NAME} giải thích <kbd class="ai-kbd-hint">Space</kbd></button>`;
     }
     return "";
   }
@@ -4478,7 +4478,7 @@ function buildAiThreadHtml(thread, { showTriggerIfEmpty }) {
   }
 
   if (!parts.length && showTriggerIfEmpty) {
-    return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Nhờ ${AI_BOT_NAME} giải thích</button>`;
+    return `<button class="btn btn-secondary btn-block ai-trigger-btn" type="button" data-ai-action="explain">✨ Nhờ ${AI_BOT_NAME} giải thích <kbd class="ai-kbd-hint">Space</kbd></button>`;
   }
 
   return parts.join("");
@@ -5732,6 +5732,16 @@ function bindEvents() {
     } else if (e.key === "f" || e.key === "F") {
       e.preventDefault();
       $("btn-flag").click();
+    } else if (e.code === "Space" || e.key === " " || e.key === "Tab") {
+      const box = $("ai-tutor-box");
+      if (box && !box.classList.contains("hidden")) {
+        const aiBtn = $("ai-inline-body")?.querySelector('[data-ai-action="explain"], [data-ai-action="retry-chat"]');
+        if (aiBtn && !aiBtn.disabled) {
+          e.preventDefault();
+          aiBtn.click();
+          box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      }
     } else if (e.key === "Enter" && tag !== "BUTTON" && tag !== "A") {
       if (!$("q-action-row").classList.contains("hidden")) {
         e.preventDefault();
