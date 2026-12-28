@@ -10,6 +10,7 @@ const GUEST_FLAG_KEY = "tn_guest_mode";
 const ACTIVE_SESSION_KEY = "tn_active_exam_v2";
 const AI_AUTO_KEY = "tn_ai_auto_explain_v2";
 const AI_EXPLAIN_CACHE_KEY = "tn_ai_explain_cache_v1";
+const AI_ANSWERS_CACHE_PREFIX = "tn_ai_answers_v1_";
 const THEME_KEY = "tn_theme_mode";
 const DIFF_CACHE_PREFIX = "tn_diff_cache_v1_";
 const AI_BOT_NAME = "Mặp địt húi quắc";
@@ -129,6 +130,8 @@ const state = {
   movingExamId: null,
   aiThreads: {}, // threadKey -> { interactionId, messages, loading, error, errorCode }
   aiDrawerCtx: null, // { exam, q, userVal, threadKey }
+  aiAnswerCache: {}, // examId -> { [soCau]: { answer: string[], explanation: string } }
+  aiSolvingKeys: {}, // `${examId}:${soCau}` -> { loading: boolean, error: string | null }
   difficultyCache: {}, // examId -> { map, source }
   examSetupPreset: "balanced",
   examSetupGradingMode: "end",
@@ -213,13 +216,179 @@ function normalizeAnswerList(val) {
   return [val];
 }
 
-function isAnswerCorrect(q, userVal) {
-  if (q.canKiemTra) return null;
+function isAnswerCorrect(q, userVal, overrideKeyArr = null) {
+  if (!overrideKeyArr && q.canKiemTra) return null;
   const userArr = normalizeAnswerList(userVal);
   if (!userArr.length) return false;
-  const keyArr = normalizeAnswerList(q.dapAnDung);
-  if (userArr.length !== keyArr.length) return false;
+  const keyArr = overrideKeyArr ? normalizeAnswerList(overrideKeyArr) : normalizeAnswerList(q.dapAnDung);
+  if (!keyArr.length || userArr.length !== keyArr.length) return false;
   return userArr.every((k, i) => k === keyArr[i]);
+}
+
+function readLocalAiAnswers(examId) {
+  try {
+    const raw = localStorage.getItem(AI_ANSWERS_CACHE_PREFIX + examId);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeLocalAiAnswers(examId, map) {
+  try {
+    localStorage.setItem(AI_ANSWERS_CACHE_PREFIX + examId, JSON.stringify(map || {}));
+  } catch {}
+}
+
+function getEffectiveAnswerInfo(exam, q) {
+  if (!q) return { hasKey: false, isAiSolved: false, keyArr: [], explanation: "" };
+  if (!q.canKiemTra) {
+    return {
+      hasKey: true,
+      isAiSolved: false,
+      keyArr: normalizeAnswerList(q.dapAnDung),
+      explanation: q.giaiThich || "",
+    };
+  }
+  const examId = exam ? exam.id : state.currentExam?.id;
+  if (examId) {
+    if (!state.aiAnswerCache[examId]) {
+      state.aiAnswerCache[examId] = readLocalAiAnswers(examId);
+    }
+    const cached = state.aiAnswerCache[examId][String(q.soCau)];
+    if (cached && Array.isArray(cached.answer) && cached.answer.length > 0) {
+      return {
+        hasKey: true,
+        isAiSolved: true,
+        keyArr: normalizeAnswerList(cached.answer),
+        explanation: cached.explanation || "",
+      };
+    }
+  }
+  return { hasKey: false, isAiSolved: false, keyArr: [], explanation: q.giaiThich || "" };
+}
+
+async function prefetchExamAiAnswers(exam) {
+  if (!exam || !exam.id) return;
+  const local = readLocalAiAnswers(exam.id);
+  state.aiAnswerCache[exam.id] = { ...(state.aiAnswerCache[exam.id] || {}), ...local };
+  const hasCanKiemTra = (exam.cauHoi || []).some((q) => q.canKiemTra && q.luaChon && q.luaChon.length >= 2);
+  if (!hasCanKiemTra || !sb) return;
+  try {
+    const { data, error } = await sb
+      .from("exam_question_ai_answer")
+      .select("so_cau, ai_answer, ai_explanation")
+      .eq("exam_id", exam.id);
+    if (error || !Array.isArray(data) || !data.length) return;
+    const map = { ...(state.aiAnswerCache[exam.id] || {}) };
+    data.forEach((row) => {
+      if (Array.isArray(row.ai_answer) && row.ai_answer.length > 0) {
+        map[String(row.so_cau)] = {
+          answer: normalizeAnswerList(row.ai_answer),
+          explanation: String(row.ai_explanation || ""),
+        };
+      }
+    });
+    state.aiAnswerCache[exam.id] = map;
+    writeLocalAiAnswers(exam.id, map);
+    if (
+      state.currentExam?.id === exam.id &&
+      $("view-quiz").classList.contains("active")
+    ) {
+      renderQuestion();
+    }
+  } catch {}
+}
+
+async function solveCanKiemTraQuestion(exam, q) {
+  if (!exam || !q || !q.canKiemTra || !q.luaChon || q.luaChon.length < 2) return;
+  const qKey = String(q.soCau);
+  const solveKey = `${exam.id}:${qKey}`;
+  if (state.aiSolvingKeys[solveKey]?.loading) return;
+
+  const existing = getEffectiveAnswerInfo(exam, q);
+  if (existing.hasKey) {
+    if (state.session && state.session.examId === exam.id) {
+      state.session.checked[qKey] = true;
+      saveProgress();
+    }
+    if (state.currentExam?.id === exam.id && $("view-quiz").classList.contains("active")) {
+      renderQuestion();
+    }
+    return;
+  }
+
+  if (!SUPA_CFG.url || !SUPA_CFG.publishableKey) {
+    state.aiSolvingKeys[solveKey] = {
+      loading: false,
+      error: "Chưa cấu hình máy chủ Supabase để nhờ AI giải câu này.",
+    };
+    if (state.currentExam?.id === exam.id && $("view-quiz").classList.contains("active")) {
+      renderQuestion();
+    }
+    return;
+  }
+
+  state.aiSolvingKeys[solveKey] = { loading: true, error: null };
+  if (state.currentExam?.id === exam.id && $("view-quiz").classList.contains("active")) {
+    renderQuestion();
+  }
+
+  try {
+    const userVal = state.session && state.session.examId === exam.id
+      ? state.session.answers[qKey]
+      : null;
+    const res = await fetch(`${SUPA_CFG.url}/functions/v1/ai-tutor`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        apikey: SUPA_CFG.publishableKey,
+      },
+      body: JSON.stringify({
+        mode: "solve",
+        examId: exam.id,
+        question: buildAiQuestionPayload(exam, q, userVal),
+      }),
+    });
+
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !Array.isArray(data?.answer) || !data.answer.length) {
+      state.aiSolvingKeys[solveKey] = {
+        loading: false,
+        error: data?.error || `${AI_BOT_NAME} chưa giải được câu này. Thử lại nhé.`,
+      };
+      return;
+    }
+
+    const ansArr = normalizeAnswerList(data.answer);
+    const map = { ...(state.aiAnswerCache[exam.id] || readLocalAiAnswers(exam.id)) };
+    map[qKey] = {
+      answer: ansArr,
+      explanation: String(data.explanation || ""),
+    };
+    state.aiAnswerCache[exam.id] = map;
+    writeLocalAiAnswers(exam.id, map);
+    delete state.aiSolvingKeys[solveKey];
+
+    if (state.session && state.session.examId === exam.id) {
+      state.session.checked[qKey] = true;
+      saveProgress();
+    }
+  } catch {
+    state.aiSolvingKeys[solveKey] = {
+      loading: false,
+      error: `Không kết nối được tới ${AI_BOT_NAME}. Kiểm tra mạng và thử lại nhé.`,
+    };
+  } finally {
+    if (state.aiSolvingKeys[solveKey]?.loading) {
+      state.aiSolvingKeys[solveKey].loading = false;
+    }
+    if (state.currentExam?.id === exam.id && $("view-quiz").classList.contains("active")) {
+      renderQuestion();
+    }
+  }
 }
 
 function getOptionText(q, key) {
@@ -2344,6 +2513,7 @@ async function startExam(examId, opts = {}) {
   try {
     const exam = await loadExam(examId);
     state.currentExam = exam;
+    prefetchExamAiAnswers(exam);
 
     const existing = opts.fresh ? null : getProgress(examId);
     if (existing && Array.isArray(existing.indices) && existing.indices.length) {
@@ -2511,13 +2681,17 @@ function renderQuestion() {
   }
 
   const multi = isMultiAnswer(q);
+  const eff = getEffectiveAnswerInfo(exam, q);
+  const solveState = state.aiSolvingKeys[`${exam.id}:${qKey}`];
+  const isSolvingNow = Boolean(solveState && solveState.loading);
   const instant = isInstantFeedbackEnabled(session);
   const showInstant = instant && Boolean(session.checked[qKey]);
+  const canGradeNow = showInstant && eff.hasKey;
   const userVal = session.answers[qKey];
   const userArr = normalizeAnswerList(userVal);
-  const keyArr = normalizeAnswerList(q.dapAnDung);
+  const keyArr = eff.keyArr;
 
-  $("q-multi-hint").classList.toggle("hidden", !multi || showInstant);
+  $("q-multi-hint").classList.toggle("hidden", !multi || canGradeNow);
 
   const optsWrap = $("q-options");
   if (!q.luaChon || !q.luaChon.length) {
@@ -2527,13 +2701,13 @@ function renderQuestion() {
       .map((opt, idx) => {
         const cls = ["option-btn"];
         const isSel = userArr.includes(opt.kyHieu);
-        if (showInstant && !q.canKiemTra) {
+        if (canGradeNow) {
           if (keyArr.includes(opt.kyHieu)) cls.push("correct");
           else if (isSel) cls.push("wrong");
         } else if (isSel) {
           cls.push("selected");
         }
-        const disabled = showInstant && !q.canKiemTra ? "disabled" : "";
+        const disabled = canGradeNow || isSolvingNow ? "disabled" : "";
         const kbdHtml = idx < 9 ? `<span class="opt-kbd" aria-hidden="true">${idx + 1}</span>` : "";
         return `
           <button class="${cls.join(" ")}" type="button" data-key="${escapeHtml(opt.kyHieu)}" ${disabled}>
@@ -2553,24 +2727,54 @@ function renderQuestion() {
   const actionRow = $("q-action-row");
   actionRow.classList.toggle(
     "hidden",
-    !(instant && multi && !showInstant && !q.canKiemTra),
+    !(instant && multi && !canGradeNow && !q.canKiemTra),
   );
 
   const fb = $("q-feedback");
-  if (instant && (showInstant || q.canKiemTra)) {
-    if (q.canKiemTra) {
+  if (instant && (canGradeNow || q.canKiemTra)) {
+    if (canGradeNow) {
+      const ok = isAnswerCorrect(q, userVal, keyArr);
+      const keyText = keyArr.join(", ");
+      fb.className = `feedback-box ${ok ? "fb-ok" : "fb-bad"}`;
+      if (eff.isAiSolved) {
+        fb.innerHTML =
+          `<div class="feedback-title">${ok ? `✓ Chính xác! (✨ ${AI_BOT_NAME} giải)` : `✗ Chưa đúng — ✨ ${AI_BOT_NAME} chọn: ${escapeHtml(keyText)}`}</div>` +
+          (eff.explanation ? `<div>${escapeHtml(eff.explanation)}</div>` : "") +
+          (q.giaiThich ? `<div style="margin-top:6px;"><strong>Ghi chú gốc:</strong> ${escapeHtml(q.giaiThich)}</div>` : "") +
+          `<div class="fb-ai-note">Đề gốc không đánh dấu đáp án — đáp án trên do ${AI_BOT_NAME} giải tham khảo.</div>`;
+      } else {
+        fb.innerHTML =
+          `<div class="feedback-title">${ok ? "✓ Chính xác!" : `✗ Chưa đúng — Đáp án đúng: ${escapeHtml(keyText)}`}</div>` +
+          (q.giaiThich ? `<div>${escapeHtml(q.giaiThich)}</div>` : "");
+      }
+    } else if (q.canKiemTra && isSolvingNow) {
+      fb.className = "feedback-box fb-warn";
+      fb.innerHTML =
+        `<div class="ai-loading" style="background:transparent;border:none;padding:2px 0;" role="status">` +
+          `<span class="ai-dots" aria-hidden="true"><span></span><span></span><span></span></span>` +
+          `<span>Đề gốc chưa có đáp án — ${AI_BOT_NAME} đang giải câu này để chấm đúng/sai…</span>` +
+        `</div>`;
+    } else if (q.canKiemTra && solveState?.error) {
+      fb.className = "feedback-box fb-warn";
+      fb.innerHTML =
+        `<div class="feedback-title">Chưa giải được câu này</div>` +
+        `<div>${escapeHtml(solveState.error)}</div>` +
+        `<button class="ai-retry-btn" type="button" id="btn-retry-ai-solve" style="margin-top:8px;">Thử giải lại</button>`;
+      const retryBtn = $("btn-retry-ai-solve");
+      if (retryBtn) {
+        retryBtn.addEventListener("click", () => solveCanKiemTraQuestion(exam, q));
+      }
+    } else if (q.canKiemTra && (!q.luaChon || !q.luaChon.length)) {
       fb.className = "feedback-box fb-warn";
       fb.innerHTML =
         `<div class="feedback-title">Câu này cần kiểm tra đáp án</div>` +
         `<div>${escapeHtml(q.lyDoKiemTra || "Đề gốc chưa có đáp án xác thực.")}</div>` +
         (q.giaiThich ? `<div style="margin-top:6px;"><strong>Ghi chú gốc:</strong> ${escapeHtml(q.giaiThich)}</div>` : "");
-    } else if (showInstant) {
-      const ok = isAnswerCorrect(q, userVal);
-      const keyText = keyArr.join(", ");
-      fb.className = `feedback-box ${ok ? "fb-ok" : "fb-bad"}`;
+    } else if (q.canKiemTra) {
+      fb.className = "feedback-box fb-warn";
       fb.innerHTML =
-        `<div class="feedback-title">${ok ? "✓ Chính xác!" : `✗ Chưa đúng — Đáp án đúng: ${escapeHtml(keyText)}`}</div>` +
-        (q.giaiThich ? `<div>${escapeHtml(q.giaiThich)}</div>` : "");
+        `<div class="feedback-title">Câu chưa có đáp án gốc</div>` +
+        `<div>Hãy chọn 1 đáp án, <strong>${AI_BOT_NAME}</strong> sẽ tự giải và chấm đúng/sai ngay lập tức.</div>`;
     }
     fb.classList.remove("hidden");
   } else {
@@ -2582,7 +2786,7 @@ function renderQuestion() {
   $("btn-next").classList.toggle("hidden", isLast);
   $("btn-submit").classList.toggle("hidden", !isLast);
 
-  const shouldShowAi = instant && (showInstant || q.canKiemTra);
+  const shouldShowAi = instant && (canGradeNow || (q.canKiemTra && (!q.luaChon || !q.luaChon.length)));
   renderInlineAiTutor(exam, q, userVal, shouldShowAi);
 }
 
@@ -2728,6 +2932,7 @@ function renderAiMarkdown(raw) {
 }
 
 function buildAiQuestionPayload(exam, q, userVal) {
+  const eff = getEffectiveAnswerInfo(exam, q);
   return {
     monHoc: exam.monHoc || "",
     tieuDe: exam.tieuDe || "",
@@ -2735,10 +2940,12 @@ function buildAiQuestionPayload(exam, q, userVal) {
     nhanGoc: q.nhanGoc || "",
     noiDung: q.noiDung || "",
     luaChon: (q.luaChon || []).map((o) => ({ kyHieu: o.kyHieu, noiDung: o.noiDung })),
-    dapAnDung: q.dapAnDung,
-    canKiemTra: Boolean(q.canKiemTra),
-    lyDoKiemTra: q.lyDoKiemTra || "",
-    giaiThich: q.giaiThich || "",
+    dapAnDung: eff.isAiSolved ? eff.keyArr : q.dapAnDung,
+    canKiemTra: eff.isAiSolved ? false : Boolean(q.canKiemTra),
+    lyDoKiemTra: eff.isAiSolved
+      ? `${AI_BOT_NAME} đã giải tham khảo: ${eff.keyArr.join(", ")}`
+      : (q.lyDoKiemTra || ""),
+    giaiThich: q.giaiThich || (eff.isAiSolved ? eff.explanation : ""),
     userAnswer: normalizeAnswerList(userVal),
   };
 }
@@ -3094,6 +3301,26 @@ function handleSelectOption(q, key) {
   const session = state.session;
   const qKey = String(q.soCau);
 
+  if (q.canKiemTra && q.luaChon && q.luaChon.length >= 2) {
+    session.answers[qKey] = key;
+    if (isInstantFeedbackEnabled(session)) {
+      const eff = getEffectiveAnswerInfo(state.currentExam, q);
+      if (eff.hasKey) {
+        session.checked[qKey] = true;
+        saveProgress();
+        renderQuestion();
+      } else {
+        saveProgress();
+        renderQuestion();
+        solveCanKiemTraQuestion(state.currentExam, q);
+      }
+      return;
+    }
+    saveProgress();
+    renderQuestion();
+    return;
+  }
+
   if (isMultiAnswer(q)) {
     const cur = new Set(normalizeAnswerList(session.answers[qKey]));
     if (cur.has(key)) cur.delete(key);
@@ -3155,8 +3382,9 @@ function renderPalette() {
       if (pos === session.currentIdx) cls.push("current");
       if (flagged) cls.push("flagged");
 
-      if (isInstantFeedbackEnabled(session) && session.checked[qKey] && !q.canKiemTra) {
-        cls.push(isAnswerCorrect(q, ans) ? "correct" : "wrong");
+      const eff = getEffectiveAnswerInfo(exam, q);
+      if (isInstantFeedbackEnabled(session) && session.checked[qKey] && eff.hasKey) {
+        cls.push(isAnswerCorrect(q, ans, eff.keyArr) ? "correct" : "wrong");
       } else if (hasAns) {
         cls.push("answered");
       }
@@ -3221,14 +3449,15 @@ async function submitExam(opts = {}) {
       const hasAns = Array.isArray(userVal) ? userVal.length > 0 : Boolean(userVal);
       let status = "skip";
 
-      if (q.canKiemTra) {
+      const eff = getEffectiveAnswerInfo(exam, q);
+      if (!eff.hasKey) {
         reviewCount += 1;
         status = "review";
       } else if (!hasAns) {
         skip += 1;
         status = "skip";
         wrongIndices.push(ri);
-      } else if (isAnswerCorrect(q, userVal)) {
+      } else if (isAnswerCorrect(q, userVal, eff.keyArr)) {
         correct += 1;
         status = "correct";
       } else {
@@ -3244,6 +3473,9 @@ async function submitExam(opts = {}) {
         userVal,
         status,
         flagged: Boolean(session.flags[qKey]),
+        aiSolved: eff.isAiSolved,
+        aiKeyArr: eff.isAiSolved ? eff.keyArr : null,
+        aiExplanation: eff.isAiSolved ? eff.explanation : "",
       });
     });
 
@@ -3432,6 +3664,7 @@ function renderReviewList(items) {
           ? `<span class="badge badge-neutral">Bỏ trống</span>`
           : `<span class="badge badge-warn">Cần kiểm tra</span>`;
       const flagB = it.flagged ? `<span class="badge badge-warn">⚑ Phân vân</span>` : "";
+      const aiSolvedB = it.aiSolved ? `<span class="badge badge-ai-solved">✨ AI giải</span>` : "";
       const diffLvl = state.lastResult?.difficultyMap?.[String(q.soCau)];
       const diffB = diffLvl && DIFF_LABELS[diffLvl]
         ? `<span class="badge badge-diff-${diffLvl}">${DIFF_LABELS[diffLvl]}</span>`
@@ -3441,10 +3674,17 @@ function renderReviewList(items) {
       const userText = userArr.length
         ? userArr.map((k) => getOptionText(q, k)).join("; ")
         : "Chưa chọn";
-      const keyArr = normalizeAnswerList(q.dapAnDung);
-      const keyText = q.canKiemTra
+      const keyArr = it.aiSolved ? normalizeAnswerList(it.aiKeyArr) : normalizeAnswerList(q.dapAnDung);
+      const keyText = it.aiSolved
+        ? keyArr.map((k) => getOptionText(q, k)).join("; ")
+        : q.canKiemTra
         ? `Cần kiểm tra (${q.lyDoKiemTra || "chưa có đáp án trong đề gốc"})`
         : keyArr.map((k) => getOptionText(q, k)).join("; ");
+
+      const keyLabel = it.aiSolved ? `Đáp án đúng (${AI_BOT_NAME} tham khảo):` : "Đáp án đúng:";
+      const explText = it.aiSolved
+        ? [it.aiExplanation, q.giaiThich ? `Ghi chú gốc: ${q.giaiThich}` : ""].filter(Boolean).join(" — ")
+        : q.giaiThich;
 
       const imgHtml = q.hinhAnh
         ? `<img class="rv-img" src="./${escapeHtml(q.hinhAnh)}" alt="Hình minh họa câu hỏi" />`
@@ -3456,14 +3696,15 @@ function renderReviewList(items) {
             <span class="badge badge-primary">Câu ${q.soCau}</span>
             ${q.nhanGoc ? `<span class="badge badge-neutral">${escapeHtml(q.nhanGoc)}</span>` : ""}
             ${badge}
+            ${aiSolvedB}
             ${diffB}
             ${flagB}
           </div>
           <div class="rv-stem">${escapeHtml(q.noiDung)}</div>
           ${imgHtml}
           <div class="rv-ans"><strong>Bạn chọn:</strong> ${escapeHtml(userText)}</div>
-          <div class="rv-ans"><strong>Đáp án đúng:</strong> ${escapeHtml(keyText)}</div>
-          ${q.giaiThich ? `<div class="rv-expl"><strong>Giải thích:</strong> ${escapeHtml(q.giaiThich)}</div>` : ""}
+          <div class="rv-ans"><strong>${keyLabel}</strong> ${escapeHtml(keyText)}</div>
+          ${explText ? `<div class="rv-expl"><strong>Giải thích:</strong> ${escapeHtml(explText)}</div>` : ""}
           <button class="btn-rv-ai" type="button" data-rv-idx="${it.realIdx}">✨ Hỏi ${AI_BOT_NAME} về câu này</button>
         </div>
       `;

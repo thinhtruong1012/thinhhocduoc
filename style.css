@@ -2992,3 +2992,20 @@ input {
     display: block;
   }
 }
+
+/* ========== AI-SOLVED REFERENCE ANSWER BADGES ========== */
+.badge-ai-solved {
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  border: 1px solid rgba(15, 118, 110, 0.3);
+}
+
+[data-theme="dark"] .badge-ai-solved {
+  border-color: rgba(45, 212, 191, 0.35);
+}
+
+.fb-ai-note {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
