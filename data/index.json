@@ -187,6 +187,17 @@
     "soCauCanKiemTra": 1
   },
   {
+    "id": "de19",
+    "file": "data/de19.json",
+    "nhan": "Đề kiểm tra 1",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Đề trắc nghiệm Miễn dịch học (GK Y20 – Câu 31–68)",
+    "nguonFile": "GK Y20 (1).pdf",
+    "soCau": 38,
+    "soCauCoDapAn": 38,
+    "soCauCanKiemTra": 0
+  },
+  {
     "id": "de14",
     "file": "data/de14.json",
     "nhan": "Đề 1",

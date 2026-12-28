@@ -1,0 +1,543 @@
+{
+  "id": "de19",
+  "nhan": "Đề kiểm tra 1",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Đề trắc nghiệm Miễn dịch học (GK Y20 – Câu 31–68)",
+  "nguonFile": "GK Y20 (1).pdf",
+  "soCauGoc": 38,
+  "soCauDaChuyen": 38,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Câu 31",
+      "noiDung": "Nồng độ IgG thấp nhất ở đối tượng nào ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Người già" },
+        { "kyHieu": "B", "noiDung": "3–6 tháng tuổi" },
+        { "kyHieu": "C", "noiDung": "Thiếu niên" },
+        { "kyHieu": "D", "noiDung": "Phụ nữ có thai" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trẻ sơ sinh nhận IgG từ mẹ qua nhau thai. Giai đoạn 3–6 tháng tuổi, lượng IgG của mẹ giảm dần trong khi hệ miễn dịch của trẻ chưa tự tổng hợp đủ, tạo ra khoảng trống miễn dịch sinh lý khiến nồng độ IgG thấp nhất.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Câu 32",
+      "noiDung": "Tình trạng tán huyết ở trẻ sơ sinh là do bất đồng nhóm máu hệ Rh của trẻ với mẹ. Lớp kháng thể nào làm trung gian cho quá trình này ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "IgA" },
+        { "kyHieu": "B", "noiDung": "IgE" },
+        { "kyHieu": "C", "noiDung": "IgG" },
+        { "kyHieu": "D", "noiDung": "IgM" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "IgG là lớp kháng thể duy nhất đi qua được hàng rào nhau thai từ mẹ sang thai nhi, gắn lên hồng cầu Rh(+) của trẻ gây tán huyết.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Câu 33",
+      "noiDung": "Vùng tủy là nơi biệt hóa lymphô bào B thành loại tế bào nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Đại bào" },
+        { "kyHieu": "B", "noiDung": "Lymphô T" },
+        { "kyHieu": "C", "noiDung": "Đại thực bào" },
+        { "kyHieu": "D", "noiDung": "Tương bào" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Tại vùng tủy (dây tủy) của hạch bạch huyết, lymphô bào B biệt hóa thành tương bào (plasma cell) để sản xuất kháng thể.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Câu 34",
+      "noiDung": "Đặc điểm nào sau đây KHÔNG PHÙ HỢP với tuyến ức ở người trưởng thành?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Giàu lymphô bào T" },
+        { "kyHieu": "B", "noiDung": "Phần lớn bị thay thế bởi mô mỡ" },
+        { "kyHieu": "C", "noiDung": "Kích thước ngày càng tăng theo độ tuổi" },
+        { "kyHieu": "D", "noiDung": "Đáp ứng miễn dịch tế bào" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Tuyến ức phát triển lớn nhất đến tuổi dậy thì, sau đó thoái triển dần theo độ tuổi và phần lớn nhu mô bị thay thế bởi mô mỡ ở người trưởng thành.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Câu 35",
+      "noiDung": "Dấu ấn CD68 giúp nhận diện tế bào nào sau đây ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Lymphô T ở tuyến ức" },
+        { "kyHieu": "B", "noiDung": "Lymphô B ở mô hạch" },
+        { "kyHieu": "C", "noiDung": "Tế bào nội mô mạch máu" },
+        { "kyHieu": "D", "noiDung": "Tương bào ở vùng tủy của hạch" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Đáp án gốc: D*. Về mặt chuyên môn, CD68 là dấu ấn đặc trưng của đại thực bào/monocyte. Trong 4 lựa chọn của đề gốc, không có đáp án ghi \"Đại thực bào\" (đáp án D ghi \"Tương bào ở vùng tủy của hạch\" có khả năng bị in nhầm từ \"Đại thực bào\"). Cần lưu ý kiến thức chuẩn là CD68 nhận diện đại thực bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Câu 36",
+      "noiDung": "Dấu ấn hóa mô miễn dịch nào giúp người làm xét ngiệm nhận diện được lympho T trong mẫu bệnh phẩm ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "CD20" },
+        { "kyHieu": "B", "noiDung": "Cytokeratin" },
+        { "kyHieu": "C", "noiDung": "CD31" },
+        { "kyHieu": "D", "noiDung": "CD3" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "CD3 là dấu ấn hóa mô miễn dịch đặc hiệu giúp nhận diện tế bào lympho T (CD20 nhận diện lympho B, Cytokeratin nhận diện tế bào biểu mô, CD31 nhận diện tế bào nội mô).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Câu 37",
+      "noiDung": "Dấu ấn hóa mô miễn dịch nào giúp người làm xét ngiệm nhận diện được tế bào nội mô mạch máu trong mẫu bệnh phẩm ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "CD20" },
+        { "kyHieu": "B", "noiDung": "Cytokeratin" },
+        { "kyHieu": "C", "noiDung": "CK34" },
+        { "kyHieu": "D", "noiDung": "CD31" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "CD31 (PECAM-1) là dấu ấn đặc trưng dùng để nhận diện tế bào nội mô mạch máu trong xét nghiệm hóa mô miễn dịch.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Câu 38",
+      "noiDung": "Cấu trúc nào KHÔNG phù hợp cấu tạo vùng vỏ hạch bạch huyết ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Đại thực bào" },
+        { "kyHieu": "B", "noiDung": "Lympho T là chủ yếu" },
+        { "kyHieu": "C", "noiDung": "Lympho B là chủ yếu" },
+        { "kyHieu": "D", "noiDung": "Nang bạch huyết" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Vùng vỏ hạch bạch huyết chứa các nang bạch huyết với thành phần chủ yếu là lympho B. Lympho T tập trung chủ yếu ở vùng cận vỏ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Câu 39",
+      "noiDung": "Sau khi chích ngừa thủy đậu, khả năng hoạt hóa bổ thể sẽ thay đổi như thế nào ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tăng" },
+        { "kyHieu": "B", "noiDung": "Giảm" },
+        { "kyHieu": "C", "noiDung": "Giữ nguyên" },
+        { "kyHieu": "D", "noiDung": "Tùy vaccine" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Chích ngừa tạo ra kháng thể đặc hiệu (IgG, IgM). Khi gặp kháng nguyên, phức hợp kháng nguyên–kháng thể sẽ kích hoạt mạnh hệ thống bổ thể theo con đường cổ điển.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Câu 40",
+      "noiDung": "Trước đây, Interferon-α là thuốc sử dụng để điều trị viêm gan siêu vi C mạn phổ biến nhất. Hiệu quả nào KHÔNG thuộc tác động của Interferon-α ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thoái biến RNA virus" },
+        { "kyHieu": "B", "noiDung": "Tác động trực tiếp lên virus" },
+        { "kyHieu": "C", "noiDung": "Ức chế tổng hợp protrein virus" },
+        { "kyHieu": "D", "noiDung": "Ức chế biểu lộ gen virus tạo ra virion" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Interferon-α không tác động trực tiếp lên virus mà gắn vào thụ thể trên tế bào chủ, kích hoạt các enzyme kháng virus làm thoái biến RNA virus, ức chế tổng hợp protein và ức chế tạo virion.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Câu 41",
+      "noiDung": "Bệnh nhi 9 tháng tuổi, lần đầu bị viêm họng do vi khuẩn Streptococcus. Nguyên nhân nào làm cho bệnh nhi này có đáp ứng miễn dịch dịch thể đặc hiệu với vi khuẩn ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Kháng nguyên vi khuẩn đúc khuôn để tạo ra kháng thể đặc hiệu" },
+        { "kyHieu": "B", "noiDung": "Kháng nguyên vi khuẩn kích thích sự nhân lên của clone tế bào B đặc hiệu" },
+        { "kyHieu": "C", "noiDung": "Kháng nguyên vi khuẩn bị thực bào bởi đại thực bào và bạch cầu hạt" },
+        { "kyHieu": "D", "noiDung": "Kháng nguyên vi khuẩn gắn lên phân tử PAMP trên tế bào B" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Theo thuyết chọn lọc dòng, các dòng tế bào B đặc hiệu đã có sẵn; kháng nguyên vi khuẩn chọn lọc và kích thích sự nhân lên của dòng (clone) tế bào B đặc hiệu đó.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Câu 42",
+      "noiDung": "Tính đặc hiệu của một kháng nguyên được quyết định bởi tính chất nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tính lạ của kháng nguyên" },
+        { "kyHieu": "B", "noiDung": "Toàn bộ cấu trúc của kháng nguyên" },
+        { "kyHieu": "C", "noiDung": "Đường xâm nhập của kháng nguyên" },
+        { "kyHieu": "D", "noiDung": "Các epitope của kháng nguyên" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Các epitope (quyết định kháng nguyên) trên bề mặt kháng nguyên là yếu tố quyết định tính đặc hiệu khi gắn với kháng thể hoặc thụ thể tế bào lympho.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Câu 43",
+      "noiDung": "Vì sao cùng một loại kháng nguyên nhưng cơ thể khác nhau có đáp ứng miễn dịch ở những mức độ khác nhau ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tính lạ của kháng nguyên" },
+        { "kyHieu": "B", "noiDung": "Tính sinh miễn dịch của kháng nguyên" },
+        { "kyHieu": "C", "noiDung": "Tính đặc hiệu của kháng nguyên" },
+        { "kyHieu": "D", "noiDung": "Tính di truyền khả năng đáp ứng của cá thể" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Khả năng đáp ứng miễn dịch với cùng một kháng nguyên khác nhau giữa các cá thể chủ yếu do yếu tố di truyền (đặc biệt là tính đa hình của hệ thống gen MHC/HLA).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Câu 44",
+      "noiDung": "Yếu tố nào có liên quan đến con đường xử lý kháng nguyên được trình diện trong khuôn khổ nhóm phù hợp mô lớp II ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Proteosome" },
+        { "kyHieu": "B", "noiDung": "Kháng nguyên protein ngoại sinh" },
+        { "kyHieu": "C", "noiDung": "Peptide vận chuyển (TAP)" },
+        { "kyHieu": "D", "noiDung": "Tất cả các tế bào có nhân" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Con đường MHC lớp II xử lý và trình diện các kháng nguyên protein ngoại sinh. Proteasome, TAP và tất cả các tế bào có nhân thuộc con đường MHC lớp I.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Câu 45",
+      "noiDung": "Loại tế bào lympho T nào nhận diện mảnh kháng nguyên trong quá trình xử lý và trình diện kháng nguyên nội sinh ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "CD5" },
+        { "kyHieu": "B", "noiDung": "CD4" },
+        { "kyHieu": "C", "noiDung": "CD8" },
+        { "kyHieu": "D", "noiDung": "CD28" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Kháng nguyên nội sinh được xử lý qua proteasome và trình diện trên phân tử MHC lớp I cho tế bào lympho T CD8+.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Câu 46",
+      "noiDung": "Yếu tố nào quyết định mảnh peptid kháng nguyên sẽ được trình diện hoặc trên phân tử HLA lớp I hoặc trên phân tử HLA lớp II ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Độ dài của mảnh peptid kháng nguyên" },
+        { "kyHieu": "B", "noiDung": "Thành phần cấu tạo của mảnh peptid kháng nguyên" },
+        { "kyHieu": "C", "noiDung": "Con đường xử lý mảnh peptid kháng nguyên trong tế bào APC" },
+        { "kyHieu": "D", "noiDung": "Ái lực giữa mảnh peptid kháng nguyên với phân tử HLA" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Con đường xử lý kháng nguyên trong tế bào APC (con đường bào tương/proteasome → HLA-I hay con đường nội bào/endolysosome → HLA-II) quyết định phân tử HLA trình diện.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Câu 47",
+      "noiDung": "Tế bào trình diện kháng nguyên sau khi được hoạt hoá sẽ giảm biểu lộ thụ thể nào trên bề mặt tế bào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Fc và mannose" },
+        { "kyHieu": "B", "noiDung": "MHC-II" },
+        { "kyHieu": "C", "noiDung": "B7" },
+        { "kyHieu": "D", "noiDung": "ICAM-1 và VCAM-1" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Sau khi hoạt hóa, tế bào trình diện kháng nguyên giảm khả năng bắt giữ kháng nguyên (giảm thụ thể Fc và mannose) và tăng biểu lộ MHC-II, B7, phân tử kết dính để trình diện cho lympho T.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Câu 48",
+      "noiDung": "Cyclosporine A là một chất ức chế tác động của IL-2. Cyclosporine A ảnh hưởng thế nào lên hệ miễn dịch?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Ức chế sự biệt hoá của lympho T" },
+        { "kyHieu": "B", "noiDung": "Ức chế sự hoạt hoá của tế bào trình diện kháng nguyên" },
+        { "kyHieu": "C", "noiDung": "Ức chế sự nhân dòng của lympho T" },
+        { "kyHieu": "D", "noiDung": "Ức chế quá trình trình diện kháng nguyên cho lympho T" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "IL-2 là cytokine thiết yếu giúp lympho T tăng sinh (nhân dòng). Ức chế tác động của IL-2 sẽ ức chế sự nhân dòng của lympho T.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Câu 49",
+      "noiDung": "Tế bào Th1 hoạt hoá đại thực bào bằng cơ chế nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Biểu hiện thụ thể Fc" },
+        { "kyHieu": "B", "noiDung": "Biểu hiện CD40L" },
+        { "kyHieu": "C", "noiDung": "Biểu hiện FasL" },
+        { "kyHieu": "D", "noiDung": "Biểu hiện thụ thể IL-2" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tế bào Th1 hoạt hóa đại thực bào bằng cách tiết IFN-γ và biểu hiện phân tử CD40L gắn với thụ thể CD40 trên bề mặt đại thực bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Câu 50",
+      "noiDung": "Kháng nguyên bào tương được trình diện qua con đường nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Xử lý tại endolysosome" },
+        { "kyHieu": "B", "noiDung": "Gắn với MHC-II tại lưới nội bào hạt" },
+        { "kyHieu": "C", "noiDung": "Proteasome giúp cắt nhỏ kháng nguyên trước khi đưa vào endosome" },
+        { "kyHieu": "D", "noiDung": "Có thể được trình diện trên MHC-I nhờ trình diện chéo" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Các lựa chọn A, B, C đều sai về cơ chế xử lý kháng nguyên bào tương (A, B thuộc MHC-II; C sai vì sau proteasome sẽ đưa vào lưới nội chất chứ không vào endosome). Kháng nguyên bào tương được trình diện trên phân tử MHC-I.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Câu 51",
+      "noiDung": "Khi cơ thể vật chủ bị nhiễm virus, kháng nguyên của virus có thể được trình diện cho lympho T CD4+ qua cơ chế nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Nếu virus bị thực bào bởi tế bào trình diện kháng nguyên, epitope của virus sẽ gắn với MHC-II tại late-endosome và trình diện cho lympho T CD4+" },
+        { "kyHieu": "B", "noiDung": "Nếu virus xâm nhập vào tế bào nhiễm, kháng nguyên virus sẽ được xử lý tại endolysosome, sau đó được trình diện cho lympho T CD4+ qua MHC-II" },
+        { "kyHieu": "C", "noiDung": "Nếu virus từ phagosome thoát ra bào tương, sẽ được xử lý bởi proteasome và trình diện cho lympho T CD4+ qua MHC-II" },
+        { "kyHieu": "D", "noiDung": "Nếu kháng nguyên virus do tế bào vật chủ sản xuất ra, nó sẽ được đưa vào lưới nội bào hạt, gắn với MHC-II và trình diện cho lympho T CD4+" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Để trình diện cho lympho T CD4+ qua MHC-II, virus phải bị thực bào bởi tế bào trình diện kháng nguyên, xử lý trong túi nội bào và gắn với MHC-II tại late-endosome.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Câu 52",
+      "noiDung": "[Câu hỏi theo hình minh họa] ... loại tế bào nào?\n(Mô tả sơ đồ gốc: Vi sinh vật bị thực bào trong túi và bào tương → IFN-γ tác động giúp tiêu diệt vi sinh vật trong phagolysosome; vi sinh vật còn sống trong bào tương → [Tế bào gì?] → Tiêu diệt tế bào nhiễm.)",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "CTL CD8+" },
+        { "kyHieu": "B", "noiDung": "Th1" },
+        { "kyHieu": "C", "noiDung": "Th2" },
+        { "kyHieu": "D", "noiDung": "Th17" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Vi sinh vật còn sống trong bào tương được trình diện qua MHC-I và bị tiêu diệt cùng với tế bào nhiễm bởi tế bào lympho T gây độc CTL CD8+.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Câu 53",
+      "noiDung": "Cytokine nào được sản xuất bởi lympho T giúp hoá hướng động và hoạt hoá eosinophil?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "IL-8" },
+        { "kyHieu": "B", "noiDung": "TSLP" },
+        { "kyHieu": "C", "noiDung": "TGF-β" },
+        { "kyHieu": "D", "noiDung": "IL-5" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "IL-5 do tế bào lympho Th2 sản xuất có vai trò hóa hướng động, kích thích phát triển và hoạt hóa bạch cầu ái toan (eosinophil).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Câu 54",
+      "noiDung": "Cytokine nào quan trọng cho việc định hướng đáp ứng miễn dịch theo hướng Th1?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "IL-2 và IL-12" },
+        { "kyHieu": "B", "noiDung": "INF-γ và TGF-β" },
+        { "kyHieu": "C", "noiDung": "INF-γ và IL-12" },
+        { "kyHieu": "D", "noiDung": "IL-1 và IL-12" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "IFN-γ và IL-12 là hai cytokine quan trọng nhất định hướng tế bào T CD4+ biệt hóa thành tế bào Th1.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Câu 55",
+      "noiDung": "Cytokine nào đặc trưng cho đáp ứng miễn dịch qua trung gian Th2?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "IL-4" },
+        { "kyHieu": "B", "noiDung": "IL-14" },
+        { "kyHieu": "C", "noiDung": "INF-γ" },
+        { "kyHieu": "D", "noiDung": "IL-6" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "IL-4 là cytokine đặc trưng nhất của đáp ứng miễn dịch qua trung gian Th2 (cùng với IL-5 và IL-13).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Câu 56",
+      "noiDung": "Secukinumab là kháng thể đơn dòng kháng IL-17 được sử dụng trong điều trị vảy nến. Secukinumab giúp ức chế hoạt động của loại tế bào miễn dịch nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Neutrophil" },
+        { "kyHieu": "B", "noiDung": "Eosinophil" },
+        { "kyHieu": "C", "noiDung": "Lympho Th1" },
+        { "kyHieu": "D", "noiDung": "Lympho Th2" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "IL-17 có tác dụng chính là huy động và hoạt hóa neutrophil đến ổ viêm. Kháng thể kháng IL-17 (Secukinumab) giúp ức chế hoạt động của neutrophil trong bệnh vảy nến.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Câu 57",
+      "noiDung": "Một bệnh nhân nữ 40 tuổi thường xuyên nổi mày đay, xét nghiệm máu thấy nồng độ IgE toàn phần huyết thanh tăng. Đáp ứng miễn dịch qua trung gian tế bào lympho T nào có liên quan đến sự tăng IgE của bệnh nhân?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Th1" },
+        { "kyHieu": "B", "noiDung": "Th2" },
+        { "kyHieu": "C", "noiDung": "Th17" },
+        { "kyHieu": "D", "noiDung": "CTL (lympho T CD8+)" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tế bào Th2 tiết IL-4 và IL-13 kích thích tế bào B chuyển lớp kháng thể sang IgE, liên quan trực tiếp đến các phản ứng dị ứng như mày đay.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Câu 58",
+      "noiDung": "Nghiên cứu cho thấy bệnh nhân hen suyễn khi nhiễm virus SARS-CoV-2 ít có nguy cơ diễn tiến nặng hơn so với người không bị hen suyễn. Cơ chế miễn dịch nào liên quan đến hiện tượng này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Đáp ứng Th1 sẵn có ức chế đáp ứng Th2 do virus tạo ra" },
+        { "kyHieu": "B", "noiDung": "Đáp ứng Th2 sẵn có ức chế đáp ứng Th1 do virus tạo ra" },
+        { "kyHieu": "C", "noiDung": "Đáp ứng Th2 sẵn có ức chế đáp ứng Th17 do virus tạo ra" },
+        { "kyHieu": "D", "noiDung": "Đáp ứng Th1 sẵn có ức chế đáp ứng Th17 do virus tạo ra" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Bệnh nhân hen suyễn có ưu thế đáp ứng Th2 sẵn có; đáp ứng này giúp điều hòa ức chế phần nào đáp ứng viêm quá mức kiểu Th1 do virus SARS-CoV-2 gây ra.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Câu 59",
+      "noiDung": "Khi nhận được đủ 2 tín hiệu của quá trình trình diện kháng nguyên, lympho T sẽ tiết ra cytokine nào để tự giúp nó tăng sinh?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "IL-2" },
+        { "kyHieu": "B", "noiDung": "TNF-α" },
+        { "kyHieu": "C", "noiDung": "IL-6" },
+        { "kyHieu": "D", "noiDung": "IL-12" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Khi nhận đủ 2 tín hiệu hoạt hóa, lympho T tiết IL-2 để tự kích thích tăng sinh theo cơ chế tự tiết (autocrine).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Câu 60",
+      "noiDung": "Lympho T CD4+ sau khi được trình diện kháng nguyên có nguồn gốc từ virus sẽ sản xuất ra loại cytokine nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "IL-2" },
+        { "kyHieu": "B", "noiDung": "TNF-α" },
+        { "kyHieu": "C", "noiDung": "INF-γ" },
+        { "kyHieu": "D", "noiDung": "IL-12" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Kháng nguyên có nguồn gốc từ virus định hướng tế bào T CD4+ biệt hóa thành Th1, sản xuất cytokine đặc trưng là IFN-γ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Câu 61",
+      "noiDung": "Một con chuột được gây đột biến làm thay đổi cấu trúc của phân tử thụ thể IL-2R, khiến IL-2 không gắn lên được IL-2R nữa. Có sự thay đổi về miễn dịch như thế nào trên con chuột đột biến đó?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Suy giảm đáp ứng miễn dịch bẩm sinh" },
+        { "kyHieu": "B", "noiDung": "Giảm số lượng tế bào lympho B" },
+        { "kyHieu": "C", "noiDung": "Tăng các phản ứng quá mẫn" },
+        { "kyHieu": "D", "noiDung": "Giảm số lượng tế bào lympho T hành sự" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Khi IL-2 không gắn được lên thụ thể IL-2R, lympho T không thể tăng sinh và biệt hóa bình thường, dẫn đến giảm số lượng tế bào lympho T hành sự.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Câu 62",
+      "noiDung": "Bệnh nhân vảy nến được sinh thiết thương tổn da, nhuộm hóa mô miễn dịch và quan sát thấy nơi thương tổn có nhiều neutrophil thấm nhập. Đáp ứng miễn dịch nào xảy ra trên bệnh nhân vảy nến?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Th1" },
+        { "kyHieu": "B", "noiDung": "Th2" },
+        { "kyHieu": "C", "noiDung": "Th17" },
+        { "kyHieu": "D", "noiDung": "CTL" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Sự thấm nhập nhiều neutrophil tại thương tổn da trong bệnh vảy nến là đặc trưng của đáp ứng miễn dịch qua trung gian tế bào Th17 (thông qua IL-17).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Câu 63",
+      "noiDung": "Một bệnh nhân nữ 18 tuổi đến khám bị sưng quanh môi mỗi khi ăn tôm sú. Test lẩy da thấy dương tính với gạch tôm. Đáp ứng miễn dịch nào gây ra tình trạng trên?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Th1" },
+        { "kyHieu": "B", "noiDung": "Th2" },
+        { "kyHieu": "C", "noiDung": "Th17" },
+        { "kyHieu": "D", "noiDung": "CTL" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Phản ứng dị ứng thức ăn (sưng môi, test lẩy da dương tính) là phản ứng quá mẫn týp I qua trung gian IgE, được điều khiển bởi đáp ứng miễn dịch Th2.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Câu 64",
+      "noiDung": "Đặc điểm của bán kháng nguyên là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Có tính sinh miễn dịch đầy đủ" },
+        { "kyHieu": "B", "noiDung": "Có tính đặc hiệu kháng nguyên" },
+        { "kyHieu": "C", "noiDung": "Có tính di truyền theo loài" },
+        { "kyHieu": "D", "noiDung": "Có tính sinh kháng thể thụ động" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Bán kháng nguyên (hapten) không có tính sinh miễn dịch khi đứng độc lập, nhưng có tính đặc hiệu kháng nguyên (có khả năng gắn kết đặc hiệu với kháng thể).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Câu 65",
+      "noiDung": "Một số loại virus như EBV có khả năng ức chế hoạt động của proteasome, khi đó, quá trình trình diện kháng nguyên nào bị ảnh hưởng?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Kháng nguyên của vi sinh vật bị thực bào" },
+        { "kyHieu": "B", "noiDung": "Trình diện kháng nguyên nội bào trên MHC-II bị ức chế" },
+        { "kyHieu": "C", "noiDung": "Kháng nguyên của vi sinh vật nội bào" },
+        { "kyHieu": "D", "noiDung": "Trình diện kháng nguyên ngoại bào trên MHC-I bị ức chế" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Proteasome phân cắt protein nội bào thành mảnh peptid để trình diện qua MHC-I. Ức chế proteasome làm ảnh hưởng đến việc trình diện kháng nguyên của vi sinh vật nội bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Câu 66",
+      "noiDung": "Dạng kháng nguyên nào được trình diện qua nhóm phù hợp mô lớp I ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào ung thư" },
+        { "kyHieu": "B", "noiDung": "Vi rút" },
+        { "kyHieu": "C", "noiDung": "Dị ứng nguyên" },
+        { "kyHieu": "D", "noiDung": "Độc tố của vi khuẩn" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Vi rút là dạng kháng nguyên nội sinh điển hình được xử lý và trình diện qua phân tử nhóm phù hợp mô lớp I (MHC-I). (Lưu ý: kháng nguyên từ tế bào ung thư cũng trình diện qua MHC-I, nhưng vi rút là đáp án kinh điển nhất trong ngân hàng đề).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Câu 67",
+      "noiDung": "Tế bào nào là tế bào trình diện kháng nguyên chuyên nghiệp?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào đáy" },
+        { "kyHieu": "B", "noiDung": "Tế bào Kupffer" },
+        { "kyHieu": "C", "noiDung": "Tế bào gan" },
+        { "kyHieu": "D", "noiDung": "Tế bào hồng cầu" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tế bào trình diện kháng nguyên chuyên nghiệp gồm tế bào tua gai, đại thực bào và lympho B. Tế bào Kupffer là đại thực bào cư trú tại gan.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Câu 68",
+      "noiDung": "Tế bào trình diện kháng nguyên chuyên nghiệp KHÔNG có những đặc điểm nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Trình diện kháng nguyên cho tế bào lympho T CD4+" },
+        { "kyHieu": "B", "noiDung": "Có cấu trúc gồm một chuỗi polypeptide" },
+        { "kyHieu": "C", "noiDung": "Trình diện những mảnh kháng nguyên protein đã được xử lý ở proteasome" },
+        { "kyHieu": "D", "noiDung": "Phát ra tín hiệu thu hút Th (T Helper – T hỗ trợ) đến" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Phân tử MHC lớp II trên tế bào trình diện kháng nguyên chuyên nghiệp có cấu trúc gồm 2 chuỗi polypeptide (α và β), không phải một chuỗi polypeptide.",
+      "canKiemTra": false
+    }
+  ]
+}
