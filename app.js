@@ -126,6 +126,12 @@ const state = {
   pendingUpserts: {}, // examId -> session | null
   syncTimerId: null,
   syncStatus: "local",
+  realtimeChannel: null,
+  realtimeDebounceId: null,
+  syncInFlight: false,
+  lastCloudPullAt: 0,
+  lastLocalWriteAt: 0,
+  accessToken: null,
   currentExam: null,
   session: null,
   lastResult: null,
@@ -537,11 +543,15 @@ function updateAccountBar() {
     nameEl.textContent = `👤 ${state.user.displayName} (@${state.user.username})`;
     if (state.syncStatus === "syncing") badgeEl.textContent = "☁️ Đang đồng bộ…";
     else if (state.syncStatus === "offline") badgeEl.textContent = "⚠️ Lưu tạm trên máy (mất mạng)";
-    else badgeEl.textContent = "☁️ Đã đồng bộ cloud";
+    else badgeEl.textContent = "⚡ Đã đồng bộ";
+    badgeEl.classList.add("clickable");
+    badgeEl.title = "Bấm để đồng bộ ngay";
     btnEl.textContent = "Đăng xuất";
   } else {
     nameEl.textContent = "👤 Chế độ Khách";
     badgeEl.textContent = "Chỉ lưu trên trình duyệt này";
+    badgeEl.classList.remove("clickable");
+    badgeEl.removeAttribute("title");
     btnEl.textContent = "Đăng nhập";
   }
 }
@@ -673,34 +683,64 @@ function generateUniqueSlug(name, excludeId = null) {
   return candidate;
 }
 
-/* ---------- Cloud Sync (Supabase) ---------- */
-async function loadUserCloudData(userId) {
+/* ---------- Cloud Sync (Supabase Parallel + Realtime) ---------- */
+async function loadUserCloudData(userId, opts = {}) {
   if (!sb || !userId) return;
-  setSyncStatus("syncing");
+  const silent = Boolean(opts.silent);
+  if (!silent) setSyncStatus("syncing");
   try {
-    // 1. Profile
-    const { data: prof } = await sb
-      .from("profiles")
-      .select("username, display_name")
-      .eq("id", userId)
-      .maybeSingle();
+    const [profRes, assignRes, folderRes, subjRes, progRes, histRes] = await Promise.all([
+      sb
+        .from("profiles")
+        .select("username, display_name")
+        .eq("id", userId)
+        .maybeSingle(),
+      sb
+        .from("user_exam_assignments")
+        .select("exam_id, subject_id, folder_id, tags")
+        .eq("user_id", userId),
+      sb
+        .from("user_folders")
+        .select("id, subject_id, name, icon, color, sort_order, created_at")
+        .eq("user_id", userId)
+        .order("sort_order", { ascending: true })
+        .order("created_at", { ascending: true }),
+      sb
+        .from("user_subjects")
+        .select("id, slug, name, description, icon, color, sort_order, is_default, created_at")
+        .eq("user_id", userId)
+        .order("sort_order", { ascending: true })
+        .order("created_at", { ascending: true }),
+      sb
+        .from("quiz_progress")
+        .select("exam_id, session_data, updated_at")
+        .eq("user_id", userId),
+      sb
+        .from("quiz_history")
+        .select("*")
+        .eq("user_id", userId)
+        .order("created_at", { ascending: false })
+        .limit(200),
+    ]);
 
+    if (assignRes.error) throw assignRes.error;
+    if (folderRes.error) throw folderRes.error;
+    if (subjRes.error) throw subjRes.error;
+    if (progRes.error) throw progRes.error;
+    if (histRes.error) throw histRes.error;
+
+    // 1. Profile
+    const prof = profRes.data;
     if (prof) {
       state.user.username = prof.username;
       state.user.displayName = prof.display_name || prof.username;
     }
 
-    // 2. Exam assignments (fetch first so auto-seeding respects explicit reassignments)
-    const { data: assignRows, error: assignErr } = await sb
-      .from("user_exam_assignments")
-      .select("exam_id, subject_id, folder_id, tags")
-      .eq("user_id", userId);
-
-    if (assignErr) throw assignErr;
+    // 2. Exam assignments
     state.examAssignments = {};
     state.examFolders = {};
     state.examTags = {};
-    (assignRows || []).forEach((r) => {
+    (assignRes.data || []).forEach((r) => {
       if (r.subject_id) state.examAssignments[r.exam_id] = r.subject_id;
       if (r.folder_id) state.examFolders[r.exam_id] = r.folder_id;
       if (Array.isArray(r.tags) && r.tags.length) {
@@ -710,26 +750,10 @@ async function loadUserCloudData(userId) {
     });
 
     // 2b. Folders inside subjects
-    const { data: folderRows, error: folderErr } = await sb
-      .from("user_folders")
-      .select("id, subject_id, name, icon, color, sort_order, created_at")
-      .eq("user_id", userId)
-      .order("sort_order", { ascending: true })
-      .order("created_at", { ascending: true });
-
-    if (folderErr) throw folderErr;
-    state.folders = folderRows || [];
+    state.folders = folderRes.data || [];
 
     // 3. Subjects
-    const { data: subjRows, error: subjErr } = await sb
-      .from("user_subjects")
-      .select("id, slug, name, description, icon, color, sort_order, is_default, created_at")
-      .eq("user_id", userId)
-      .order("sort_order", { ascending: true })
-      .order("created_at", { ascending: true });
-
-    if (subjErr) throw subjErr;
-
+    const subjRows = subjRes.data;
     if (!subjRows || subjRows.length === 0) {
       // Auto-seed default subject(s) for new user from manifest
       const seeds = makeLocalDefaultSubjects().map((s, idx) => ({
@@ -778,31 +802,26 @@ async function loadUserCloudData(userId) {
     }
     persistSubjectsCache();
 
-    // 4. Progress
-    const { data: progRows, error: progErr } = await sb
-      .from("quiz_progress")
-      .select("exam_id, session_data, updated_at")
-      .eq("user_id", userId);
-
-    if (progErr) throw progErr;
-    state.cloudProgressMap = {};
-    (progRows || []).forEach((row) => {
+    // 4. Progress (preserve local unsaved changes if any examId is in pendingUpserts)
+    const nextProgress = {};
+    (progRes.data || []).forEach((row) => {
       if (row.session_data && typeof row.session_data === "object") {
-        state.cloudProgressMap[row.exam_id] = row.session_data;
-        writeJSON(progressKey(row.exam_id), row.session_data);
+        nextProgress[row.exam_id] = row.session_data;
       }
+    });
+    if (silent && Object.keys(state.pendingUpserts).length) {
+      Object.keys(state.pendingUpserts).forEach((eid) => {
+        if (state.pendingUpserts[eid] === null) delete nextProgress[eid];
+        else nextProgress[eid] = state.pendingUpserts[eid];
+      });
+    }
+    state.cloudProgressMap = nextProgress;
+    Object.entries(nextProgress).forEach(([eid, sess]) => {
+      writeJSON(progressKey(eid), sess);
     });
 
     // 5. History
-    const { data: histRows, error: histErr } = await sb
-      .from("quiz_history")
-      .select("*")
-      .eq("user_id", userId)
-      .order("created_at", { ascending: false })
-      .limit(200);
-
-    if (histErr) throw histErr;
-    state.cloudHistory = (histRows || []).map((r) => ({
+    state.cloudHistory = (histRes.data || []).map((r) => ({
       id: r.id,
       examId: r.exam_id,
       nhan: r.nhan,
@@ -821,21 +840,24 @@ async function loadUserCloudData(userId) {
       timestamp: r.created_at ? new Date(r.created_at).getTime() : Date.now(),
     }));
     writeJSON(historyKey(), state.cloudHistory);
+    state.lastCloudPullAt = Date.now();
     setSyncStatus("synced");
   } catch {
-    state.examAssignments = readJSON(assignmentsKey(), {});
-    state.subjects = readJSON(subjectsKey(), null) || makeLocalDefaultSubjects();
-    const missing = findMissingBuiltinSubjects(state.subjects, state.examAssignments);
-    if (missing.length) {
-      missing.forEach((s, idx) => {
-        state.subjects.push({
-          ...s,
-          sort_order: state.subjects.length + idx,
-          is_default: false,
+    if (!silent) {
+      state.examAssignments = readJSON(assignmentsKey(), {});
+      state.subjects = readJSON(subjectsKey(), null) || makeLocalDefaultSubjects();
+      const missing = findMissingBuiltinSubjects(state.subjects, state.examAssignments);
+      if (missing.length) {
+        missing.forEach((s, idx) => {
+          state.subjects.push({
+            ...s,
+            sort_order: state.subjects.length + idx,
+            is_default: false,
+          });
         });
-      });
+      }
+      state.cloudHistory = readJSON(historyKey(), []);
     }
-    state.cloudHistory = readJSON(historyKey(), []);
     setSyncStatus("offline");
   }
 }
@@ -843,11 +865,12 @@ async function loadUserCloudData(userId) {
 function scheduleCloudUpsert(examId, sessionDataOrNull) {
   if (!state.user || !sb) return;
   state.pendingUpserts[examId] = sessionDataOrNull;
+  state.lastLocalWriteAt = Date.now();
   setSyncStatus("syncing");
   clearTimeout(state.syncTimerId);
   state.syncTimerId = setTimeout(() => {
     flushProgressNow();
-  }, 700);
+  }, 250);
 }
 
 async function flushProgressNow() {
@@ -858,32 +881,152 @@ async function flushProgressNow() {
   if (!entries.length) return;
   state.pendingUpserts = {};
   const userId = state.user.id;
+  state.lastLocalWriteAt = Date.now();
 
   try {
-    for (const [examId, payload] of entries) {
-      if (payload === null) {
-        const { error } = await sb
-          .from("quiz_progress")
-          .delete()
-          .eq("user_id", userId)
-          .eq("exam_id", examId);
-        if (error) throw error;
-      } else {
-        const { error } = await sb.from("quiz_progress").upsert(
-          {
-            user_id: userId,
-            exam_id: examId,
-            session_data: payload,
-            updated_at: new Date().toISOString(),
-          },
-          { onConflict: "user_id,exam_id" },
-        );
-        if (error) throw error;
-      }
-    }
+    const nowIso = new Date().toISOString();
+    await Promise.all(
+      entries.map(async ([examId, payload]) => {
+        if (payload === null) {
+          const { error } = await sb
+            .from("quiz_progress")
+            .delete()
+            .eq("user_id", userId)
+            .eq("exam_id", examId);
+          if (error) throw error;
+        } else {
+          const { error } = await sb.from("quiz_progress").upsert(
+            {
+              user_id: userId,
+              exam_id: examId,
+              session_data: payload,
+              updated_at: nowIso,
+            },
+            { onConflict: "user_id,exam_id" },
+          );
+          if (error) throw error;
+        }
+      }),
+    );
+    state.lastLocalWriteAt = Date.now();
     setSyncStatus("synced");
   } catch {
     setSyncStatus("offline");
+  }
+}
+
+function flushProgressKeepalive() {
+  if (!state.user || !state.accessToken || !SUPA_CFG.url || !SUPA_CFG.publishableKey) return;
+  const entries = Object.entries(state.pendingUpserts);
+  if (!entries.length) return;
+  const userId = state.user.id;
+  const nowIso = new Date().toISOString();
+  const baseHeaders = {
+    "Content-Type": "application/json",
+    apikey: SUPA_CFG.publishableKey,
+    Authorization: `Bearer ${state.accessToken}`,
+  };
+  entries.forEach(([examId, payload]) => {
+    try {
+      if (payload === null) {
+        const url = `${SUPA_CFG.url}/rest/v1/quiz_progress?user_id=eq.${encodeURIComponent(userId)}&exam_id=eq.${encodeURIComponent(examId)}`;
+        fetch(url, { method: "DELETE", headers: baseHeaders, keepalive: true }).catch(() => {});
+      } else {
+        const url = `${SUPA_CFG.url}/rest/v1/quiz_progress?on_conflict=user_id,exam_id`;
+        fetch(url, {
+          method: "POST",
+          headers: { ...baseHeaders, Prefer: "resolution=merge-duplicates,return=minimal" },
+          body: JSON.stringify({
+            user_id: userId,
+            exam_id: examId,
+            session_data: payload,
+            updated_at: nowIso,
+          }),
+          keepalive: true,
+        }).catch(() => {});
+      }
+    } catch {}
+  });
+}
+
+function stopRealtimeSync() {
+  if (state.realtimeDebounceId) {
+    clearTimeout(state.realtimeDebounceId);
+    state.realtimeDebounceId = null;
+  }
+  if (state.realtimeChannel && sb) {
+    try { sb.removeChannel(state.realtimeChannel); } catch {}
+  }
+  state.realtimeChannel = null;
+}
+
+function startRealtimeSync(userId) {
+  stopRealtimeSync();
+  if (!sb || !userId || typeof sb.channel !== "function") return;
+  try {
+    const channel = sb.channel(`sync-u-${userId}`);
+    const tables = [
+      "quiz_progress",
+      "quiz_history",
+      "user_subjects",
+      "user_folders",
+      "user_exam_assignments",
+    ];
+    tables.forEach((tbl) => {
+      channel.on(
+        "postgres_changes",
+        {
+          event: "*",
+          schema: "public",
+          table: tbl,
+          filter: `user_id=eq.${userId}`,
+        },
+        () => {
+          if (Date.now() - state.lastLocalWriteAt < 1200) return;
+          clearTimeout(state.realtimeDebounceId);
+          state.realtimeDebounceId = setTimeout(() => {
+            refreshCloudDataFast({ reason: "realtime" });
+          }, 250);
+        },
+      );
+    });
+    channel.subscribe();
+    state.realtimeChannel = channel;
+  } catch {}
+}
+
+async function refreshCloudDataFast(opts = {}) {
+  if (!state.user || !sb) return;
+  if (state.syncInFlight) return;
+  if (!opts.force && Date.now() - state.lastCloudPullAt < 2000) return;
+
+  state.syncInFlight = true;
+  try {
+    if (Object.keys(state.pendingUpserts).length) {
+      await flushProgressNow();
+    }
+    await loadUserCloudData(state.user.id, { silent: true });
+
+    if ($("view-home").classList.contains("active")) {
+      renderHome();
+    } else if ($("view-subject").classList.contains("active")) {
+      renderSubjectView();
+    } else if ($("view-history").classList.contains("active")) {
+      renderHistoryList($("global-history-list"), getHistory());
+    } else if ($("view-quiz").classList.contains("active") && state.currentExam && state.session) {
+      const remote = state.cloudProgressMap[state.currentExam.id];
+      if (remote && Number(remote.updatedAt || 0) > Number(state.session.updatedAt || 0) + 1500) {
+        state.session = remote;
+        writeJSON(progressKey(state.currentExam.id), remote);
+        renderQuestion();
+        showToast("⚡ Đã đồng bộ tiến độ mới từ thiết bị khác");
+      }
+    }
+    if (opts.reason === "manual") {
+      showToast("⚡ Đã đồng bộ mới nhất!");
+    }
+  } finally {
+    state.syncInFlight = false;
   }
 }
 
@@ -1145,12 +1288,13 @@ function showAuthScreen() {
   showView("view-auth");
 }
 
-async function enterSignedInUser(supaUser) {
+async function enterSignedInUser(supaUser, accessToken = null) {
   const meta = supaUser.user_metadata || {};
   const fallbackUsername =
     meta.username || (supaUser.email || "").split("@")[0] || "hocvien";
   state.guestMode = false;
   state.currentSubjectId = null;
+  if (accessToken) state.accessToken = accessToken;
   try { sessionStorage.removeItem(GUEST_FLAG_KEY); } catch {}
   state.user = {
     id: supaUser.id,
@@ -1159,15 +1303,17 @@ async function enterSignedInUser(supaUser) {
   };
   updateAccountBar();
 
-  await ensureManifest();
-  await loadUserCloudData(supaUser.id);
+  await Promise.all([ensureManifest(), loadUserCloudData(supaUser.id)]);
+  startRealtimeSync(supaUser.id);
   setActiveExam(null);
   renderHome();
   showView("view-home");
 }
 
 async function enterGuestMode() {
+  stopRealtimeSync();
   state.user = null;
+  state.accessToken = null;
   state.guestMode = true;
   state.currentSubjectId = null;
   state.currentFolderId = null;
@@ -1318,12 +1464,14 @@ async function handleAccountAction() {
   if (state.user) {
     if (!confirm("Bạn muốn đăng xuất khỏi tài khoản này?")) return;
     await flushProgressNow();
+    stopRealtimeSync();
     setActiveExam(null);
     stopTimer();
     try {
       await sb.auth.signOut();
     } catch {}
     state.user = null;
+    state.accessToken = null;
     state.subjects = [];
     state.examAssignments = {};
     state.folders = [];
@@ -5594,11 +5742,35 @@ function bindEvents() {
 
   window.addEventListener("pagehide", () => {
     saveProgress();
+    flushProgressKeepalive();
     flushProgressNow();
   });
   window.addEventListener("beforeunload", () => {
     saveProgress();
+    flushProgressKeepalive();
   });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") {
+      saveProgress();
+      flushProgressKeepalive();
+      flushProgressNow();
+    } else if (document.visibilityState === "visible") {
+      refreshCloudDataFast({ reason: "visible" });
+    }
+  });
+  window.addEventListener("focus", () => {
+    refreshCloudDataFast({ reason: "focus" });
+  });
+  window.addEventListener("online", () => {
+    flushProgressNow();
+    refreshCloudDataFast({ force: true, reason: "online" });
+  });
+  const syncBadgeEl = $("sync-badge");
+  if (syncBadgeEl) {
+    syncBadgeEl.addEventListener("click", () => {
+      if (state.user) refreshCloudDataFast({ force: true, reason: "manual" });
+    });
+  }
 }
 
 /* ---------- Init ---------- */
@@ -5608,9 +5780,15 @@ function bindEvents() {
 
   if (sb) {
     try {
+      sb.auth.onAuthStateChange((_ev, sess) => {
+        state.accessToken = sess?.access_token || null;
+      });
+    } catch {}
+    try {
       const { data } = await sb.auth.getSession();
       if (data?.session?.user) {
-        await enterSignedInUser(data.session.user);
+        state.accessToken = data.session.access_token || null;
+        await enterSignedInUser(data.session.user, data.session.access_token);
         return;
       }
     } catch {}

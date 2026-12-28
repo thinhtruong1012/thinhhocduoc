@@ -351,6 +351,16 @@ input {
   color: rgba(255, 255, 255, 0.88);
 }
 
+.sync-badge.clickable {
+  cursor: pointer;
+  text-decoration: underline dotted rgba(255, 255, 255, 0.45);
+  text-underline-offset: 3px;
+}
+
+.sync-badge.clickable:hover {
+  color: #ffffff;
+}
+
 .btn-account-action {
   background: rgba(255, 255, 255, 0.95);
   color: var(--primary-dark);
