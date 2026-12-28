@@ -785,7 +785,7 @@
       "luaChon": [
         {
           "kyHieu": "A",
-          "noiDung": "Có thể tiêu diệt tế bào đích theo cơ chế gây độc tế bào phụ thuộc kháng thể. (S)"
+          "noiDung": "Có thể tiêu diệt tế bào đích theo cơ chế gây độc tế bào phụ thuộc kháng thể."
         },
         {
           "kyHieu": "B",
@@ -800,7 +800,7 @@
           "noiDung": "Gián tiếp làm giảm phản ứng viêm."
         }
       ],
-      "dapAnDung": "A",
+      "dapAnDung": "D",
       "giaiThich": "",
       "canKiemTra": false
     },
