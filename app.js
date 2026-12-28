@@ -4400,11 +4400,93 @@ function getOrCreateAiThread(threadKey) {
   return state.aiThreads[threadKey];
 }
 
+const LATEX_SYMBOL_MAP = {
+  alpha: "α",
+  beta: "β",
+  gamma: "γ",
+  delta: "δ",
+  Delta: "Δ",
+  epsilon: "ε",
+  varepsilon: "ε",
+  theta: "θ",
+  kappa: "κ",
+  lambda: "λ",
+  mu: "μ",
+  pi: "π",
+  rho: "ρ",
+  sigma: "σ",
+  tau: "τ",
+  phi: "φ",
+  varphi: "φ",
+  psi: "ψ",
+  omega: "ω",
+  Omega: "Ω",
+  rightarrow: "→",
+  to: "→",
+  leftarrow: "←",
+  leftrightarrow: "⇌",
+  rightleftharpoons: "⇌",
+  Rightarrow: "⇒",
+  uparrow: "↑",
+  downarrow: "↓",
+  geq: "≥",
+  ge: "≥",
+  leq: "≤",
+  le: "≤",
+  neq: "≠",
+  ne: "≠",
+  approx: "≈",
+  pm: "±",
+  times: "×",
+  cdot: "·",
+  infty: "∞",
+  circ: "°",
+};
+
+const LATEX_CMD_NAMES = Object.keys(LATEX_SYMBOL_MAP).sort((a, b) => b.length - a.length);
+const LATEX_CMD_RE = new RegExp(`\\\\(${LATEX_CMD_NAMES.join("|")})(?![A-Za-z])`, "g");
+
+function renderLatexMathToHtml(expr) {
+  let s = String(expr || "");
+  // Unwrap text/font commands iteratively for simple nesting
+  for (let i = 0; i < 4; i += 1) {
+    const next = s.replace(/\\(?:text|mathrm|mathbf|textbf|textit|rm)\{([^{}]*)\}/g, "$1");
+    if (next === s) break;
+    s = next;
+  }
+  s = s.replace(LATEX_CMD_RE, (_m, cmd) => LATEX_SYMBOL_MAP[cmd] ?? cmd);
+  // Superscripts & subscripts
+  s = s.replace(/\^\{([^{}]+)\}/g, "<sup>$1</sup>");
+  s = s.replace(/\^([A-Za-z0-9+\-°])/g, "<sup>$1</sup>");
+  s = s.replace(/_\{([^{}]+)\}/g, "<sub>$1</sub>");
+  s = s.replace(/_([A-Za-z0-9+\-])/g, "<sub>$1</sub>");
+  // Remove spacing commands & stray braces inside math
+  s = s.replace(/\\[,;! ]/g, " ");
+  s = s.replace(/\\left|\\right/g, "");
+  s = s.replace(/[{}]/g, "");
+  return s.replace(/\s{2,}/g, " ").trim();
+}
+
 function formatAiInlineText(escapedLine) {
-  return escapedLine
+  let s = String(escapedLine || "");
+  // Display / inline LaTeX delimiters
+  s = s.replace(/\$\$([^$]+?)\$\$/g, (_m, expr) => renderLatexMathToHtml(expr));
+  s = s.replace(/\\\[([\s\S]+?)\\\]/g, (_m, expr) => renderLatexMathToHtml(expr));
+  s = s.replace(/\\\(([\s\S]+?)\\\)/g, (_m, expr) => renderLatexMathToHtml(expr));
+  s = s.replace(/\$(?!\s)([^$\n]+?)(?<!\s)\$/g, (full, expr) => {
+    const t = expr.trim();
+    if (/^\d+(?:[.,]\d+)?$/.test(t)) return full;
+    if (!/[\\^_]/.test(t) && t.includes(" ")) return full;
+    return renderLatexMathToHtml(t);
+  });
+  // Stray bare LaTeX symbol commands outside $...$
+  s = s.replace(LATEX_CMD_RE, (_m, cmd) => LATEX_SYMBOL_MAP[cmd] ?? cmd);
+
+  return s
     .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*\*([^*]+)\*\*\*/g, "<strong><em>$1</em></strong>")
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
-    .replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s.,;:!?)']|$)/g, "$1<em>$2</em>");
+    .replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s.,;:!?)'"]|$)/g, "$1<em>$2</em>");
 }
 
 function renderAiMarkdown(raw) {
@@ -4412,12 +4494,12 @@ function renderAiMarkdown(raw) {
   if (!safe) return "";
   const lines = safe.split(/\r?\n/);
   const out = [];
-  let inList = false;
+  let listTag = null;
 
   const closeList = () => {
-    if (inList) {
-      out.push("</ul>");
-      inList = false;
+    if (listTag) {
+      out.push(`</${listTag}>`);
+      listTag = null;
     }
   };
 
@@ -4427,13 +4509,26 @@ function renderAiMarkdown(raw) {
       closeList();
       continue;
     }
-    const bullet = line.match(/^[-*•]\s+(.*)$/);
-    if (bullet) {
-      if (!inList) {
+    const heading = line.match(/^#{1,4}\s+(.*)$/);
+    const ulBullet = line.match(/^[-*+•]\s+(.*)$/);
+    const olBullet = line.match(/^\d+\.\s+(.*)$/);
+    if (heading) {
+      closeList();
+      out.push(`<p><strong>${formatAiInlineText(heading[1])}</strong></p>`);
+    } else if (ulBullet) {
+      if (listTag !== "ul") {
+        closeList();
         out.push("<ul>");
-        inList = true;
+        listTag = "ul";
       }
-      out.push(`<li>${formatAiInlineText(bullet[1])}</li>`);
+      out.push(`<li>${formatAiInlineText(ulBullet[1])}</li>`);
+    } else if (olBullet) {
+      if (listTag !== "ol") {
+        closeList();
+        out.push("<ol>");
+        listTag = "ol";
+      }
+      out.push(`<li>${formatAiInlineText(olBullet[1])}</li>`);
     } else {
       closeList();
       out.push(`<p>${formatAiInlineText(line)}</p>`);
