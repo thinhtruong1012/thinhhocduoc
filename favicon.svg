@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="52%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#0b5d57"/>
+    </linearGradient>
+    <linearGradient id="pillRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="48%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="pillWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <clipPath id="capsuleClip">
+      <rect x="-44" y="-23" width="88" height="46" rx="23" ry="23"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded pharmacy teal badge -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2.5"/>
+
+  <!-- Subtle drop shadow behind pill -->
+  <g transform="translate(66 68) rotate(-45)">
+    <rect x="-44" y="-23" width="88" height="46" rx="23" ry="23" fill="#042f2e" opacity="0.28"/>
+  </g>
+
+  <!-- Tilted two-tone capsule pill -->
+  <g transform="translate(64 64) rotate(-45)">
+    <g clip-path="url(#capsuleClip)">
+      <!-- Lower-left white half -->
+      <rect x="-46" y="-25" width="46" height="50" fill="url(#pillWhite)"/>
+      <!-- Upper-right coral-red half -->
+      <rect x="0" y="-25" width="46" height="50" fill="url(#pillRed)"/>
+      <!-- Seam shadow & crisp divider -->
+      <rect x="-2" y="-25" width="2" height="50" fill="#0f172a" opacity="0.10"/>
+      <rect x="0" y="-25" width="1.8" height="50" fill="#7f1d1d" opacity="0.18"/>
+      <!-- Glossy specular highlight along top edge -->
+      <rect x="-34" y="-17" width="68" height="8" rx="4" fill="#ffffff" opacity="0.48"/>
+      <!-- Small top-left sparkle pill glint -->
+      <circle cx="-27" cy="-13" r="3" fill="#ffffff" opacity="0.72"/>
+      <!-- Soft bottom rim shading -->
+      <rect x="-44" y="15" width="88" height="10" fill="#0f172a" opacity="0.10"/>
+    </g>
+    <!-- Crisp outer border for legibility at 16x16 -->
+    <rect x="-44" y="-23" width="88" height="46" rx="23" ry="23" fill="none" stroke="#ffffff" stroke-opacity="0.42" stroke-width="1.5"/>
+  </g>
+</svg>

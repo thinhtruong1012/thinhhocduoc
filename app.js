@@ -449,6 +449,42 @@ function getActiveExamKey() {
   return `${storageScopePrefix()}${ACTIVE_SESSION_KEY}`;
 }
 
+function rangeCovKey(examId) {
+  return `${storageScopePrefix()}range_cov_v1_${examId}`;
+}
+
+function readRangeCoverage(examId) {
+  try {
+    const raw = localStorage.getItem(rangeCovKey(examId));
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed
+      .map((n) => Number(n))
+      .filter((n) => Number.isFinite(n) && n > 0);
+  } catch {
+    return [];
+  }
+}
+
+function writeRangeCoverage(examId, soCauList) {
+  const k = rangeCovKey(examId);
+  const uniq = Array.from(
+    new Set(
+      (Array.isArray(soCauList) ? soCauList : [])
+        .map((n) => Number(n))
+        .filter((n) => Number.isFinite(n) && n > 0)
+    )
+  ).sort((a, b) => a - b);
+  if (!uniq.length) {
+    removeKey(k);
+    return;
+  }
+  try {
+    localStorage.setItem(k, JSON.stringify(uniq));
+  } catch {}
+}
+
 function setActiveExam(examId) {
   const k = getActiveExamKey();
   if (examId) {
@@ -3736,7 +3772,30 @@ async function submitExam(opts = {}) {
       !session.isRetryWrong &&
       !session.practiceRange &&
       session.indices.length === examTotalCount;
-    const isFullAttempt = Boolean(isWholeExam && skip === 0);
+    let isFullAttempt = Boolean(isWholeExam && skip === 0);
+    let completedViaSlices = false;
+    let rangeCoveredCount = 0;
+
+    if (isFullAttempt) {
+      writeRangeCoverage(exam.id, []);
+    } else if (!session.isRetryWrong && session.mode === "practice" && session.practiceRange && skip === 0) {
+      const covered = new Set(readRangeCoverage(exam.id));
+      session.indices.forEach((ri) => {
+        const sc = Number(exam.cauHoi[ri]?.soCau);
+        if (Number.isFinite(sc) && sc > 0) covered.add(sc);
+      });
+      const allCovered =
+        exam.cauHoi.length > 0 &&
+        exam.cauHoi.every((q) => covered.has(Number(q.soCau)));
+      if (allCovered) {
+        isFullAttempt = true;
+        completedViaSlices = true;
+        writeRangeCoverage(exam.id, []);
+      } else {
+        rangeCoveredCount = covered.size;
+        writeRangeCoverage(exam.id, Array.from(covered));
+      }
+    }
 
     const entry = {
       examId: exam.id,
@@ -3752,6 +3811,8 @@ async function submitExam(opts = {}) {
       totalGradable,
       durationSec,
       isFullAttempt,
+      completedViaSlices,
+      rangeCoveredCount,
       attemptedCount: session.indices.length,
       examTotalCount,
       selfNote: "",
@@ -3817,9 +3878,17 @@ function renderResult() {
     const fullCount = countFullAttempts(exam.id, null, exam.cauHoi.length);
     if (entry.isFullAttempt) {
       attemptPill.className = "result-attempt-pill attempt-full";
+      const fullSub = entry.completedViaSlices
+        ? "Bạn đã làm đủ trọn bộ qua các phần chia nhỏ — lần làm này đã được tính (+1)!"
+        : "Lần làm này đã được tính (+1) vì bạn đã làm đủ toàn bộ câu hỏi.";
       attemptPill.innerHTML =
         `<span>🏆 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>` +
-        `<span class="attempt-sub">Lần làm này đã được tính (+1) vì bạn đã làm đủ toàn bộ câu hỏi.</span>`;
+        `<span class="attempt-sub">${fullSub}</span>`;
+    } else if (entry.rangeCoveredCount > 0 && entry.mode === "practice" && practiceRange) {
+      attemptPill.className = "result-attempt-pill attempt-partial";
+      attemptPill.innerHTML =
+        `<span>🔁 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>` +
+        `<span class="attempt-sub">Đã tích lũy ${entry.rangeCoveredCount}/${exam.cauHoi.length} câu qua Chia phần — làm đủ phần còn lại sẽ tự tính +1 lần trọn bộ.</span>`;
     } else {
       const reason =
         entry.isRetryWrong || (entry.attemptedCount || items.length) < exam.cauHoi.length
