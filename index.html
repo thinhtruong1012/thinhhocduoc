@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=20261228b" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=20261228b" />
   <link rel="manifest" href="./site.webmanifest?v=20261228b" />
-  <link rel="stylesheet" href="./style.css?v=20261228c" />
+  <link rel="stylesheet" href="./style.css?v=20261228d" />
   <script>
     (function () {
       try {
@@ -326,6 +326,7 @@
         </div>
 
         <div id="subject-folder-bar" class="folder-pill-bar hidden" role="tablist" aria-label="Lọc theo thư mục"></div>
+        <div id="subject-tag-bar" class="tag-filter-bar hidden" aria-label="Lọc theo hashtag"></div>
         <div id="subject-active-folder-bar" class="active-folder-bar hidden"></div>
 
         <div id="subject-folders-section" class="subject-folders-section hidden">
@@ -984,11 +985,53 @@
       </div>
     </div>
 
+    <!-- ========== MODAL GẮN HASHTAG CHO ĐỀ ========== -->
+    <div id="exam-tags-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel" role="dialog" aria-modal="true" aria-label="Gắn hashtag cho đề">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3 id="exam-tags-modal-title">🏷️ Gắn hashtag</h3>
+          <button id="btn-close-exam-tags-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+
+        <div id="exam-tags-modal-sub" class="exam-setup-summary"></div>
+
+        <form id="form-exam-tags" class="modal-form" novalidate>
+          <div id="exam-tags-current" class="exam-tags-editor-list"></div>
+
+          <div class="tag-input-row">
+            <input
+              id="exam-tag-input"
+              type="text"
+              placeholder="Nhập hashtag (vd: giữa-kì, đề-khó…)"
+              maxlength="28"
+              autocomplete="off"
+            />
+            <button id="btn-add-exam-tag" class="btn btn-secondary btn-sm" type="button">
+              + Thêm
+            </button>
+          </div>
+
+          <div class="field-group">
+            <label>Gợi ý nhanh (chạm để bật/tắt)</label>
+            <div id="exam-tags-suggestions" class="ai-quick-chips tag-suggestion-chips"></div>
+          </div>
+
+          <div class="self-note-footer">
+            <span id="exam-tags-count" class="self-note-count">0/8 hashtag</span>
+            <button id="btn-save-exam-tags" class="btn btn-primary btn-sm" type="submit">
+              Lưu hashtag
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
     <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
   <script src="./supabase-config.js"></script>
-  <script src="./app.js?v=20261228c"></script>
+  <script src="./app.js?v=20261228d"></script>
 </body>
 </html>

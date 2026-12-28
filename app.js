@@ -31,6 +31,8 @@ const DIFF_LABELS = {
 const SUBJECT_ICONS = ["🧬", "💊", "🧪", "🦠", "🩺", "❤️", "🧠", "📚", "📝", "⭐"];
 const FOLDER_ICONS = ["📁", "📂", "📌", "⭐", "🔥", "🧬", "🦠", "💊", "📝", "🎯", "🧪", "🩺"];
 const SUBJECT_COLORS = ["#0f766e", "#1d4ed8", "#4f46e5", "#be123c", "#b45309", "#047857"];
+const DEFAULT_TAG_PRESETS = ["trọng-tâm", "đề-khó", "giữa-kì", "cuối-kì", "hay-nhầm", "đã-thuộc"];
+const MAX_EXAM_TAGS = 8;
 
 const BUILTIN_SUBJECT_STYLES = {
   "sinh-ly-benh-mien-dich": {
@@ -114,8 +116,10 @@ const state = {
   examAssignments: {}, // examId -> subjectId
   folders: [], // [{ id, subject_id, name, icon, color, sort_order }]
   examFolders: {}, // examId -> folderId
+  examTags: {}, // examId -> string[]
   currentSubjectId: null, // active subject when inside #view-subject
   currentFolderId: null, // null = All, "__unfiled__" = unfiled, or folderId
+  currentTagFilter: null, // active #tag filter inside #view-subject
   quizReturnView: "view-home", // "view-subject" | "view-home"
   cloudProgressMap: {}, // examId -> session
   cloudHistory: [], // array of history entries
@@ -138,6 +142,8 @@ const state = {
   folderModalIcon: FOLDER_ICONS[0],
   folderModalColor: SUBJECT_COLORS[0],
   folderCreatedCallback: null,
+  editingTagsExamId: null,
+  editingTagsDraft: [],
   editingNoteExamId: null,
   aiThreads: {}, // threadKey -> { interactionId, messages, loading, error, errorCode }
   aiDrawerCtx: null, // { exam, q, userVal, threadKey }
@@ -463,6 +469,10 @@ function examFoldersKey() {
   return `${storageScopePrefix()}exam_folders_v1`;
 }
 
+function examTagsKey() {
+  return `${storageScopePrefix()}exam_tags_v1`;
+}
+
 function getActiveExamKey() {
   return `${storageScopePrefix()}${ACTIVE_SESSION_KEY}`;
 }
@@ -621,8 +631,10 @@ function loadGuestSubjects() {
   state.examAssignments = readJSON(assignmentsKey(), {});
   state.folders = readJSON(foldersKey(), []);
   state.examFolders = readJSON(examFoldersKey(), {});
+  state.examTags = readJSON(examTagsKey(), {});
   if (!Array.isArray(state.folders)) state.folders = [];
   if (!state.examFolders || typeof state.examFolders !== "object") state.examFolders = {};
+  if (!state.examTags || typeof state.examTags !== "object") state.examTags = {};
   const saved = readJSON(subjectsKey(), null);
   if (Array.isArray(saved) && saved.length) {
     state.subjects = saved;
@@ -648,6 +660,7 @@ function persistSubjectsCache() {
   writeJSON(assignmentsKey(), state.examAssignments);
   writeJSON(foldersKey(), state.folders);
   writeJSON(examFoldersKey(), state.examFolders);
+  writeJSON(examTagsKey(), state.examTags);
 }
 
 function generateUniqueSlug(name, excludeId = null) {
@@ -680,15 +693,20 @@ async function loadUserCloudData(userId) {
     // 2. Exam assignments (fetch first so auto-seeding respects explicit reassignments)
     const { data: assignRows, error: assignErr } = await sb
       .from("user_exam_assignments")
-      .select("exam_id, subject_id, folder_id")
+      .select("exam_id, subject_id, folder_id, tags")
       .eq("user_id", userId);
 
     if (assignErr) throw assignErr;
     state.examAssignments = {};
     state.examFolders = {};
+    state.examTags = {};
     (assignRows || []).forEach((r) => {
       if (r.subject_id) state.examAssignments[r.exam_id] = r.subject_id;
       if (r.folder_id) state.examFolders[r.exam_id] = r.folder_id;
+      if (Array.isArray(r.tags) && r.tags.length) {
+        const clean = sanitizeTagList(r.tags);
+        if (clean.length) state.examTags[r.exam_id] = clean;
+      }
     });
 
     // 2b. Folders inside subjects
@@ -1153,8 +1171,10 @@ async function enterGuestMode() {
   state.guestMode = true;
   state.currentSubjectId = null;
   state.currentFolderId = null;
+  state.currentTagFilter = null;
   state.folders = [];
   state.examFolders = {};
+  state.examTags = {};
   state.cloudProgressMap = {};
   state.cloudHistory = [];
   state.pendingUpserts = {};
@@ -1308,8 +1328,10 @@ async function handleAccountAction() {
     state.examAssignments = {};
     state.folders = [];
     state.examFolders = {};
+    state.examTags = {};
     state.currentSubjectId = null;
     state.currentFolderId = null;
+    state.currentTagFilter = null;
     state.cloudProgressMap = {};
     state.cloudHistory = [];
     state.pendingUpserts = {};
@@ -1390,6 +1412,10 @@ function renderExamCardHtml(m, hist, showSubjectTag = false, showFolderBadge = f
   const noteStripHtml = latestNote
     ? `<div class="exam-note-strip">📝 ${escapeHtml(latestNote)}</div>`
     : "";
+  const tags = getExamTags(m.id);
+  const tagsRowHtml = tags.length
+    ? `<div class="exam-tags-row">${tags.map((t) => `<span class="exam-tag-chip">#${escapeHtml(t)}</span>`).join("")}</div>`
+    : "";
 
   return `
     <div class="exam-card-wrap" role="listitem">
@@ -1417,12 +1443,16 @@ function renderExamCardHtml(m, hist, showSubjectTag = false, showFolderBadge = f
             <span class="mv">${escapeHtml(lastStr === "Chưa làm" ? "Chưa làm" : lastStr.split(" ")[0])}</span>
           </div>
         </div>
+        ${tagsRowHtml}
         ${noteStripHtml}
         ${resumeHtml}
       </button>
       <div class="exam-card-footer">
         <span class="exam-subj-tag">${escapeHtml(subjLabel || (subj ? subj.name : m.monHoc))}</span>
         <div class="exam-footer-actions">
+          <button class="mini-action-btn btn-exam-tags" type="button" data-tags-exam-id="${escapeHtml(m.id)}">
+            # Tag
+          </button>
           <button class="mini-action-btn btn-exam-note" type="button" data-note-exam-id="${escapeHtml(m.id)}">
             📝 Nhận xét
           </button>
@@ -1443,6 +1473,12 @@ function bindExamCardEvents(container, returnView) {
     btn.addEventListener("click", () => {
       state.quizReturnView = returnView;
       startExam(btn.dataset.examId);
+    });
+  });
+  container.querySelectorAll(".btn-exam-tags").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openExamTagsModal(btn.dataset.tagsExamId);
     });
   });
   container.querySelectorAll(".btn-exam-note").forEach((btn) => {
@@ -1584,9 +1620,10 @@ function renderHome() {
   const searchSec = $("search-exams-section");
   const searchGrid = $("search-exam-grid");
   if (query) {
-    const matchedExams = state.manifest.filter((m) =>
-      `${m.nhan} ${m.tieuDe} ${m.monHoc}`.toLowerCase().includes(query),
-    );
+    const matchedExams = state.manifest.filter((m) => {
+      const tagStr = getExamTags(m.id).map((t) => `#${t}`).join(" ");
+      return `${m.nhan} ${m.tieuDe} ${m.monHoc} ${tagStr}`.toLowerCase().includes(query);
+    });
     if (matchedExams.length) {
       searchSec.classList.remove("hidden");
       searchGrid.innerHTML = matchedExams
@@ -1599,6 +1636,43 @@ function renderHome() {
   } else {
     searchSec.classList.add("hidden");
   }
+}
+
+/* ---------- Hashtag Helpers ---------- */
+function normalizeTag(raw) {
+  return String(raw || "")
+    .trim()
+    .replace(/^#+/, "")
+    .replace(/[,;]+/g, "")
+    .replace(/\s+/g, "-")
+    .toLowerCase()
+    .slice(0, 24);
+}
+
+function sanitizeTagList(arr) {
+  const out = [];
+  const seen = new Set();
+  (Array.isArray(arr) ? arr : []).forEach((item) => {
+    const clean = normalizeTag(item);
+    if (clean && !seen.has(clean) && out.length < MAX_EXAM_TAGS) {
+      seen.add(clean);
+      out.push(clean);
+    }
+  });
+  return out;
+}
+
+function getExamTags(examId) {
+  const raw = state.examTags ? state.examTags[examId] : null;
+  return Array.isArray(raw) ? raw : [];
+}
+
+function getAllUserTags() {
+  const set = new Set();
+  Object.values(state.examTags || {}).forEach((list) => {
+    if (Array.isArray(list)) list.forEach((t) => set.add(t));
+  });
+  return Array.from(set);
 }
 
 /* ---------- Folder Helpers ---------- */
@@ -1630,6 +1704,7 @@ function openSubjectView(subjectId) {
   }
   state.currentSubjectId = subjectId;
   state.currentFolderId = null;
+  state.currentTagFilter = null;
   $("subject-search-input").value = "";
   renderSubjectView();
   showView("view-subject");
@@ -1681,12 +1756,56 @@ function renderSubjectView() {
   $("subj-stat-avg").textContent = avg;
 
   const folderBar = $("subject-folder-bar");
+  const tagBar = $("subject-tag-bar");
   const activeFolderBar = $("subject-active-folder-bar");
   const foldersSec = $("subject-folders-section");
   const folderGrid = $("subject-folder-grid");
   const examsSecHead = $("subject-exams-section-head");
   const examsSecTitle = $("subject-exams-section-title");
   const grid = $("subject-exam-grid");
+
+  // Tag counts across all exams in this subject
+  const tagCounts = {};
+  exams.forEach((m) => {
+    getExamTags(m.id).forEach((t) => {
+      tagCounts[t] = (tagCounts[t] || 0) + 1;
+    });
+  });
+  const tagEntries = Object.entries(tagCounts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  if (state.currentTagFilter && !tagCounts[state.currentTagFilter]) {
+    state.currentTagFilter = null;
+  }
+
+  if (tagEntries.length > 0 && tagBar) {
+    const tagPills = [];
+    if (state.currentTagFilter) {
+      tagPills.push(
+        `<button class="tag-filter-pill tag-filter-clear" type="button" data-tag-filter="">✕ Bỏ lọc</button>`,
+      );
+    }
+    tagEntries.forEach(([tag, cnt]) => {
+      const active = state.currentTagFilter === tag;
+      tagPills.push(
+        `<button class="tag-filter-pill ${active ? "active" : ""}" type="button" data-tag-filter="${escapeHtml(tag)}">#${escapeHtml(tag)} <span>(${cnt})</span></button>`,
+      );
+    });
+    tagBar.innerHTML = tagPills.join("");
+    tagBar.classList.remove("hidden");
+    tagBar.querySelectorAll(".tag-filter-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const t = btn.dataset.tagFilter;
+        if (!t || state.currentTagFilter === t) {
+          state.currentTagFilter = null;
+        } else {
+          state.currentTagFilter = t;
+        }
+        renderSubjectView();
+      });
+    });
+  } else if (tagBar) {
+    tagBar.classList.add("hidden");
+    tagBar.innerHTML = "";
+  }
 
   const unfiledExams = exams.filter((m) => !getExamFolderId(m.id, subj.id));
   const countByFolder = {};
@@ -1744,14 +1863,38 @@ function renderSubjectView() {
     activeFolderBar.classList.add("hidden");
     foldersSec.classList.add("hidden");
     examsSecHead.classList.add("hidden");
-    const filtered = exams.filter((m) =>
-      `${m.nhan} ${m.tieuDe}`.toLowerCase().includes(query),
-    );
+    const filtered = exams.filter((m) => {
+      if (state.currentTagFilter && !getExamTags(m.id).includes(state.currentTagFilter)) {
+        return false;
+      }
+      const tagStr = getExamTags(m.id).map((t) => `#${t}`).join(" ");
+      return `${m.nhan} ${m.tieuDe} ${tagStr}`.toLowerCase().includes(query);
+    });
     if (!filtered.length) {
       grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không tìm thấy đề phù hợp.</div>`;
       return;
     }
     grid.innerHTML = filtered.map((m) => renderExamCardHtml(m, hist, false, true)).join("");
+    bindExamCardEvents(grid, "view-subject");
+    return;
+  }
+
+  if (state.currentTagFilter) {
+    let taggedExams = exams.filter((m) => getExamTags(m.id).includes(state.currentTagFilter));
+    if (state.currentFolderId === "__unfiled__") {
+      taggedExams = taggedExams.filter((m) => !getExamFolderId(m.id, subj.id));
+    } else if (state.currentFolderId) {
+      taggedExams = taggedExams.filter((m) => getExamFolderId(m.id, subj.id) === state.currentFolderId);
+    }
+    activeFolderBar.classList.add("hidden");
+    foldersSec.classList.add("hidden");
+    examsSecHead.classList.remove("hidden");
+    examsSecTitle.textContent = `Hashtag #${state.currentTagFilter} (${taggedExams.length} đề)`;
+    if (!taggedExams.length) {
+      grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không có đề nào gắn #${escapeHtml(state.currentTagFilter)} ở mục này.</div>`;
+      return;
+    }
+    grid.innerHTML = taggedExams.map((m) => renderExamCardHtml(m, hist, false, true)).join("");
     bindExamCardEvents(grid, "view-subject");
     return;
   }
@@ -2636,6 +2779,143 @@ async function moveExamToFolder(examId, targetFolderId, subjId = null) {
   } catch {
     showToast("Không chuyển thư mục được. Vui lòng thử lại.");
     setSyncStatus("offline");
+  }
+}
+
+/* ---------- Hashtag Modal CRUD ---------- */
+function openExamTagsModal(examId) {
+  const m = state.manifest.find((x) => x.id === examId);
+  if (!m) return;
+  state.editingTagsExamId = examId;
+  state.editingTagsDraft = [...getExamTags(examId)];
+  $("exam-tags-modal-title").textContent = `🏷️ Gắn hashtag — ${m.nhan}`;
+  $("exam-tags-modal-sub").innerHTML =
+    `<strong>${escapeHtml(m.tieuDe)}</strong> • Gắn thẻ để lọc nhanh đề theo chủ đề hoặc độ ưu tiên.`;
+  $("exam-tag-input").value = "";
+  renderExamTagsEditor();
+  setBackdropVisible("exam-tags-backdrop", true);
+  setTimeout(() => $("exam-tag-input").focus(), 60);
+}
+
+function closeExamTagsModal() {
+  setBackdropVisible("exam-tags-backdrop", false);
+  state.editingTagsExamId = null;
+  state.editingTagsDraft = [];
+}
+
+function renderExamTagsEditor() {
+  const draft = state.editingTagsDraft || [];
+  const curEl = $("exam-tags-current");
+  if (!draft.length) {
+    curEl.innerHTML = `<span class="exam-tags-empty">Chưa có hashtag nào. Nhập bên dưới hoặc chọn gợi ý.</span>`;
+  } else {
+    curEl.innerHTML = draft
+      .map(
+        (t) =>
+          `<span class="exam-tag-removable">#${escapeHtml(t)} <button class="tag-remove-btn" type="button" data-remove-tag="${escapeHtml(t)}" aria-label="Xoá #${escapeHtml(t)}">×</button></span>`,
+      )
+      .join("");
+    curEl.querySelectorAll(".tag-remove-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const rm = btn.dataset.removeTag;
+        state.editingTagsDraft = state.editingTagsDraft.filter((x) => x !== rm);
+        renderExamTagsEditor();
+      });
+    });
+  }
+
+  $("exam-tags-count").textContent = `${draft.length}/${MAX_EXAM_TAGS} hashtag`;
+
+  const suggestions = Array.from(new Set([...DEFAULT_TAG_PRESETS, ...getAllUserTags()]));
+  const sugEl = $("exam-tags-suggestions");
+  sugEl.innerHTML = suggestions
+    .map((t) => {
+      const active = draft.includes(t);
+      return `<button class="ai-chip ${active ? "active" : ""}" type="button" data-sug-tag="${escapeHtml(t)}">#${escapeHtml(t)}</button>`;
+    })
+    .join("");
+  sugEl.querySelectorAll(".ai-chip").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const t = btn.dataset.sugTag;
+      if (state.editingTagsDraft.includes(t)) {
+        state.editingTagsDraft = state.editingTagsDraft.filter((x) => x !== t);
+      } else if (state.editingTagsDraft.length < MAX_EXAM_TAGS) {
+        state.editingTagsDraft.push(t);
+      } else {
+        showToast(`Tối đa ${MAX_EXAM_TAGS} hashtag mỗi đề`);
+      }
+      renderExamTagsEditor();
+    });
+  });
+}
+
+function addDraftTagFromInput() {
+  const inp = $("exam-tag-input");
+  const raw = String(inp.value || "").trim();
+  if (!raw) return false;
+  const parts = raw.includes(",") ? raw.split(",") : raw.split(/\s+(?=#)/);
+  let added = 0;
+  for (const part of parts) {
+    const clean = normalizeTag(part);
+    if (!clean) continue;
+    if (state.editingTagsDraft.includes(clean)) continue;
+    if (state.editingTagsDraft.length >= MAX_EXAM_TAGS) {
+      showToast(`Tối đa ${MAX_EXAM_TAGS} hashtag mỗi đề`);
+      break;
+    }
+    state.editingTagsDraft.push(clean);
+    added += 1;
+  }
+  inp.value = "";
+  renderExamTagsEditor();
+  return added > 0;
+}
+
+async function saveExamTagsFromModal(e) {
+  e.preventDefault();
+  const examId = state.editingTagsExamId;
+  if (!examId) return;
+  addDraftTagFromInput();
+  const cleanTags = sanitizeTagList(state.editingTagsDraft);
+  const subjId = getExamSubjectId(examId);
+  const folderId = getExamFolderId(examId, subjId);
+  const m = state.manifest.find((x) => x.id === examId);
+
+  const btn = $("btn-save-exam-tags");
+  btn.disabled = true;
+  try {
+    if (state.user && sb) {
+      setSyncStatus("syncing");
+      const { error } = await sb.from("user_exam_assignments").upsert(
+        {
+          user_id: state.user.id,
+          exam_id: examId,
+          subject_id: subjId,
+          folder_id: folderId || null,
+          tags: cleanTags,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: "user_id,exam_id" },
+      );
+      if (error) throw error;
+      setSyncStatus("synced");
+    }
+    if (cleanTags.length) state.examTags[examId] = cleanTags;
+    else delete state.examTags[examId];
+    persistSubjectsCache();
+    closeExamTagsModal();
+    if ($("view-subject").classList.contains("active")) renderSubjectView();
+    else renderHome();
+    showToast(
+      cleanTags.length
+        ? `Đã lưu ${cleanTags.length} hashtag cho ${m ? m.nhan : "đề"}!`
+        : `Đã xoá hashtag của ${m ? m.nhan : "đề"}`,
+    );
+  } catch {
+    showToast("Không lưu được hashtag. Vui lòng thử lại.");
+    setSyncStatus("offline");
+  } finally {
+    btn.disabled = false;
   }
 }
 
@@ -4843,6 +5123,7 @@ function bindEvents() {
   $("btn-subject-back").addEventListener("click", () => {
     state.currentSubjectId = null;
     state.currentFolderId = null;
+    state.currentTagFilter = null;
     renderHome();
     showView("view-home");
   });
@@ -4920,6 +5201,26 @@ function bindEvents() {
     });
   });
   $("form-exam-note").addEventListener("submit", saveExamNoteFromModal);
+
+  // Exam Tags Modal
+  $("btn-close-exam-tags-modal").addEventListener("click", closeExamTagsModal);
+  $("exam-tags-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("exam-tags-backdrop")) closeExamTagsModal();
+  });
+  $("btn-add-exam-tag").addEventListener("click", () => {
+    addDraftTagFromInput();
+    $("exam-tag-input").focus();
+  });
+  $("exam-tag-input").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === ",") {
+      const val = ($("exam-tag-input").value || "").trim();
+      if (val) {
+        e.preventDefault();
+        addDraftTagFromInput();
+      }
+    }
+  });
+  $("form-exam-tags").addEventListener("submit", saveExamTagsFromModal);
 
   // Move Exam Modal
   $("btn-close-move-modal").addEventListener("click", closeMoveExamModal);
@@ -5240,6 +5541,7 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (!$("exam-tags-backdrop").classList.contains("hidden")) return closeExamTagsModal();
       if (!$("folder-modal-backdrop").classList.contains("hidden")) return closeFolderModal();
       if (!$("assign-folder-backdrop").classList.contains("hidden")) return closeAssignFolderModal();
       if (!$("move-folder-backdrop").classList.contains("hidden")) return closeMoveFolderModal();
@@ -5255,6 +5557,7 @@ function bindEvents() {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const tag = e.target && e.target.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable)) return;
+    if (!$("exam-tags-backdrop").classList.contains("hidden")) return;
     if (!$("folder-modal-backdrop").classList.contains("hidden")) return;
     if (!$("assign-folder-backdrop").classList.contains("hidden")) return;
     if (!$("move-folder-backdrop").classList.contains("hidden")) return;
