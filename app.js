@@ -29,6 +29,7 @@ const DIFF_LABELS = {
 };
 
 const SUBJECT_ICONS = ["🧬", "💊", "🧪", "🦠", "🩺", "❤️", "🧠", "📚", "📝", "⭐"];
+const FOLDER_ICONS = ["📁", "📂", "📌", "⭐", "🔥", "🧬", "🦠", "💊", "📝", "🎯", "🧪", "🩺"];
 const SUBJECT_COLORS = ["#0f766e", "#1d4ed8", "#4f46e5", "#be123c", "#b45309", "#047857"];
 
 const BUILTIN_SUBJECT_STYLES = {
@@ -111,7 +112,10 @@ const state = {
   examCache: {},
   subjects: [], // [{ id, slug, name, description, icon, color, sort_order, is_default }]
   examAssignments: {}, // examId -> subjectId
+  folders: [], // [{ id, subject_id, name, icon, color, sort_order }]
+  examFolders: {}, // examId -> folderId
   currentSubjectId: null, // active subject when inside #view-subject
+  currentFolderId: null, // null = All, "__unfiled__" = unfiled, or folderId
   quizReturnView: "view-home", // "view-subject" | "view-home"
   cloudProgressMap: {}, // examId -> session
   cloudHistory: [], // array of history entries
@@ -128,6 +132,12 @@ const state = {
   modalIcon: SUBJECT_ICONS[0],
   modalColor: SUBJECT_COLORS[0],
   movingExamId: null,
+  editingFolderId: null,
+  assigningFolderId: null,
+  movingFolderExamId: null,
+  folderModalIcon: FOLDER_ICONS[0],
+  folderModalColor: SUBJECT_COLORS[0],
+  folderCreatedCallback: null,
   editingNoteExamId: null,
   aiThreads: {}, // threadKey -> { interactionId, messages, loading, error, errorCode }
   aiDrawerCtx: null, // { exam, q, userVal, threadKey }
@@ -445,6 +455,14 @@ function assignmentsKey() {
   return `${storageScopePrefix()}assignments_v1`;
 }
 
+function foldersKey() {
+  return `${storageScopePrefix()}folders_v1`;
+}
+
+function examFoldersKey() {
+  return `${storageScopePrefix()}exam_folders_v1`;
+}
+
 function getActiveExamKey() {
   return `${storageScopePrefix()}${ACTIVE_SESSION_KEY}`;
 }
@@ -601,6 +619,10 @@ function findMissingBuiltinSubjects(existingSubjects, examAssignments) {
 
 function loadGuestSubjects() {
   state.examAssignments = readJSON(assignmentsKey(), {});
+  state.folders = readJSON(foldersKey(), []);
+  state.examFolders = readJSON(examFoldersKey(), {});
+  if (!Array.isArray(state.folders)) state.folders = [];
+  if (!state.examFolders || typeof state.examFolders !== "object") state.examFolders = {};
   const saved = readJSON(subjectsKey(), null);
   if (Array.isArray(saved) && saved.length) {
     state.subjects = saved;
@@ -624,6 +646,8 @@ function loadGuestSubjects() {
 function persistSubjectsCache() {
   writeJSON(subjectsKey(), state.subjects);
   writeJSON(assignmentsKey(), state.examAssignments);
+  writeJSON(foldersKey(), state.folders);
+  writeJSON(examFoldersKey(), state.examFolders);
 }
 
 function generateUniqueSlug(name, excludeId = null) {
@@ -656,14 +680,27 @@ async function loadUserCloudData(userId) {
     // 2. Exam assignments (fetch first so auto-seeding respects explicit reassignments)
     const { data: assignRows, error: assignErr } = await sb
       .from("user_exam_assignments")
-      .select("exam_id, subject_id")
+      .select("exam_id, subject_id, folder_id")
       .eq("user_id", userId);
 
     if (assignErr) throw assignErr;
     state.examAssignments = {};
+    state.examFolders = {};
     (assignRows || []).forEach((r) => {
       if (r.subject_id) state.examAssignments[r.exam_id] = r.subject_id;
+      if (r.folder_id) state.examFolders[r.exam_id] = r.folder_id;
     });
+
+    // 2b. Folders inside subjects
+    const { data: folderRows, error: folderErr } = await sb
+      .from("user_folders")
+      .select("id, subject_id, name, icon, color, sort_order, created_at")
+      .eq("user_id", userId)
+      .order("sort_order", { ascending: true })
+      .order("created_at", { ascending: true });
+
+    if (folderErr) throw folderErr;
+    state.folders = folderRows || [];
 
     // 3. Subjects
     const { data: subjRows, error: subjErr } = await sb
@@ -1115,6 +1152,9 @@ async function enterGuestMode() {
   state.user = null;
   state.guestMode = true;
   state.currentSubjectId = null;
+  state.currentFolderId = null;
+  state.folders = [];
+  state.examFolders = {};
   state.cloudProgressMap = {};
   state.cloudHistory = [];
   state.pendingUpserts = {};
@@ -1266,7 +1306,10 @@ async function handleAccountAction() {
     state.user = null;
     state.subjects = [];
     state.examAssignments = {};
+    state.folders = [];
+    state.examFolders = {};
     state.currentSubjectId = null;
+    state.currentFolderId = null;
     state.cloudProgressMap = {};
     state.cloudHistory = [];
     state.pendingUpserts = {};
@@ -1312,7 +1355,7 @@ async function loadExam(examId) {
 }
 
 /* ---------- Shared Exam Card Renderer ---------- */
-function renderExamCardHtml(m, hist, showSubjectTag = false) {
+function renderExamCardHtml(m, hist, showSubjectTag = false, showFolderBadge = false) {
   const attempts = hist.filter((h) => h.examId === m.id && !h.isRetryWrong);
   const best = attempts.length
     ? Math.max(...attempts.map((a) => Number(a.score) || 0)).toFixed(1) + " / 10"
@@ -1336,8 +1379,13 @@ function renderExamCardHtml(m, hist, showSubjectTag = false) {
     ? `<div class="resume-strip">Đang làm dở: ${answeredCount}/${totalProg} câu • Bấm để làm tiếp</div>`
     : "";
 
-  const subj = getSubjectById(getExamSubjectId(m.id));
+  const subjId = getExamSubjectId(m.id);
+  const subj = getSubjectById(subjId);
   const subjLabel = showSubjectTag && subj ? `${subj.icon} ${subj.name}` : "";
+  const folderObj = getFolderById(getExamFolderId(m.id, subjId));
+  const folderBadgeHtml = showFolderBadge && folderObj
+    ? `<span class="exam-folder-badge">${escapeHtml(folderObj.icon)} ${escapeHtml(folderObj.name)}</span>`
+    : "";
   const latestNote = getLatestExamSelfNote(m.id, hist);
   const noteStripHtml = latestNote
     ? `<div class="exam-note-strip">📝 ${escapeHtml(latestNote)}</div>`
@@ -1348,7 +1396,7 @@ function renderExamCardHtml(m, hist, showSubjectTag = false) {
       <button class="exam-card" type="button" data-exam-id="${escapeHtml(m.id)}">
         <div class="exam-card-top">
           <span class="exam-label-pill">${escapeHtml(m.nhan)}</span>
-          <span class="exam-card-badges">${doneBadge}${warnBadge}</span>
+          <span class="exam-card-badges">${folderBadgeHtml}${doneBadge}${warnBadge}</span>
         </div>
         <h3 class="exam-title">${escapeHtml(m.tieuDe)}</h3>
         <div class="exam-meta-grid">
@@ -1378,6 +1426,9 @@ function renderExamCardHtml(m, hist, showSubjectTag = false) {
           <button class="mini-action-btn btn-exam-note" type="button" data-note-exam-id="${escapeHtml(m.id)}">
             📝 Nhận xét
           </button>
+          <button class="mini-action-btn btn-move-folder" type="button" data-folder-exam-id="${escapeHtml(m.id)}">
+            📁 Thư mục
+          </button>
           <button class="mini-action-btn btn-move-exam" type="button" data-move-exam-id="${escapeHtml(m.id)}">
             Chuyển môn
           </button>
@@ -1398,6 +1449,12 @@ function bindExamCardEvents(container, returnView) {
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
       openExamNoteModal(btn.dataset.noteExamId);
+    });
+  });
+  container.querySelectorAll(".btn-move-folder").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openMoveFolderModal(btn.dataset.folderExamId);
     });
   });
   container.querySelectorAll(".btn-move-exam").forEach((btn) => {
@@ -1544,6 +1601,25 @@ function renderHome() {
   }
 }
 
+/* ---------- Folder Helpers ---------- */
+function getFoldersForSubject(subjectId) {
+  return (state.folders || []).filter((f) => f.subject_id === subjectId);
+}
+
+function getFolderById(folderId) {
+  if (!folderId) return null;
+  return (state.folders || []).find((f) => f.id === folderId) || null;
+}
+
+function getExamFolderId(examId, subjectId = null) {
+  const fid = state.examFolders ? state.examFolders[examId] : null;
+  if (!fid) return null;
+  const f = getFolderById(fid);
+  if (!f) return null;
+  const sid = subjectId || getExamSubjectId(examId);
+  return f.subject_id === sid ? f.id : null;
+}
+
 /* ---------- Subject View: Exams Inside One Subject ---------- */
 function openSubjectView(subjectId) {
   const subj = getSubjectById(subjectId);
@@ -1553,6 +1629,7 @@ function openSubjectView(subjectId) {
     return;
   }
   state.currentSubjectId = subjectId;
+  state.currentFolderId = null;
   $("subject-search-input").value = "";
   renderSubjectView();
   showView("view-subject");
@@ -1567,7 +1644,16 @@ function renderSubjectView() {
   }
   const hist = getHistory();
   const exams = getExamsForSubject(subj.id);
+  const folders = getFoldersForSubject(subj.id);
   const query = ($("subject-search-input").value || "").trim().toLowerCase();
+
+  if (
+    state.currentFolderId &&
+    state.currentFolderId !== "__unfiled__" &&
+    !folders.some((f) => f.id === state.currentFolderId)
+  ) {
+    state.currentFolderId = null;
+  }
 
   $("subject-header").style.setProperty("--subj-color", subj.color || "#0f766e");
   $("subject-hero-icon").textContent = subj.icon || "📘";
@@ -1594,13 +1680,56 @@ function renderSubjectView() {
   $("subj-stat-done").textContent = `${doneCount}/${exams.length}`;
   $("subj-stat-avg").textContent = avg;
 
-  const filtered = exams.filter((m) => {
-    if (!query) return true;
-    return `${m.nhan} ${m.tieuDe}`.toLowerCase().includes(query);
+  const folderBar = $("subject-folder-bar");
+  const activeFolderBar = $("subject-active-folder-bar");
+  const foldersSec = $("subject-folders-section");
+  const folderGrid = $("subject-folder-grid");
+  const examsSecHead = $("subject-exams-section-head");
+  const examsSecTitle = $("subject-exams-section-title");
+  const grid = $("subject-exam-grid");
+
+  const unfiledExams = exams.filter((m) => !getExamFolderId(m.id, subj.id));
+  const countByFolder = {};
+  folders.forEach((f) => { countByFolder[f.id] = 0; });
+  exams.forEach((m) => {
+    const fid = getExamFolderId(m.id, subj.id);
+    if (fid && Object.prototype.hasOwnProperty.call(countByFolder, fid)) {
+      countByFolder[fid] += 1;
+    }
   });
 
-  const grid = $("subject-exam-grid");
+  if (folders.length > 0) {
+    const pills = [
+      `<button class="folder-pill ${state.currentFolderId === null ? "active" : ""}" type="button" role="tab" aria-selected="${state.currentFolderId === null}" data-folder-id="">Tất cả <span class="folder-pill-count">${exams.length}</span></button>`,
+      ...folders.map((f) => {
+        const active = state.currentFolderId === f.id;
+        return `<button class="folder-pill ${active ? "active" : ""}" type="button" role="tab" aria-selected="${active}" data-folder-id="${escapeHtml(f.id)}">${escapeHtml(f.icon)} ${escapeHtml(f.name)} <span class="folder-pill-count">${countByFolder[f.id] || 0}</span></button>`;
+      }),
+    ];
+    if (unfiledExams.length > 0) {
+      const active = state.currentFolderId === "__unfiled__";
+      pills.push(
+        `<button class="folder-pill ${active ? "active" : ""}" type="button" role="tab" aria-selected="${active}" data-folder-id="__unfiled__">Chưa xếp <span class="folder-pill-count">${unfiledExams.length}</span></button>`,
+      );
+    }
+    folderBar.innerHTML = pills.join("");
+    folderBar.classList.remove("hidden");
+    folderBar.querySelectorAll(".folder-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const fid = btn.dataset.folderId;
+        state.currentFolderId = fid || null;
+        renderSubjectView();
+      });
+    });
+  } else {
+    folderBar.classList.add("hidden");
+    folderBar.innerHTML = "";
+  }
+
   if (!exams.length) {
+    activeFolderBar.classList.add("hidden");
+    foldersSec.classList.add("hidden");
+    examsSecHead.classList.add("hidden");
     grid.innerHTML = `
       <div class="empty-state" style="grid-column: 1 / -1;">
         <p style="margin:0 0 12px;">Chưa có đề nào trong môn <strong>${escapeHtml(subj.name)}</strong>.</p>
@@ -1611,12 +1740,165 @@ function renderSubjectView() {
     return;
   }
 
-  if (!filtered.length) {
-    grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không tìm thấy đề phù hợp.</div>`;
+  if (query) {
+    activeFolderBar.classList.add("hidden");
+    foldersSec.classList.add("hidden");
+    examsSecHead.classList.add("hidden");
+    const filtered = exams.filter((m) =>
+      `${m.nhan} ${m.tieuDe}`.toLowerCase().includes(query),
+    );
+    if (!filtered.length) {
+      grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không tìm thấy đề phù hợp.</div>`;
+      return;
+    }
+    grid.innerHTML = filtered.map((m) => renderExamCardHtml(m, hist, false, true)).join("");
+    bindExamCardEvents(grid, "view-subject");
     return;
   }
 
-  grid.innerHTML = filtered.map((m) => renderExamCardHtml(m, hist, false)).join("");
+  if (folders.length === 0) {
+    activeFolderBar.classList.add("hidden");
+    foldersSec.classList.add("hidden");
+    examsSecHead.classList.add("hidden");
+    grid.innerHTML = exams.map((m) => renderExamCardHtml(m, hist, false, false)).join("");
+    bindExamCardEvents(grid, "view-subject");
+    return;
+  }
+
+  if (state.currentFolderId === null) {
+    activeFolderBar.classList.add("hidden");
+    foldersSec.classList.remove("hidden");
+    folderGrid.innerHTML = folders
+      .map((f) => {
+        const fExams = exams.filter((m) => getExamFolderId(m.id, subj.id) === f.id);
+        const fDone = fExams.filter((m) =>
+          hist.some((h) => h.examId === m.id && !h.isRetryWrong),
+        ).length;
+        return `
+          <div
+            class="folder-card"
+            role="listitem"
+            tabindex="0"
+            data-folder-id="${escapeHtml(f.id)}"
+            style="--folder-color:${escapeHtml(f.color || "#0f766e")}; --folder-tint:${hexToRgba(f.color || "#0f766e", 0.14)};"
+          >
+            <div class="folder-card-top">
+              <div class="folder-icon-box" aria-hidden="true">${escapeHtml(f.icon || "📁")}</div>
+              <div class="folder-card-info">
+                <h3 class="folder-card-name">${escapeHtml(f.name)}</h3>
+                <div class="folder-card-meta">${fExams.length} đề • ${fDone}/${fExams.length} đã làm</div>
+              </div>
+            </div>
+            <div class="folder-card-foot">
+              <button class="mini-action-btn btn-folder-assign" type="button" data-folder-id="${escapeHtml(f.id)}">+ Xếp đề</button>
+              <button class="mini-action-btn btn-folder-edit" type="button" data-folder-id="${escapeHtml(f.id)}">Sửa</button>
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+
+    folderGrid.querySelectorAll(".folder-card").forEach((card) => {
+      card.addEventListener("click", () => {
+        state.currentFolderId = card.dataset.folderId;
+        renderSubjectView();
+      });
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          state.currentFolderId = card.dataset.folderId;
+          renderSubjectView();
+        }
+      });
+    });
+    folderGrid.querySelectorAll(".btn-folder-assign").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        openAssignFolderModal(btn.dataset.folderId);
+      });
+    });
+    folderGrid.querySelectorAll(".btn-folder-edit").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        openFolderModal(btn.dataset.folderId);
+      });
+    });
+
+    if (unfiledExams.length > 0) {
+      examsSecHead.classList.remove("hidden");
+      examsSecTitle.textContent = `Đề chưa vào thư mục (${unfiledExams.length})`;
+      grid.innerHTML = unfiledExams.map((m) => renderExamCardHtml(m, hist, false, false)).join("");
+      bindExamCardEvents(grid, "view-subject");
+    } else {
+      examsSecHead.classList.add("hidden");
+      grid.innerHTML = `
+        <div class="empty-state" style="grid-column: 1 / -1;">
+          <p style="margin:0 0 10px;">Tất cả <strong>${exams.length} đề</strong> đã được sắp xếp vào thư mục.</p>
+          <button id="btn-empty-new-folder" class="btn btn-secondary btn-sm" type="button">+ Tạo thêm thư mục</button>
+        </div>
+      `;
+      $("btn-empty-new-folder").addEventListener("click", () => openFolderModal(null));
+    }
+    return;
+  }
+
+  if (state.currentFolderId === "__unfiled__") {
+    activeFolderBar.classList.add("hidden");
+    foldersSec.classList.add("hidden");
+    examsSecHead.classList.remove("hidden");
+    examsSecTitle.textContent = `Đề chưa vào thư mục (${unfiledExams.length})`;
+    if (!unfiledExams.length) {
+      grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">Không còn đề nào chưa vào thư mục.</div>`;
+      return;
+    }
+    grid.innerHTML = unfiledExams.map((m) => renderExamCardHtml(m, hist, false, false)).join("");
+    bindExamCardEvents(grid, "view-subject");
+    return;
+  }
+
+  const activeFolder = getFolderById(state.currentFolderId);
+  if (!activeFolder) {
+    state.currentFolderId = null;
+    renderSubjectView();
+    return;
+  }
+  const folderExams = exams.filter((m) => getExamFolderId(m.id, subj.id) === activeFolder.id);
+  foldersSec.classList.add("hidden");
+  examsSecHead.classList.add("hidden");
+  activeFolderBar.style.setProperty("--folder-color", activeFolder.color || "#0f766e");
+  activeFolderBar.innerHTML = `
+    <div class="active-folder-left">
+      <button id="btn-folder-back-all" class="mini-action-btn" type="button">← Tất cả</button>
+      <span class="active-folder-title">${escapeHtml(activeFolder.icon || "📁")} ${escapeHtml(activeFolder.name)}</span>
+      <span class="active-folder-meta">(${folderExams.length} đề)</span>
+    </div>
+    <div class="active-folder-actions">
+      <button id="btn-active-folder-assign" class="mini-action-btn" type="button">+ Xếp đề</button>
+      <button id="btn-active-folder-edit" class="mini-action-btn" type="button">Sửa</button>
+      <button id="btn-active-folder-del" class="mini-action-btn danger" type="button">Xoá</button>
+    </div>
+  `;
+  activeFolderBar.classList.remove("hidden");
+  $("btn-folder-back-all").addEventListener("click", () => {
+    state.currentFolderId = null;
+    renderSubjectView();
+  });
+  $("btn-active-folder-assign").addEventListener("click", () => openAssignFolderModal(activeFolder.id));
+  $("btn-active-folder-edit").addEventListener("click", () => openFolderModal(activeFolder.id));
+  $("btn-active-folder-del").addEventListener("click", () => deleteFolderById(activeFolder.id));
+
+  if (!folderExams.length) {
+    grid.innerHTML = `
+      <div class="empty-state" style="grid-column: 1 / -1;">
+        <p style="margin:0 0 12px;">Thư mục <strong>${escapeHtml(activeFolder.name)}</strong> chưa có đề nào.</p>
+        <button id="btn-empty-folder-assign" class="btn btn-primary" type="button">+ Chọn đề đưa vào thư mục này</button>
+      </div>
+    `;
+    $("btn-empty-folder-assign").addEventListener("click", () => openAssignFolderModal(activeFolder.id));
+    return;
+  }
+
+  grid.innerHTML = folderExams.map((m) => renderExamCardHtml(m, hist, false, false)).join("");
   bindExamCardEvents(grid, "view-subject");
 }
 
@@ -1808,6 +2090,14 @@ async function deleteSubjectById(subjectId) {
 
     examsInSubj.forEach((m) => {
       state.examAssignments[m.id] = fallback.id;
+      delete state.examFolders[m.id];
+    });
+    const removedFolderIds = new Set(
+      state.folders.filter((f) => f.subject_id === subjectId).map((f) => f.id),
+    );
+    state.folders = state.folders.filter((f) => f.subject_id !== subjectId);
+    Object.keys(state.examFolders).forEach((eid) => {
+      if (removedFolderIds.has(state.examFolders[eid])) delete state.examFolders[eid];
     });
     state.subjects = state.subjects.filter((s) => s.id !== subjectId);
     if (target.is_default && state.subjects.length) {
@@ -1896,6 +2186,7 @@ async function saveAssignChanges() {
         user_id: state.user.id,
         exam_id: u.examId,
         subject_id: u.subjectId,
+        folder_id: null,
         updated_at: new Date().toISOString(),
       }));
       const { error } = await sb
@@ -1907,6 +2198,7 @@ async function saveAssignChanges() {
 
     updates.forEach((u) => {
       state.examAssignments[u.examId] = u.subjectId;
+      delete state.examFolders[u.examId];
     });
     persistSubjectsCache();
     closeAssignModal();
@@ -1971,6 +2263,7 @@ async function moveExamToSubject(examId, targetSubjId) {
           user_id: state.user.id,
           exam_id: examId,
           subject_id: targetSubjId,
+          folder_id: null,
           updated_at: new Date().toISOString(),
         },
         { onConflict: "user_id,exam_id" },
@@ -1979,6 +2272,7 @@ async function moveExamToSubject(examId, targetSubjId) {
       setSyncStatus("synced");
     }
     state.examAssignments[examId] = targetSubjId;
+    delete state.examFolders[examId];
     persistSubjectsCache();
     closeMoveExamModal();
     renderHome();
@@ -1986,6 +2280,361 @@ async function moveExamToSubject(examId, targetSubjId) {
     showToast(`Đã chuyển sang "${target.name}"`);
   } catch {
     showToast("Không chuyển môn được. Vui lòng thử lại.");
+    setSyncStatus("offline");
+  }
+}
+
+/* ---------- Folder CRUD & Modals ---------- */
+function renderFolderPickers() {
+  $("folder-icon-picker").innerHTML = FOLDER_ICONS.map(
+    (ic) => `<button class="icon-opt ${ic === state.folderModalIcon ? "active" : ""}" type="button" data-icon="${ic}">${ic}</button>`,
+  ).join("");
+  $("folder-icon-picker").querySelectorAll(".icon-opt").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.folderModalIcon = btn.dataset.icon;
+      renderFolderPickers();
+    });
+  });
+
+  $("folder-color-picker").innerHTML = SUBJECT_COLORS.map(
+    (col) => `<button class="color-opt ${col === state.folderModalColor ? "active" : ""}" type="button" data-color="${col}" style="background:${col}" aria-label="Màu ${col}"></button>`,
+  ).join("");
+  $("folder-color-picker").querySelectorAll(".color-opt").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.folderModalColor = btn.dataset.color;
+      renderFolderPickers();
+    });
+  });
+}
+
+function openFolderModal(folderId = null, onCreatedCallback = null) {
+  if (!state.currentSubjectId) return;
+  state.editingFolderId = folderId;
+  state.folderCreatedCallback = onCreatedCallback;
+  $("folder-form-error").classList.add("hidden");
+  if (folderId) {
+    const f = getFolderById(folderId);
+    if (!f) return;
+    $("folder-modal-title").textContent = "Sửa thư mục";
+    $("folder-name-input").value = f.name;
+    state.folderModalIcon = f.icon || FOLDER_ICONS[0];
+    state.folderModalColor = f.color || SUBJECT_COLORS[0];
+    $("btn-delete-folder-modal").classList.remove("hidden");
+  } else {
+    const existing = getFoldersForSubject(state.currentSubjectId);
+    $("folder-modal-title").textContent = "Tạo thư mục mới";
+    $("folder-name-input").value = "";
+    state.folderModalIcon = FOLDER_ICONS[existing.length % FOLDER_ICONS.length];
+    state.folderModalColor = SUBJECT_COLORS[existing.length % SUBJECT_COLORS.length];
+    $("btn-delete-folder-modal").classList.add("hidden");
+  }
+  renderFolderPickers();
+  setBackdropVisible("folder-modal-backdrop", true);
+  setTimeout(() => $("folder-name-input").focus(), 60);
+}
+
+function closeFolderModal() {
+  setBackdropVisible("folder-modal-backdrop", false);
+  state.editingFolderId = null;
+  state.folderCreatedCallback = null;
+}
+
+async function handleFolderFormSubmit(e) {
+  e.preventDefault();
+  $("folder-form-error").classList.add("hidden");
+  const name = ($("folder-name-input").value || "").trim();
+  if (!name) {
+    const er = $("folder-form-error");
+    er.textContent = "Vui lòng nhập tên thư mục.";
+    er.classList.remove("hidden");
+    return;
+  }
+  const subjId = state.currentSubjectId;
+  if (!subjId) return;
+
+  const btn = $("btn-save-folder");
+  btn.disabled = true;
+  const cbAfter = state.folderCreatedCallback;
+  try {
+    if (state.editingFolderId) {
+      const target = getFolderById(state.editingFolderId);
+      if (!target) return;
+      const updates = {
+        name,
+        icon: state.folderModalIcon,
+        color: state.folderModalColor,
+        updated_at: new Date().toISOString(),
+      };
+      if (state.user && sb) {
+        setSyncStatus("syncing");
+        const { error } = await sb
+          .from("user_folders")
+          .update(updates)
+          .eq("id", target.id)
+          .eq("user_id", state.user.id);
+        if (error) throw error;
+        setSyncStatus("synced");
+      }
+      Object.assign(target, updates);
+      persistSubjectsCache();
+      closeFolderModal();
+      renderSubjectView();
+      showToast("Đã cập nhật thư mục");
+    } else {
+      const existing = getFoldersForSubject(subjId);
+      const sortOrder = existing.length;
+      let created = null;
+      if (state.user && sb) {
+        setSyncStatus("syncing");
+        const { data, error } = await sb
+          .from("user_folders")
+          .insert({
+            user_id: state.user.id,
+            subject_id: subjId,
+            name,
+            icon: state.folderModalIcon,
+            color: state.folderModalColor,
+            sort_order: sortOrder,
+          })
+          .select("id, subject_id, name, icon, color, sort_order, created_at")
+          .single();
+        if (error) throw error;
+        created = data;
+        setSyncStatus("synced");
+      } else {
+        created = {
+          id: `local_folder_${Date.now()}`,
+          subject_id: subjId,
+          name,
+          icon: state.folderModalIcon,
+          color: state.folderModalColor,
+          sort_order: sortOrder,
+        };
+      }
+      state.folders.push(created);
+      persistSubjectsCache();
+      closeFolderModal();
+      if (typeof cbAfter === "function") {
+        await cbAfter(created);
+      } else {
+        renderSubjectView();
+        showToast(`Đã tạo thư mục "${name}"`);
+      }
+    }
+  } catch (err) {
+    const er = $("folder-form-error");
+    er.textContent = err?.message || "Không lưu được thư mục. Vui lòng thử lại.";
+    er.classList.remove("hidden");
+    setSyncStatus("offline");
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+async function deleteFolderById(folderId) {
+  const target = getFolderById(folderId);
+  if (!target) return;
+  if (!confirm(`Xoá thư mục "${target.name}"? Các đề bên trong sẽ không bị xoá mà trở về mục Chưa xếp.`)) return;
+
+  try {
+    if (state.user && sb) {
+      setSyncStatus("syncing");
+      const { error } = await sb
+        .from("user_folders")
+        .delete()
+        .eq("id", folderId)
+        .eq("user_id", state.user.id);
+      if (error) throw error;
+      setSyncStatus("synced");
+    }
+    state.folders = state.folders.filter((f) => f.id !== folderId);
+    Object.keys(state.examFolders).forEach((eid) => {
+      if (state.examFolders[eid] === folderId) delete state.examFolders[eid];
+    });
+    if (state.currentFolderId === folderId) state.currentFolderId = null;
+    persistSubjectsCache();
+    closeFolderModal();
+    renderSubjectView();
+    showToast(`Đã xoá thư mục "${target.name}"`);
+  } catch {
+    showToast("Không xoá được thư mục lúc này. Vui lòng thử lại.");
+    setSyncStatus("offline");
+  }
+}
+
+function openAssignFolderModal(folderId) {
+  const folder = getFolderById(folderId);
+  if (!folder) return;
+  const subjExams = getExamsForSubject(folder.subject_id);
+  state.assigningFolderId = folderId;
+  $("assign-folder-title").textContent = `Xếp đề vào "${folder.name}"`;
+
+  $("assign-folder-list").innerHTML = subjExams.length
+    ? subjExams
+        .map((m) => {
+          const curFid = getExamFolderId(m.id, folder.subject_id);
+          const curF = getFolderById(curFid);
+          const checked = curFid === folderId ? "checked" : "";
+          const whereTxt = curF ? `${curF.icon} ${curF.name}` : "Chưa xếp";
+          return `
+            <label class="assign-row">
+              <input type="checkbox" data-exam-id="${escapeHtml(m.id)}" ${checked} />
+              <div class="assign-row-body">
+                <div class="assign-row-title">${escapeHtml(m.nhan)} — ${escapeHtml(m.tieuDe)}</div>
+                <div class="assign-row-meta">${m.soCau} câu • Hiện ở: ${escapeHtml(whereTxt)}</div>
+              </div>
+            </label>
+          `;
+        })
+        .join("")
+    : `<div class="empty-state">Môn này chưa có đề nào để xếp vào thư mục.</div>`;
+
+  setBackdropVisible("assign-folder-backdrop", true);
+}
+
+function closeAssignFolderModal() {
+  setBackdropVisible("assign-folder-backdrop", false);
+  state.assigningFolderId = null;
+}
+
+async function saveAssignFolderChanges() {
+  const folderId = state.assigningFolderId;
+  const folder = getFolderById(folderId);
+  if (!folder) return;
+
+  const updates = [];
+  $("assign-folder-list").querySelectorAll("input[type='checkbox']").forEach((cb) => {
+    const examId = cb.dataset.examId;
+    const prevFid = getExamFolderId(examId, folder.subject_id);
+    if (cb.checked && prevFid !== folderId) {
+      updates.push({ examId, folderId });
+    } else if (!cb.checked && prevFid === folderId) {
+      updates.push({ examId, folderId: null });
+    }
+  });
+
+  if (!updates.length) {
+    closeAssignFolderModal();
+    return;
+  }
+
+  const btn = $("btn-save-assign-folder");
+  btn.disabled = true;
+  try {
+    if (state.user && sb) {
+      setSyncStatus("syncing");
+      const nowIso = new Date().toISOString();
+      const rows = updates.map((u) => ({
+        user_id: state.user.id,
+        exam_id: u.examId,
+        subject_id: folder.subject_id,
+        folder_id: u.folderId,
+        updated_at: nowIso,
+      }));
+      const { error } = await sb
+        .from("user_exam_assignments")
+        .upsert(rows, { onConflict: "user_id,exam_id" });
+      if (error) throw error;
+      setSyncStatus("synced");
+    }
+
+    updates.forEach((u) => {
+      state.examAssignments[u.examId] = folder.subject_id;
+      if (u.folderId) state.examFolders[u.examId] = u.folderId;
+      else delete state.examFolders[u.examId];
+    });
+    persistSubjectsCache();
+    closeAssignFolderModal();
+    renderSubjectView();
+    showToast(`Đã cập nhật ${updates.length} đề`);
+  } catch {
+    showToast("Không lưu được sắp xếp thư mục. Vui lòng thử lại.");
+    setSyncStatus("offline");
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function openMoveFolderModal(examId) {
+  const m = state.manifest.find((x) => x.id === examId);
+  if (!m) return;
+  const subjId = getExamSubjectId(examId);
+  const folders = getFoldersForSubject(subjId);
+  const curFid = getExamFolderId(examId, subjId);
+  state.movingFolderExamId = examId;
+  $("move-folder-title").textContent = `Xếp thư mục: ${m.nhan}`;
+
+  const rows = [
+    `<button class="move-row ${!curFid ? "current" : ""}" type="button" data-target-folder="">
+      <span class="move-row-left">
+        <span aria-hidden="true">📄</span>
+        <span>Ngoài thư mục (Chưa xếp)</span>
+      </span>
+      <span>${!curFid ? "Đang ở đây" : "Chọn"}</span>
+    </button>`,
+    ...folders.map((f) => {
+      const isCur = f.id === curFid;
+      return `
+        <button class="move-row ${isCur ? "current" : ""}" type="button" data-target-folder="${escapeHtml(f.id)}">
+          <span class="move-row-left">
+            <span aria-hidden="true">${escapeHtml(f.icon || "📁")}</span>
+            <span>${escapeHtml(f.name)}</span>
+          </span>
+          <span>${isCur ? "Đang ở đây" : "Chọn"}</span>
+        </button>
+      `;
+    }),
+  ];
+
+  $("move-folder-list").innerHTML = rows.join("");
+  $("move-folder-list").querySelectorAll(".move-row").forEach((btn) => {
+    btn.addEventListener("click", () =>
+      moveExamToFolder(examId, btn.dataset.targetFolder || null, subjId),
+    );
+  });
+
+  setBackdropVisible("move-folder-backdrop", true);
+}
+
+function closeMoveFolderModal() {
+  setBackdropVisible("move-folder-backdrop", false);
+  state.movingFolderExamId = null;
+}
+
+async function moveExamToFolder(examId, targetFolderId, subjId = null) {
+  const targetSubjId = subjId || getExamSubjectId(examId);
+  const curFid = getExamFolderId(examId, targetSubjId);
+  if ((curFid || null) === (targetFolderId || null)) {
+    closeMoveFolderModal();
+    return;
+  }
+  const targetFolder = targetFolderId ? getFolderById(targetFolderId) : null;
+  try {
+    if (state.user && sb) {
+      setSyncStatus("syncing");
+      const { error } = await sb.from("user_exam_assignments").upsert(
+        {
+          user_id: state.user.id,
+          exam_id: examId,
+          subject_id: targetSubjId,
+          folder_id: targetFolderId || null,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: "user_id,exam_id" },
+      );
+      if (error) throw error;
+      setSyncStatus("synced");
+    }
+    state.examAssignments[examId] = targetSubjId;
+    if (targetFolderId) state.examFolders[examId] = targetFolderId;
+    else delete state.examFolders[examId];
+    persistSubjectsCache();
+    closeMoveFolderModal();
+    if ($("view-subject").classList.contains("active")) renderSubjectView();
+    else renderHome();
+    showToast(targetFolder ? `Đã xếp vào "${targetFolder.name}"` : "Đã đưa ra ngoài thư mục");
+  } catch {
+    showToast("Không chuyển thư mục được. Vui lòng thử lại.");
     setSyncStatus("offline");
   }
 }
@@ -4193,12 +4842,46 @@ function bindEvents() {
   // Subject View
   $("btn-subject-back").addEventListener("click", () => {
     state.currentSubjectId = null;
+    state.currentFolderId = null;
     renderHome();
     showView("view-home");
   });
   $("btn-subject-edit").addEventListener("click", () => openSubjectModal(state.currentSubjectId));
   $("btn-subject-assign").addEventListener("click", () => openAssignModal(state.currentSubjectId));
   $("subject-search-input").addEventListener("input", renderSubjectView);
+  $("btn-create-folder").addEventListener("click", () => openFolderModal(null));
+
+  // Folder Modals
+  $("btn-close-folder-modal").addEventListener("click", closeFolderModal);
+  $("folder-modal-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("folder-modal-backdrop")) closeFolderModal();
+  });
+  $("form-folder").addEventListener("submit", handleFolderFormSubmit);
+  $("btn-delete-folder-modal").addEventListener("click", () => {
+    if (state.editingFolderId) deleteFolderById(state.editingFolderId);
+  });
+
+  $("btn-close-assign-folder").addEventListener("click", closeAssignFolderModal);
+  $("btn-cancel-assign-folder").addEventListener("click", closeAssignFolderModal);
+  $("assign-folder-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("assign-folder-backdrop")) closeAssignFolderModal();
+  });
+  $("btn-save-assign-folder").addEventListener("click", saveAssignFolderChanges);
+
+  $("btn-close-move-folder").addEventListener("click", closeMoveFolderModal);
+  $("move-folder-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("move-folder-backdrop")) closeMoveFolderModal();
+  });
+  $("btn-move-folder-create").addEventListener("click", () => {
+    const examId = state.movingFolderExamId;
+    if (!examId) return;
+    const subjId = getExamSubjectId(examId);
+    state.currentSubjectId = subjId;
+    closeMoveFolderModal();
+    openFolderModal(null, async (newFolder) => {
+      await moveExamToFolder(examId, newFolder.id, subjId);
+    });
+  });
 
   // Subject Modal
   $("btn-close-subject-modal").addEventListener("click", closeSubjectModal);
@@ -4557,6 +5240,9 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (!$("folder-modal-backdrop").classList.contains("hidden")) return closeFolderModal();
+      if (!$("assign-folder-backdrop").classList.contains("hidden")) return closeAssignFolderModal();
+      if (!$("move-folder-backdrop").classList.contains("hidden")) return closeMoveFolderModal();
       if (!$("exam-note-backdrop").classList.contains("hidden")) return closeExamNoteModal();
       if (!$("practice-range-backdrop").classList.contains("hidden")) return closePracticeRangeModal();
       if (!$("exam-setup-backdrop").classList.contains("hidden")) return closeExamSetupModal();
@@ -4569,6 +5255,9 @@ function bindEvents() {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const tag = e.target && e.target.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable)) return;
+    if (!$("folder-modal-backdrop").classList.contains("hidden")) return;
+    if (!$("assign-folder-backdrop").classList.contains("hidden")) return;
+    if (!$("move-folder-backdrop").classList.contains("hidden")) return;
     if (!$("exam-note-backdrop").classList.contains("hidden")) return;
     if (!$("practice-range-backdrop").classList.contains("hidden")) return;
     if (!$("exam-setup-backdrop").classList.contains("hidden")) return;
