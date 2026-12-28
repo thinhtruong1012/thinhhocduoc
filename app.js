@@ -724,6 +724,8 @@ async function loadUserCloudData(userId) {
       reviewCount: r.review_count || 0,
       totalGradable: r.total_gradable,
       durationSec: r.duration_sec || 0,
+      isFullAttempt: typeof r.is_full_attempt === "boolean" ? r.is_full_attempt : null,
+      selfNote: String(r.self_note || ""),
       timestamp: r.created_at ? new Date(r.created_at).getTime() : Date.now(),
     }));
     writeJSON(historyKey(), state.cloudHistory);
@@ -800,6 +802,9 @@ function getHistory() {
 }
 
 async function addHistory(entry) {
+  entry.localId = entry.localId || `loc_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+  if (typeof entry.selfNote !== "string") entry.selfNote = "";
+
   if (state.user) {
     state.cloudHistory.unshift(entry);
     state.cloudHistory = state.cloudHistory.slice(0, 200);
@@ -824,6 +829,8 @@ async function addHistory(entry) {
             review_count: entry.reviewCount || 0,
             total_gradable: entry.totalGradable,
             duration_sec: entry.durationSec || 0,
+            is_full_attempt: Boolean(entry.isFullAttempt),
+            self_note: String(entry.selfNote || ""),
           })
           .select("id, created_at")
           .single();
@@ -831,6 +838,7 @@ async function addHistory(entry) {
         if (data) {
           entry.id = data.id;
           entry.timestamp = new Date(data.created_at).getTime();
+          writeJSON(historyKey(), state.cloudHistory);
         }
         setSyncStatus("synced");
       } catch {
@@ -843,6 +851,71 @@ async function addHistory(entry) {
   const hist = readJSON(historyKey(), []);
   hist.unshift(entry);
   writeJSON(historyKey(), hist.slice(0, 200));
+}
+
+function isHistoryEntryFullAttempt(h, totalExamQuestions = null) {
+  if (!h) return false;
+  if (typeof h.isFullAttempt === "boolean") return h.isFullAttempt;
+  const examTotal =
+    Number(totalExamQuestions || 0) ||
+    Number(state.manifest.find((m) => m.id === h.examId)?.soCau || 0);
+  if (examTotal <= 0) return false;
+  return Boolean(
+    !h.isRetryWrong &&
+      Number(h.skip || 0) === 0 &&
+      Number(h.totalGradable || 0) + Number(h.reviewCount || 0) >= examTotal,
+  );
+}
+
+function countFullAttempts(examId, hist = null, totalExamQuestions = null) {
+  const list = hist || getHistory();
+  return list.filter((h) => h.examId === examId && isHistoryEntryFullAttempt(h, totalExamQuestions)).length;
+}
+
+async function updateHistorySelfNote(entry, noteText) {
+  if (!entry) return;
+  const clean = String(noteText || "").trim().slice(0, 500);
+  entry.selfNote = clean;
+
+  if (state.user) {
+    const idx = state.cloudHistory.findIndex(
+      (h) =>
+        (entry.id && h.id === entry.id) ||
+        (entry.localId && h.localId === entry.localId) ||
+        (h.timestamp === entry.timestamp && h.examId === entry.examId),
+    );
+    if (idx >= 0) {
+      state.cloudHistory[idx].selfNote = clean;
+    }
+    writeJSON(historyKey(), state.cloudHistory);
+
+    if (sb && entry.id) {
+      setSyncStatus("syncing");
+      try {
+        const { error } = await sb
+          .from("quiz_history")
+          .update({ self_note: clean })
+          .eq("id", entry.id)
+          .eq("user_id", state.user.id);
+        if (error) throw error;
+        setSyncStatus("synced");
+      } catch {
+        setSyncStatus("offline");
+      }
+    }
+    return;
+  }
+
+  const hist = readJSON(historyKey(), []);
+  const idx = hist.findIndex(
+    (h) =>
+      (entry.localId && h.localId === entry.localId) ||
+      (h.timestamp === entry.timestamp && h.examId === entry.examId),
+  );
+  if (idx >= 0) {
+    hist[idx].selfNote = clean;
+    writeJSON(historyKey(), hist);
+  }
 }
 
 function getProgress(examId) {
@@ -1140,6 +1213,10 @@ function renderExamCardHtml(m, hist, showSubjectTag = false) {
   const warnBadge = m.soCauCanKiemTra > 0
     ? `<span class="badge badge-warn">${m.soCauCanKiemTra} cần kiểm tra</span>`
     : "";
+  const fullAttempts = countFullAttempts(m.id, hist, m.soCau);
+  const doneBadge = fullAttempts > 0
+    ? `<span class="exam-done-badge">✓ ${fullAttempts} lần</span>`
+    : "";
 
   const resumeHtml = hasProg
     ? `<div class="resume-strip">Đang làm dở: ${answeredCount}/${totalProg} câu • Bấm để làm tiếp</div>`
@@ -1153,7 +1230,7 @@ function renderExamCardHtml(m, hist, showSubjectTag = false) {
       <button class="exam-card" type="button" data-exam-id="${escapeHtml(m.id)}">
         <div class="exam-card-top">
           <span class="exam-label-pill">${escapeHtml(m.nhan)}</span>
-          ${warnBadge}
+          <span class="exam-card-badges">${doneBadge}${warnBadge}</span>
         </div>
         <h3 class="exam-title">${escapeHtml(m.tieuDe)}</h3>
         <div class="exam-meta-grid">
@@ -3556,6 +3633,13 @@ async function submitExam(opts = {}) {
       ? totalSecLimit
       : session.elapsedSec || 0;
 
+    const examTotalCount = exam.cauHoi.length;
+    const isWholeExam =
+      !session.isRetryWrong &&
+      !session.practiceRange &&
+      session.indices.length === examTotalCount;
+    const isFullAttempt = Boolean(isWholeExam && skip === 0);
+
     const entry = {
       examId: exam.id,
       nhan: exam.nhan,
@@ -3569,6 +3653,10 @@ async function submitExam(opts = {}) {
       reviewCount,
       totalGradable,
       durationSec,
+      isFullAttempt,
+      attemptedCount: session.indices.length,
+      examTotalCount,
+      selfNote: "",
       timestamp: Date.now(),
     };
 
@@ -3625,6 +3713,42 @@ function renderResult() {
     modeTagText = `Thi thử • ${gradeTag} • ${presetLabel} • ${examConfig.count} câu${autoTimeout ? " • Hết giờ" : ""}`;
   }
   $("result-mode-tag").textContent = modeTagText;
+
+  const attemptPill = $("result-attempt-pill");
+  if (attemptPill) {
+    const fullCount = countFullAttempts(exam.id, null, exam.cauHoi.length);
+    if (entry.isFullAttempt) {
+      attemptPill.className = "result-attempt-pill attempt-full";
+      attemptPill.innerHTML =
+        `<span>🏆 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>` +
+        `<span class="attempt-sub">Lần làm này đã được tính (+1) vì bạn đã làm đủ toàn bộ câu hỏi.</span>`;
+    } else {
+      const reason =
+        entry.isRetryWrong || (entry.attemptedCount || items.length) < exam.cauHoi.length
+          ? `chỉ làm ${items.length}/${exam.cauHoi.length} câu`
+          : `còn bỏ trống ${entry.skip} câu`;
+      attemptPill.className = "result-attempt-pill attempt-partial";
+      attemptPill.innerHTML =
+        `<span>🔁 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>` +
+        `<span class="attempt-sub">Lần này chưa tính vì ${reason}.</span>`;
+    }
+  }
+
+  const noteInput = $("self-note-input");
+  const noteCount = $("self-note-count");
+  const noteStatus = $("self-note-status");
+  if (noteInput && noteCount && noteStatus) {
+    const curNote = String(entry.selfNote || "");
+    noteInput.value = curNote;
+    noteCount.textContent = `${curNote.length}/500`;
+    if (curNote) {
+      noteStatus.textContent = "Đã lưu";
+      noteStatus.classList.add("saved");
+    } else {
+      noteStatus.textContent = "Chưa lưu";
+      noteStatus.classList.remove("saved");
+    }
+  }
 
   const nextRangeBtn = $("btn-next-range");
   if (nextRangeBtn) {
@@ -3813,13 +3937,20 @@ function renderHistoryList(container, hist) {
     .map((h) => {
       const modeText = h.mode === "exam" ? "Thi thử" : "Luyện tập";
       const sub = h.isRetryWrong ? " • Làm lại câu sai" : "";
+      const fullTag = isHistoryEntryFullAttempt(h)
+        ? `<span class="hist-full-tag">Trọn bộ</span>`
+        : "";
+      const noteHtml = h.selfNote && h.selfNote.trim()
+        ? `<div class="hist-note">📝 ${escapeHtml(h.selfNote.trim())}</div>`
+        : "";
       return `
         <div class="history-item">
           <div class="hist-left">
-            <div class="hist-title">${escapeHtml(h.nhan)} — ${escapeHtml(h.tieuDe)}${sub}</div>
+            <div class="hist-title">${escapeHtml(h.nhan)} — ${escapeHtml(h.tieuDe)}${sub}${fullTag}</div>
             <div class="hist-meta">
               ${modeText} • ${h.correct}/${h.totalGradable} đúng • ${formatTime(h.durationSec)} • ${formatDateTime(h.timestamp)}
             </div>
+            ${noteHtml}
           </div>
           <div class="hist-score">${Number(h.score).toFixed(1)}</div>
         </div>
@@ -4183,6 +4314,52 @@ function bindEvents() {
   });
 
   $("btn-result-home").addEventListener("click", returnFromQuizOrResult);
+
+  // Self-reflection note on result page
+  $("self-note-input").addEventListener("input", () => {
+    const len = ($("self-note-input").value || "").length;
+    $("self-note-count").textContent = `${len}/500`;
+    const status = $("self-note-status");
+    status.textContent = "Chưa lưu";
+    status.classList.remove("saved");
+  });
+
+  $("self-note-chips").querySelectorAll(".ai-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const inp = $("self-note-input");
+      const add = chip.dataset.note || "";
+      const cur = (inp.value || "").trim();
+      const next = cur ? `${cur} ${add}`.slice(0, 500) : add.slice(0, 500);
+      inp.value = next;
+      $("self-note-count").textContent = `${next.length}/500`;
+      const status = $("self-note-status");
+      status.textContent = "Chưa lưu";
+      status.classList.remove("saved");
+      inp.focus();
+    });
+  });
+
+  $("btn-save-self-note").addEventListener("click", async () => {
+    if (!state.lastResult || !state.lastResult.entry) return;
+    const btn = $("btn-save-self-note");
+    btn.disabled = true;
+    try {
+      await updateHistorySelfNote(state.lastResult.entry, $("self-note-input").value);
+      const savedVal = state.lastResult.entry.selfNote || "";
+      $("self-note-input").value = savedVal;
+      $("self-note-count").textContent = `${savedVal.length}/500`;
+      const status = $("self-note-status");
+      status.textContent = savedVal ? "Đã lưu" : "Đã xoá";
+      status.classList.toggle("saved", Boolean(savedVal));
+      renderHistoryList(
+        $("exam-history-list"),
+        getHistory().filter((h) => h.examId === state.lastResult.exam.id),
+      );
+      showToast(savedVal ? "Đã lưu nhận xét của bạn!" : "Đã xoá nhận xét");
+    } finally {
+      btn.disabled = false;
+    }
+  });
   $("btn-go-home").addEventListener("click", () => {
     setActiveExam(null);
     state.currentSubjectId = null;

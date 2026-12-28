@@ -455,6 +455,7 @@
           <div id="result-score" class="result-score">0.0</div>
           <div id="result-score-sub" class="result-score-sub">/ 10 điểm</div>
           <div id="result-mode-tag" class="result-mode-tag">Luyện tập</div>
+          <div id="result-attempt-pill" class="result-attempt-pill"></div>
 
           <div class="result-metrics">
             <div class="metric metric-ok">
@@ -497,6 +498,32 @@
             </button>
           </div>
         </div>
+
+        <section id="self-note-section" class="result-section self-note-card" aria-label="Tự nhận xét bản thân">
+          <div class="self-note-head">
+            <h3>📝 Tự nhận xét bản thân</h3>
+            <span id="self-note-status" class="self-note-status">Chưa lưu</span>
+          </div>
+          <div id="self-note-chips" class="ai-quick-chips self-note-chips">
+            <button class="ai-chip" type="button" data-note="Cần ôn kỹ lại các câu sai trong đề này.">Cần ôn kỹ câu sai</button>
+            <button class="ai-chip" type="button" data-note="Hay nhầm các câu phủ định (NGOẠI TRỪ / KHÔNG đúng).">Hay nhầm câu phủ định</button>
+            <button class="ai-chip" type="button" data-note="Đã nắm chắc kiến thức bài này.">Đã nắm chắc bài</button>
+            <button class="ai-chip" type="button" data-note="Cần cải thiện tốc độ làm bài nhanh hơn.">Cần làm nhanh hơn</button>
+          </div>
+          <textarea
+            id="self-note-input"
+            class="self-note-textarea"
+            rows="3"
+            maxlength="500"
+            placeholder="Ghi lại cảm nhận, lỗi hay nhầm hoặc phần cần ôn lại sau lần làm này…"
+          ></textarea>
+          <div class="self-note-footer">
+            <span id="self-note-count" class="self-note-count">0/500</span>
+            <button id="btn-save-self-note" class="btn btn-primary btn-sm" type="button">
+              Lưu nhận xét
+            </button>
+          </div>
+        </section>
 
         <section class="result-section">
           <div class="section-head">
