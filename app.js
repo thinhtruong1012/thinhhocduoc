@@ -28,6 +28,10 @@ const DIFF_LABELS = {
   hard: "Khó",
 };
 
+const DISPLAY_LETTERS = ["A", "B", "C", "D", "E", "F", "G", "H", "I"];
+const OPTION_LETTER_REF_RE = /(?:^|[\s(])([A-E]\s*(?:[,&/+]|và|hoặc)\s*[A-E]|cả\s+[A-E]|câu\s+[A-E]|ý\s+[A-E]|đáp\s*án\s+[A-E])/i;
+const OPTION_PIN_LAST_RE = /(tất\s*cả\s*(các\s*)?(ý|câu|phương\s*án|đáp\s*án)?\s*(trên\s*)?(đều\s*)?(đúng|sai)|cả\s*(2|3|4|hai|ba|bốn)\s*(ý|câu|đáp\s*án|phương\s*án)|không\s*(có\s*)?(ý|câu|đáp\s*án|phương\s*án)\s*nào\s*(đúng|sai)|các\s*(ý|câu)\s*trên)/i;
+
 const SUBJECT_ICONS = ["🧬", "💊", "🧪", "🦠", "🩺", "❤️", "🧠", "📚", "📝", "⭐"];
 const FOLDER_ICONS = ["📁", "📂", "📌", "⭐", "🔥", "🧬", "🦠", "💊", "📝", "🎯", "🧪", "🩺"];
 const SUBJECT_COLORS = ["#0f766e", "#1d4ed8", "#4f46e5", "#be123c", "#b45309", "#047857"];
@@ -3549,6 +3553,9 @@ async function handleExamSetupSubmit(e) {
     diffRes ? diffRes.map : null,
     useAiBalance,
   );
+  const shuffleOptsEl = $("exam-setup-shuffle-opts");
+  const shuffleOptions = shuffleOptsEl ? Boolean(shuffleOptsEl.checked) : true;
+  const optionOrders = shuffleOptions ? buildOptionOrdersMap(exam, picked.indices) : null;
 
   stopTimer();
   state.session = {
@@ -3562,6 +3569,9 @@ async function handleExamSetupSubmit(e) {
     elapsedSec: 0,
     isRetryWrong: false,
     isCustomExam: true,
+    shuffleQuestions: true,
+    shuffleOptions,
+    optionOrders,
     examConfig: {
       count: picked.indices.length,
       durationMin: minutes,
@@ -3569,6 +3579,7 @@ async function handleExamSetupSubmit(e) {
       preset: presetKey,
       gradingMode: state.examSetupGradingMode,
       useAiBalance,
+      shuffleOptions,
       source: useAiBalance && diffRes ? diffRes.source : "random",
       actualCounts: picked.actualCounts,
     },
@@ -3776,8 +3787,11 @@ function applyPracticeRange(start, end) {
   }
 
   const prevRealIdx = session.indices[session.currentIdx];
-  const newIndices = [];
+  let newIndices = [];
   for (let i = s - 1; i < e; i += 1) newIndices.push(i);
+  if (session.shuffleQuestions && newIndices.length > 1) {
+    newIndices = shuffleDistinct(newIndices);
+  }
 
   const isFull = s === 1 && e === total;
   session.mode = "practice";
@@ -3786,6 +3800,9 @@ function applyPracticeRange(start, end) {
   session.isCustomExam = false;
   session.examConfig = null;
   session.practiceRange = isFull ? null : { start: s, end: e };
+  if (session.shuffleOptions) {
+    session.optionOrders = buildOptionOrdersMap(exam, newIndices);
+  }
   const keepPos = newIndices.indexOf(prevRealIdx);
   session.currentIdx = keepPos >= 0 ? keepPos : 0;
 
@@ -3800,6 +3817,175 @@ function applyPracticeRange(start, end) {
       ? `Đã chuyển về học cả đề (1–${total})`
       : `Đang ôn đoạn Câu ${s}–${e} (${newIndices.length} câu)`,
   );
+}
+
+/* ---------- Smart Shuffle Helpers ---------- */
+function shuffleDistinct(list) {
+  if (!Array.isArray(list) || list.length <= 1) return Array.isArray(list) ? list.slice() : [];
+  let shuffled = shuffleArray(list);
+  let same = shuffled.every((v, i) => v === list[i]);
+  if (same) {
+    shuffled = shuffleArray(list);
+  }
+  return shuffled;
+}
+
+function buildOptionOrderForQuestion(q) {
+  if (!q || !Array.isArray(q.luaChon) || q.luaChon.length < 2) return null;
+  const origKeys = q.luaChon.map((o) => o.kyHieu);
+  if (q.luaChon.some((o) => OPTION_LETTER_REF_RE.test(String(o.noiDung || "")))) {
+    return origKeys;
+  }
+  const lastText = String(q.luaChon[q.luaChon.length - 1]?.noiDung || "");
+  if (origKeys.length >= 3 && OPTION_PIN_LAST_RE.test(lastText)) {
+    const head = shuffleDistinct(origKeys.slice(0, -1));
+    return [...head, origKeys[origKeys.length - 1]];
+  }
+  return shuffleDistinct(origKeys);
+}
+
+function buildOptionOrdersMap(exam, indices) {
+  const map = {};
+  if (!exam || !Array.isArray(indices)) return map;
+  indices.forEach((ri) => {
+    const q = exam.cauHoi[ri];
+    if (!q) return;
+    const order = buildOptionOrderForQuestion(q);
+    if (order) map[String(q.soCau)] = order;
+  });
+  return map;
+}
+
+function getDisplayedOptions(q, optionOrders = null) {
+  const list = Array.isArray(q?.luaChon) ? q.luaChon : [];
+  if (!list.length) return [];
+  const order = optionOrders && Array.isArray(optionOrders[String(q.soCau)])
+    ? optionOrders[String(q.soCau)]
+    : null;
+  if (!order || order.length !== list.length) {
+    return list.map((o) => ({
+      origKey: o.kyHieu,
+      displayKey: o.kyHieu,
+      noiDung: o.noiDung,
+    }));
+  }
+  const byKey = new Map();
+  list.forEach((o) => byKey.set(o.kyHieu, o));
+  if (order.some((k) => !byKey.has(k))) {
+    return list.map((o) => ({
+      origKey: o.kyHieu,
+      displayKey: o.kyHieu,
+      noiDung: o.noiDung,
+    }));
+  }
+  return order.map((origKey, idx) => ({
+    origKey,
+    displayKey: DISPLAY_LETTERS[idx] || origKey,
+    noiDung: byKey.get(origKey).noiDung,
+  }));
+}
+
+function mapOrigKeysToDisplay(q, origKeys, optionOrders = null) {
+  const keys = normalizeAnswerList(origKeys);
+  if (!keys.length) return [];
+  const displayed = getDisplayedOptions(q, optionOrders);
+  if (!displayed.length) return keys;
+  const toDisp = new Map();
+  const orderIdx = new Map();
+  displayed.forEach((o, i) => {
+    toDisp.set(o.origKey, o.displayKey);
+    orderIdx.set(o.displayKey, i);
+  });
+  return keys
+    .map((k) => toDisp.get(k) || k)
+    .sort((a, b) => (orderIdx.get(a) ?? 99) - (orderIdx.get(b) ?? 99));
+}
+
+function isQuestionOptionsReordered(q, optionOrders = null) {
+  const displayed = getDisplayedOptions(q, optionOrders);
+  return displayed.some((o) => o.origKey !== o.displayKey);
+}
+
+function formatOptionWithDisplay(q, origKey, optionOrders = null) {
+  const displayed = getDisplayedOptions(q, optionOrders);
+  const found = displayed.find((o) => o.origKey === origKey);
+  if (found) return `${found.displayKey}. ${found.noiDung}`;
+  return getOptionText(q, origKey);
+}
+
+function getActiveOptionOrdersForQuizOrResult() {
+  if ($("view-quiz").classList.contains("active") && state.session) {
+    return state.session.optionOrders || null;
+  }
+  if (state.lastResult) {
+    return state.lastResult.optionOrders || null;
+  }
+  return null;
+}
+
+function openShuffleModal() {
+  const exam = state.currentExam;
+  const session = state.session;
+  if (!exam || !session) return;
+  const isShuffled = Boolean(session.shuffleQuestions || session.shuffleOptions);
+  $("shuffle-opt-questions").checked = isShuffled ? Boolean(session.shuffleQuestions) : true;
+  $("shuffle-opt-answers").checked = isShuffled ? Boolean(session.shuffleOptions) : true;
+
+  const answeredCnt = session.indices.filter((ri) => {
+    const item = exam.cauHoi[ri];
+    const v = session.answers[String(item.soCau)];
+    return Array.isArray(v) ? v.length > 0 : Boolean(v);
+  }).length;
+  $("shuffle-modal-warn").classList.toggle("hidden", answeredCnt === 0);
+  $("btn-reset-shuffle").classList.toggle("hidden", !isShuffled);
+  setBackdropVisible("shuffle-modal-backdrop", true);
+}
+
+function closeShuffleModal() {
+  setBackdropVisible("shuffle-modal-backdrop", false);
+}
+
+function handleShuffleSubmit(e) {
+  e.preventDefault();
+  if (!state.currentExam || !state.session) return;
+  const shuffleQuestions = Boolean($("shuffle-opt-questions").checked);
+  const shuffleOptions = Boolean($("shuffle-opt-answers").checked);
+  if (!shuffleQuestions && !shuffleOptions) {
+    resetToOriginalOrder();
+    return;
+  }
+  const examId = state.currentExam.id;
+  const range = state.session.practiceRange || null;
+  closeShuffleModal();
+  startExam(examId, {
+    fresh: true,
+    mode: "practice",
+    practiceRange: range,
+    shuffleQuestions,
+    shuffleOptions,
+  });
+  const label =
+    shuffleQuestions && shuffleOptions
+      ? "câu hỏi & đáp án"
+      : shuffleQuestions
+      ? "thứ tự câu hỏi"
+      : "thứ tự đáp án";
+  showToast(`🔀 Đã trộn mới ${label}!`);
+}
+
+function resetToOriginalOrder() {
+  if (!state.currentExam || !state.session) return;
+  const examId = state.currentExam.id;
+  const range = state.session.practiceRange || null;
+  closeShuffleModal();
+  startExam(examId, {
+    fresh: true,
+    mode: "practice",
+    practiceRange: range,
+    shuffleQuestions: false,
+    shuffleOptions: false,
+  });
+  showToast("Đã quay về thứ tự gốc");
 }
 
 /* ---------- Start / Reset Exam ---------- */
@@ -3817,7 +4003,7 @@ async function startExam(examId, opts = {}) {
       let indices;
       let practiceRange = null;
       if (opts.subsetIndices) {
-        indices = opts.subsetIndices;
+        indices = opts.subsetIndices.slice();
       } else if (
         opts.practiceRange &&
         Number.isInteger(opts.practiceRange.start) &&
@@ -3834,6 +4020,14 @@ async function startExam(examId, opts = {}) {
       } else {
         indices = exam.cauHoi.map((_, i) => i);
       }
+
+      const shuffleQuestions = Boolean(opts.shuffleQuestions);
+      const shuffleOptions = Boolean(opts.shuffleOptions);
+      if (shuffleQuestions && indices.length > 1) {
+        indices = shuffleDistinct(indices);
+      }
+      const optionOrders = shuffleOptions ? buildOptionOrdersMap(exam, indices) : null;
+
       state.session = {
         examId: exam.id,
         mode: opts.mode || "practice",
@@ -3845,6 +4039,9 @@ async function startExam(examId, opts = {}) {
         elapsedSec: 0,
         isRetryWrong: Boolean(opts.isRetryWrong),
         isCustomExam: false,
+        shuffleQuestions,
+        shuffleOptions,
+        optionOrders,
         examConfig: null,
         difficultyMap: null,
         practiceRange,
@@ -3910,6 +4107,25 @@ function renderQuestion() {
   $("mode-practice").setAttribute("aria-selected", session.mode === "practice");
   $("mode-exam").setAttribute("aria-selected", session.mode === "exam");
 
+  const shuffleBtn = $("btn-shuffle-mode");
+  if (shuffleBtn) {
+    const canShuffle = session.mode === "practice" && exam.cauHoi.length > 1;
+    shuffleBtn.classList.toggle("hidden", !canShuffle);
+    if (session.shuffleQuestions && session.shuffleOptions) {
+      shuffleBtn.textContent = "🔀 Đang trộn";
+      shuffleBtn.classList.add("active");
+    } else if (session.shuffleQuestions) {
+      shuffleBtn.textContent = "🔀 Trộn câu";
+      shuffleBtn.classList.add("active");
+    } else if (session.shuffleOptions) {
+      shuffleBtn.textContent = "🔀 Trộn ĐA";
+      shuffleBtn.classList.add("active");
+    } else {
+      shuffleBtn.textContent = "🔀 Trộn đề";
+      shuffleBtn.classList.remove("active");
+    }
+  }
+
   const rangeBtn = $("btn-practice-range");
   if (rangeBtn) {
     const canSlice = session.mode === "practice" && exam.cauHoi.length > 1;
@@ -3951,7 +4167,7 @@ function renderQuestion() {
   $("palette-count").textContent = `${answeredCnt}/${total}`;
   $("progress-fill").style.width = `${Math.round(((pos + 1) / total) * 100)}%`;
 
-  const useSeqNum = Boolean(session.isRetryWrong || session.isCustomExam);
+  const useSeqNum = Boolean(session.isRetryWrong || session.isCustomExam || session.shuffleQuestions);
   $("q-number-badge").textContent = useSeqNum
     ? `Câu ${pos + 1} (gốc ${q.soCau})`
     : `Câu ${q.soCau}`;
@@ -3988,15 +4204,16 @@ function renderQuestion() {
   $("q-multi-hint").classList.toggle("hidden", !multi || canGradeNow);
 
   const optsWrap = $("q-options");
-  if (!q.luaChon || !q.luaChon.length) {
+  const displayedOpts = getDisplayedOptions(q, session.optionOrders);
+  if (!displayedOpts.length) {
     optsWrap.innerHTML = `<div class="alert-box alert-warn">Câu này không có phương án A/B/C/D trong đề gốc (dạng Đúng/Sai hoặc trả lời ngắn).</div>`;
   } else {
-    optsWrap.innerHTML = q.luaChon
+    optsWrap.innerHTML = displayedOpts
       .map((opt, idx) => {
         const cls = ["option-btn"];
-        const isSel = userArr.includes(opt.kyHieu);
+        const isSel = userArr.includes(opt.origKey);
         if (canGradeNow) {
-          if (keyArr.includes(opt.kyHieu)) cls.push("correct");
+          if (keyArr.includes(opt.origKey)) cls.push("correct");
           else if (isSel) cls.push("wrong");
         } else if (isSel) {
           cls.push("selected");
@@ -4004,8 +4221,8 @@ function renderQuestion() {
         const disabled = canGradeNow || isSolvingNow ? "disabled" : "";
         const kbdHtml = idx < 9 ? `<span class="opt-kbd" aria-hidden="true">${idx + 1}</span>` : "";
         return `
-          <button class="${cls.join(" ")}" type="button" data-key="${escapeHtml(opt.kyHieu)}" ${disabled}>
-            <span class="opt-key">${escapeHtml(opt.kyHieu)}</span>
+          <button class="${cls.join(" ")}" type="button" data-key="${escapeHtml(opt.origKey)}" ${disabled}>
+            <span class="opt-key">${escapeHtml(opt.displayKey)}</span>
             <span class="opt-text">${escapeHtml(opt.noiDung)}</span>
             ${kbdHtml}
           </button>
@@ -4028,7 +4245,8 @@ function renderQuestion() {
   if (instant && (canGradeNow || q.canKiemTra)) {
     if (canGradeNow) {
       const ok = isAnswerCorrect(q, userVal, keyArr);
-      const keyText = keyArr.join(", ");
+      const dispKeyArr = mapOrigKeysToDisplay(q, keyArr, session.optionOrders);
+      const keyText = dispKeyArr.join(", ");
       fb.className = `feedback-box ${ok ? "fb-ok" : "fb-bad"}`;
       if (eff.isAiSolved) {
         fb.innerHTML =
@@ -4225,22 +4443,29 @@ function renderAiMarkdown(raw) {
   return out.join("");
 }
 
-function buildAiQuestionPayload(exam, q, userVal) {
+function buildAiQuestionPayload(exam, q, userVal, optionOrders = null) {
   const eff = getEffectiveAnswerInfo(exam, q);
+  const activeOrders = optionOrders !== null ? optionOrders : getActiveOptionOrdersForQuizOrResult();
+  const displayedOpts = getDisplayedOptions(q, activeOrders);
+  const mappedKey = eff.isAiSolved
+    ? mapOrigKeysToDisplay(q, eff.keyArr, activeOrders)
+    : mapOrigKeysToDisplay(q, q.dapAnDung, activeOrders);
+  const mappedUser = mapOrigKeysToDisplay(q, userVal, activeOrders);
+  const reordered = isQuestionOptionsReordered(q, activeOrders);
   return {
     monHoc: exam.monHoc || "",
     tieuDe: exam.tieuDe || "",
     soCau: q.soCau,
     nhanGoc: q.nhanGoc || "",
     noiDung: q.noiDung || "",
-    luaChon: (q.luaChon || []).map((o) => ({ kyHieu: o.kyHieu, noiDung: o.noiDung })),
-    dapAnDung: eff.isAiSolved ? eff.keyArr : q.dapAnDung,
+    luaChon: displayedOpts.map((o) => ({ kyHieu: o.displayKey, noiDung: o.noiDung })),
+    dapAnDung: mappedKey.length ? (Array.isArray(q.dapAnDung) || eff.isAiSolved ? mappedKey : mappedKey[0]) : q.dapAnDung,
     canKiemTra: eff.isAiSolved ? false : Boolean(q.canKiemTra),
     lyDoKiemTra: eff.isAiSolved
-      ? `${AI_BOT_NAME} đã giải tham khảo: ${eff.keyArr.join(", ")}`
+      ? `${AI_BOT_NAME} đã giải tham khảo: ${mappedKey.join(", ")}`
       : (q.lyDoKiemTra || ""),
-    giaiThich: q.giaiThich || (eff.isAiSolved ? eff.explanation : ""),
-    userAnswer: normalizeAnswerList(userVal),
+    giaiThich: reordered ? "" : (q.giaiThich || (eff.isAiSolved ? eff.explanation : "")),
+    userAnswer: mappedUser,
   };
 }
 
@@ -4274,8 +4499,9 @@ function refreshAiSurfaces(threadKey) {
 async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage = "" }) {
   const thread = getOrCreateAiThread(threadKey);
   if (thread.loading) return;
+  const skipExplainCache = isQuestionOptionsReordered(q, getActiveOptionOrdersForQuizOrResult());
 
-  if (mode === "explain") {
+  if (mode === "explain" && !skipExplainCache) {
     const cached = readAiExplainCache(threadKey);
     if (cached) {
       thread.loading = false;
@@ -4389,7 +4615,7 @@ async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage =
       }
 
       thread.lastFailedUserMessage = null;
-      if (mode === "explain") {
+      if (mode === "explain" && !skipExplainCache) {
         writeAiExplainCache(threadKey, streamMsg.text, thread.interactionId);
       }
       return;
@@ -4409,7 +4635,7 @@ async function callAiTutorApi({ mode, exam, q, userVal, threadKey, userMessage =
     thread.lastFailedUserMessage = null;
     if (data.interactionId) thread.interactionId = data.interactionId;
     thread.messages.push({ role: "assistant", text: data.reply });
-    if (mode === "explain") {
+    if (mode === "explain" && !skipExplainCache) {
       writeAiExplainCache(threadKey, data.reply, data.interactionId || thread.interactionId);
     }
   } catch {
@@ -4683,7 +4909,7 @@ function renderPalette() {
         cls.push("answered");
       }
 
-      const useSeqNum = Boolean(session.isRetryWrong || session.isCustomExam);
+      const useSeqNum = Boolean(session.isRetryWrong || session.isCustomExam || session.shuffleQuestions);
       return `<button class="${cls.join(" ")}" type="button" data-pos="${pos}">${useSeqNum ? pos + 1 : q.soCau}</button>`;
     })
     .filter(Boolean);
@@ -4913,6 +5139,9 @@ async function submitExam(opts = {}) {
       examConfig: savedExamConfig,
       difficultyMap: savedDiffMap,
       practiceRange: savedPracticeRange,
+      optionOrders: session.optionOrders || null,
+      shuffleQuestions: Boolean(session.shuffleQuestions),
+      shuffleOptions: Boolean(session.shuffleOptions),
       autoTimeout: isAutoTimeout,
     };
     state.reviewFilter = "all";
@@ -4947,6 +5176,9 @@ function renderResult() {
       ? `${BALANCE_PRESETS[examConfig.preset]?.label || "Cân bằng"} (AI)`
       : "Ngẫu nhiên";
     modeTagText = `Thi thử • ${gradeTag} • ${presetLabel} • ${examConfig.count} câu${autoTimeout ? " • Hết giờ" : ""}`;
+  }
+  if (entry.mode === "practice" && (state.lastResult.shuffleQuestions || state.lastResult.shuffleOptions)) {
+    modeTagText += " • Trộn đề";
   }
   $("result-mode-tag").textContent = modeTagText;
 
@@ -5126,16 +5358,17 @@ function renderReviewList(items) {
         ? `<span class="badge badge-diff-${diffLvl}">${DIFF_LABELS[diffLvl]}</span>`
         : "";
 
+      const resultOrders = state.lastResult?.optionOrders || null;
       const userArr = normalizeAnswerList(it.userVal);
       const userText = userArr.length
-        ? userArr.map((k) => getOptionText(q, k)).join("; ")
+        ? userArr.map((k) => formatOptionWithDisplay(q, k, resultOrders)).join("; ")
         : "Chưa chọn";
       const keyArr = it.aiSolved ? normalizeAnswerList(it.aiKeyArr) : normalizeAnswerList(q.dapAnDung);
       const keyText = it.aiSolved
-        ? keyArr.map((k) => getOptionText(q, k)).join("; ")
+        ? keyArr.map((k) => formatOptionWithDisplay(q, k, resultOrders)).join("; ")
         : q.canKiemTra
         ? `Cần kiểm tra (${q.lyDoKiemTra || "chưa có đáp án trong đề gốc"})`
-        : keyArr.map((k) => getOptionText(q, k)).join("; ");
+        : keyArr.map((k) => formatOptionWithDisplay(q, k, resultOrders)).join("; ");
 
       const keyLabel = it.aiSolved ? `Đáp án đúng (${AI_BOT_NAME} tham khảo):` : "Đáp án đúng:";
       const explText = it.aiSolved
@@ -5469,15 +5702,26 @@ function bindEvents() {
     if (confirm(msg)) {
       const mode = state.session.mode;
       const examId = state.session.examId;
+      const sq = Boolean(state.session.shuffleQuestions);
+      const so = Boolean(state.session.shuffleOptions);
       clearProgress(examId);
       await flushProgressNow();
-      startExam(examId, { fresh: true, mode, practiceRange: r || null });
-      showToast("Đã làm mới bài thi");
+      startExam(examId, { fresh: true, mode, practiceRange: r || null, shuffleQuestions: sq, shuffleOptions: so });
+      showToast(sq || so ? "Đã làm mới & trộn lại đề!" : "Đã làm mới bài thi");
     }
   });
 
   $("mode-practice").addEventListener("click", () => switchMode("practice"));
   $("mode-exam").addEventListener("click", () => switchMode("exam"));
+
+  // Shuffle Mode Modal
+  $("btn-shuffle-mode").addEventListener("click", openShuffleModal);
+  $("btn-close-shuffle-modal").addEventListener("click", closeShuffleModal);
+  $("shuffle-modal-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("shuffle-modal-backdrop")) closeShuffleModal();
+  });
+  $("form-shuffle-mode").addEventListener("submit", handleShuffleSubmit);
+  $("btn-reset-shuffle").addEventListener("click", resetToOriginalOrder);
 
   // Practice Range Modal
   $("btn-practice-range").addEventListener("click", openPracticeRangeModal);
@@ -5630,6 +5874,8 @@ function bindEvents() {
     startExam(state.lastResult.exam.id, {
       fresh: true,
       mode: state.lastResult.entry.mode,
+      shuffleQuestions: Boolean(state.lastResult.shuffleQuestions),
+      shuffleOptions: Boolean(state.lastResult.shuffleOptions),
     });
   });
 
@@ -5694,6 +5940,7 @@ function bindEvents() {
       if (!$("assign-folder-backdrop").classList.contains("hidden")) return closeAssignFolderModal();
       if (!$("move-folder-backdrop").classList.contains("hidden")) return closeMoveFolderModal();
       if (!$("exam-note-backdrop").classList.contains("hidden")) return closeExamNoteModal();
+      if (!$("shuffle-modal-backdrop").classList.contains("hidden")) return closeShuffleModal();
       if (!$("practice-range-backdrop").classList.contains("hidden")) return closePracticeRangeModal();
       if (!$("exam-setup-backdrop").classList.contains("hidden")) return closeExamSetupModal();
       if (!$("ai-drawer-backdrop").classList.contains("hidden")) return closeAiDrawer();
@@ -5710,6 +5957,7 @@ function bindEvents() {
     if (!$("assign-folder-backdrop").classList.contains("hidden")) return;
     if (!$("move-folder-backdrop").classList.contains("hidden")) return;
     if (!$("exam-note-backdrop").classList.contains("hidden")) return;
+    if (!$("shuffle-modal-backdrop").classList.contains("hidden")) return;
     if (!$("practice-range-backdrop").classList.contains("hidden")) return;
     if (!$("exam-setup-backdrop").classList.contains("hidden")) return;
     if (!$("ai-drawer-backdrop").classList.contains("hidden")) return;

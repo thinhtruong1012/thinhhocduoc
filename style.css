@@ -3023,6 +3023,63 @@ input {
   }
 }
 
+/* ========== SHUFFLE MODE MODAL ========== */
+.shuffle-option-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.shuffle-option-card:hover {
+  border-color: var(--primary);
+}
+
+.shuffle-option-card input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  margin-top: 2px;
+  accent-color: var(--primary);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.shuffle-option-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.shuffle-option-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.shuffle-option-desc {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.shuffle-modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.shuffle-modal-actions .btn-primary {
+  flex: 1;
+  min-width: 150px;
+}
+
 /* ========== AI-SOLVED REFERENCE ANSWER BADGES ========== */
 .badge-ai-solved {
   background: var(--primary-soft);

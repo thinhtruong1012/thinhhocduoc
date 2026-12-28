@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=20261228b" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=20261228b" />
   <link rel="manifest" href="./site.webmanifest?v=20261228b" />
-  <link rel="stylesheet" href="./style.css?v=20261228f" />
+  <link rel="stylesheet" href="./style.css?v=20261228g" />
   <script>
     (function () {
       try {
@@ -371,6 +371,9 @@
             </button>
           </div>
           <div class="quiz-controls-right">
+            <button id="btn-shuffle-mode" class="range-pill-btn" type="button" title="Trộn thứ tự câu hỏi và đáp án để tránh học thuộc vị trí">
+              🔀 Trộn đề
+            </button>
             <button id="btn-practice-range" class="range-pill-btn" type="button" title="Chọn khoảng câu muốn học trong đề">
               ✂️ Chia phần
             </button>
@@ -804,6 +807,13 @@
             <div id="exam-setup-preview" class="exam-setup-preview"></div>
           </div>
 
+          <div class="field-group">
+            <label class="setup-ai-toggle">
+              <input id="exam-setup-shuffle-opts" type="checkbox" checked />
+              <span><strong>🔀 Trộn thứ tự đáp án A/B/C/D</strong> (tự bảo vệ câu kiểu "B, C đúng" &amp; ghim "Tất cả đều đúng" ở cuối)</span>
+            </label>
+          </div>
+
           <div id="exam-setup-status" class="ai-loading hidden" role="status"></div>
           <div id="exam-setup-error" class="alert-box alert-bad hidden" role="alert"></div>
 
@@ -1027,11 +1037,57 @@
       </div>
     </div>
 
+    <!-- ========== MODAL TRỘN CÂU HỎI & ĐÁP ÁN ========== -->
+    <div id="shuffle-modal-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel shuffle-modal-panel" role="dialog" aria-modal="true" aria-label="Trộn câu hỏi và đáp án">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3>🔀 Trộn câu hỏi &amp; đáp án</h3>
+          <button id="btn-close-shuffle-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+
+        <div id="shuffle-modal-summary" class="exam-setup-summary">
+          Đảo ngẫu nhiên thứ tự câu hỏi và đáp án để tránh học thuộc vị trí — giúp nhớ chắc kiến thức thật!
+        </div>
+
+        <form id="form-shuffle-mode" class="modal-form" novalidate>
+          <label class="shuffle-option-card">
+            <input id="shuffle-opt-questions" type="checkbox" checked />
+            <div class="shuffle-option-body">
+              <div class="shuffle-option-title">Trộn thứ tự câu hỏi</div>
+              <div class="shuffle-option-desc">Đảo ngẫu nhiên thứ tự các câu hỏi trong đề (hoặc trong phần đang chia).</div>
+            </div>
+          </label>
+
+          <label class="shuffle-option-card">
+            <input id="shuffle-opt-answers" type="checkbox" checked />
+            <div class="shuffle-option-body">
+              <div class="shuffle-option-title">Trộn thứ tự đáp án (A/B/C/D)</div>
+              <div class="shuffle-option-desc">Đảo vị trí các phương án A, B, C, D. Tự giữ nguyên câu kiểu "A, B đúng" và ghim "Tất cả đều đúng" ở cuối.</div>
+            </div>
+          </label>
+
+          <p id="shuffle-modal-warn" class="modal-hint hidden">
+            Lưu ý: Áp dụng trộn mới sẽ bắt đầu lượt làm lại mới cho phần/đề hiện tại.
+          </p>
+
+          <div class="modal-actions shuffle-modal-actions">
+            <button id="btn-reset-shuffle" class="btn btn-secondary hidden" type="button">
+              ↩️ Về thứ tự gốc
+            </button>
+            <button id="btn-apply-shuffle" class="btn btn-primary" type="submit">
+              🔀 Trộn &amp; Bắt đầu
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
     <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
   <script src="./supabase-config.js"></script>
-  <script src="./app.js?v=20261228f"></script>
+  <script src="./app.js?v=20261228g"></script>
 </body>
 </html>
