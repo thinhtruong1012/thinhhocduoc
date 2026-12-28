@@ -216,6 +216,12 @@ function normalizeAnswerList(val) {
   return [val];
 }
 
+function isGradableQuestion(q) {
+  if (!q) return false;
+  if (!q.canKiemTra) return true;
+  return Array.isArray(q.luaChon) && q.luaChon.length >= 2;
+}
+
 function isAnswerCorrect(q, userVal, overrideKeyArr = null) {
   if (!overrideKeyArr && q.canKiemTra) return null;
   const userArr = normalizeAnswerList(userVal);
@@ -2019,8 +2025,8 @@ function pickBalancedRandomIndices(exam, count, presetKey, diffMap, useAiBalance
   const gradable = [];
   const reviewOnly = [];
   exam.cauHoi.forEach((q, idx) => {
-    if (q.canKiemTra) reviewOnly.push(idx);
-    else gradable.push(idx);
+    if (isGradableQuestion(q)) gradable.push(idx);
+    else reviewOnly.push(idx);
   });
 
   const targetCount = Math.max(1, Math.min(count, exam.cauHoi.length));
@@ -2139,7 +2145,7 @@ function openExamSetupModal() {
   if (!exam || state.examSetupBusy) return;
 
   const total = exam.cauHoi.length;
-  const gradable = exam.cauHoi.filter((q) => !q.canKiemTra).length;
+  const gradable = exam.cauHoi.filter((q) => isGradableQuestion(q)).length;
   const curCfg = state.session && state.session.examId === exam.id ? state.session.examConfig : null;
 
   state.examSetupTimeTouched = false;
@@ -3408,6 +3414,45 @@ function renderPalette() {
   });
 }
 
+async function solveExamCanKiemTraBatch(exam, uncachedQuestions) {
+  if (!exam || !Array.isArray(uncachedQuestions) || !uncachedQuestions.length) return;
+  if (!SUPA_CFG.url || !SUPA_CFG.publishableKey) return;
+  try {
+    const res = await fetch(`${SUPA_CFG.url}/functions/v1/ai-tutor`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        apikey: SUPA_CFG.publishableKey,
+      },
+      body: JSON.stringify({
+        mode: "solve-batch",
+        examId: exam.id,
+        monHoc: exam.monHoc || "",
+        tieuDe: exam.tieuDe || "",
+        questions: uncachedQuestions.map((q) => ({
+          soCau: Number(q.soCau),
+          noiDung: q.noiDung || "",
+          luaChon: (q.luaChon || []).map((o) => ({ kyHieu: o.kyHieu, noiDung: o.noiDung })),
+          giaiThich: q.giaiThich || "",
+        })),
+      }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!data?.answers || typeof data.answers !== "object") return;
+    const map = { ...(state.aiAnswerCache[exam.id] || readLocalAiAnswers(exam.id)) };
+    Object.entries(data.answers).forEach(([k, v]) => {
+      if (v && Array.isArray(v.answer) && v.answer.length > 0) {
+        map[k] = {
+          answer: normalizeAnswerList(v.answer),
+          explanation: String(v.explanation || ""),
+        };
+      }
+    });
+    state.aiAnswerCache[exam.id] = map;
+    writeLocalAiAnswers(exam.id, map);
+  } catch {}
+}
+
 /* ---------- Submit & Results ---------- */
 async function submitExam(opts = {}) {
   const { currentExam: exam, session } = state;
@@ -3427,12 +3472,37 @@ async function submitExam(opts = {}) {
   }
 
   state.submittingExam = true;
+  const submitBtn = $("btn-submit");
+  const sheetSubmitBtn = $("btn-sheet-submit");
   try {
     closePalette();
     stopTimer();
 
     if (isAutoTimeout) {
       showToast("⏰ Hết giờ! Hệ thống đã tự động nộp bài.");
+    }
+
+    const uncachedCanKiemTra = session.indices
+      .map((ri) => exam.cauHoi[ri])
+      .filter(
+        (q) =>
+          q.canKiemTra &&
+          Array.isArray(q.luaChon) &&
+          q.luaChon.length >= 2 &&
+          !getEffectiveAnswerInfo(exam, q).hasKey,
+      );
+
+    if (uncachedCanKiemTra.length > 0) {
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Đang chấm…";
+      }
+      if (sheetSubmitBtn) {
+        sheetSubmitBtn.disabled = true;
+        sheetSubmitBtn.textContent = "Đang chấm…";
+      }
+      showToast(`✨ ${AI_BOT_NAME} đang giải & chấm ${uncachedCanKiemTra.length} câu chưa có đáp án gốc…`);
+      await solveExamCanKiemTraBatch(exam, uncachedCanKiemTra);
     }
 
     let correct = 0;
@@ -3525,6 +3595,14 @@ async function submitExam(opts = {}) {
     renderResult();
     showView("view-result");
   } finally {
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Nộp bài";
+    }
+    if (sheetSubmitBtn) {
+      sheetSubmitBtn.disabled = false;
+      sheetSubmitBtn.textContent = "Nộp bài & Xem kết quả";
+    }
     state.submittingExam = false;
   }
 }
@@ -3605,8 +3683,18 @@ function renderResult() {
   }
 
   const noteEl = $("res-review-note");
-  if (entry.reviewCount > 0) {
-    noteEl.textContent = `Có ${entry.reviewCount} câu được đánh dấu "cần kiểm tra" (chưa có đáp án xác thực trong đề gốc) nên không tính vào điểm.`;
+  const aiSolvedCount = items.filter((it) => it.aiSolved).length;
+  if (entry.reviewCount > 0 && aiSolvedCount > 0) {
+    noteEl.textContent =
+      `Trong đó có ${aiSolvedCount} câu chưa có đáp án gốc đã được ✨ ${AI_BOT_NAME} giải & tính vào điểm; còn ${entry.reviewCount} câu dạng tự luận/không có phương án A/B/C/D nên không tính điểm.`;
+    noteEl.classList.remove("hidden");
+  } else if (entry.reviewCount > 0) {
+    noteEl.textContent =
+      `Có ${entry.reviewCount} câu dạng tự luận/không có phương án A/B/C/D (hoặc chưa kết nối được AI) nên không tính vào điểm.`;
+    noteEl.classList.remove("hidden");
+  } else if (aiSolvedCount > 0) {
+    noteEl.textContent =
+      `Trong đó có ${aiSolvedCount} câu đề gốc chưa đánh dấu đáp án đã được ✨ ${AI_BOT_NAME} giải tham khảo & tính vào điểm.`;
     noteEl.classList.remove("hidden");
   } else {
     noteEl.classList.add("hidden");
