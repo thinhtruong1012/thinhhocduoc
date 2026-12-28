@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-title" content="Ôn Trắc Nghiệm" />
   <meta name="theme-color" content="#0f766e" />
   <title>Ôn Thi Trắc Nghiệm – Sinh Lý Bệnh &amp; Miễn Dịch</title>
-  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./style.css?v=20261228a" />
   <script>
     (function () {
       try {
@@ -839,11 +839,48 @@
       </div>
     </div>
 
+    <!-- ========== MODAL TỰ NHẬN XÉT CHO ĐỀ ========== -->
+    <div id="exam-note-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel" role="dialog" aria-modal="true" aria-label="Tự nhận xét đề thi">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3 id="exam-note-modal-title">📝 Tự nhận xét</h3>
+          <button id="btn-close-exam-note-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+
+        <div id="exam-note-modal-sub" class="exam-setup-summary"></div>
+
+        <form id="form-exam-note" class="modal-form" novalidate>
+          <div id="exam-note-modal-chips" class="ai-quick-chips self-note-chips">
+            <button class="ai-chip" type="button" data-note="Cần ôn kỹ lại các câu sai trong đề này.">Cần ôn kỹ câu sai</button>
+            <button class="ai-chip" type="button" data-note="Hay nhầm các câu phủ định (NGOẠI TRỪ / KHÔNG đúng).">Hay nhầm câu phủ định</button>
+            <button class="ai-chip" type="button" data-note="Đã nắm chắc kiến thức bài này.">Đã nắm chắc bài</button>
+            <button class="ai-chip" type="button" data-note="Cần cải thiện tốc độ làm bài nhanh hơn.">Cần làm nhanh hơn</button>
+          </div>
+
+          <textarea
+            id="exam-note-modal-input"
+            class="self-note-textarea"
+            rows="4"
+            maxlength="500"
+            placeholder="Ghi lại tự nhận xét, phần hay sai hoặc kế hoạch ôn lại cho đề này…"
+          ></textarea>
+
+          <div class="self-note-footer">
+            <span id="exam-note-modal-count" class="self-note-count">0/500</span>
+            <button id="btn-save-exam-note-modal" class="btn btn-primary btn-sm" type="submit">
+              Lưu nhận xét
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
     <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
   <script src="./supabase-config.js"></script>
-  <script src="./app.js"></script>
+  <script src="./app.js?v=20261228a"></script>
 </body>
 </html>

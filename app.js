@@ -128,6 +128,7 @@ const state = {
   modalIcon: SUBJECT_ICONS[0],
   modalColor: SUBJECT_COLORS[0],
   movingExamId: null,
+  editingNoteExamId: null,
   aiThreads: {}, // threadKey -> { interactionId, messages, loading, error, errorCode }
   aiDrawerCtx: null, // { exam, q, userVal, threadKey }
   aiAnswerCache: {}, // examId -> { [soCau]: { answer: string[], explanation: string } }
@@ -872,10 +873,87 @@ function countFullAttempts(examId, hist = null, totalExamQuestions = null) {
   return list.filter((h) => h.examId === examId && isHistoryEntryFullAttempt(h, totalExamQuestions)).length;
 }
 
+function examNoteKey(examId) {
+  return state.user
+    ? `tn_note_u_${state.user.id}_${examId}`
+    : `tn_note_g_${examId}`;
+}
+
+function readLocalExamNote(examId) {
+  try {
+    return localStorage.getItem(examNoteKey(examId)) || "";
+  } catch {
+    return "";
+  }
+}
+
+function writeLocalExamNote(examId, text) {
+  try {
+    const clean = String(text || "").trim().slice(0, 500);
+    if (clean) localStorage.setItem(examNoteKey(examId), clean);
+    else localStorage.removeItem(examNoteKey(examId));
+  } catch {}
+}
+
+function getLatestExamSelfNote(examId, hist = null) {
+  const list = hist || getHistory();
+  const found = list.find((h) => h.examId === examId && h.selfNote && h.selfNote.trim());
+  if (found) return found.selfNote.trim();
+  return readLocalExamNote(examId);
+}
+
+function openExamNoteModal(examId) {
+  const m = state.manifest.find((x) => x.id === examId);
+  if (!m) return;
+  state.editingNoteExamId = examId;
+  const fullCount = countFullAttempts(examId, null, m.soCau);
+  const note = getLatestExamSelfNote(examId);
+
+  $("exam-note-modal-title").textContent = `📝 Tự nhận xét — ${m.nhan}`;
+  $("exam-note-modal-sub").innerHTML =
+    `<strong>${escapeHtml(m.tieuDe)}</strong> • Đã hoàn thành trọn bộ: <strong>${fullCount} lần</strong>`;
+  const inp = $("exam-note-modal-input");
+  inp.value = note;
+  $("exam-note-modal-count").textContent = `${note.length}/500`;
+  setBackdropVisible("exam-note-backdrop", true);
+}
+
+function closeExamNoteModal() {
+  setBackdropVisible("exam-note-backdrop", false);
+  state.editingNoteExamId = null;
+}
+
+async function saveExamNoteFromModal(e) {
+  e.preventDefault();
+  const examId = state.editingNoteExamId;
+  if (!examId) return;
+  const m = state.manifest.find((x) => x.id === examId);
+  const clean = String($("exam-note-modal-input").value || "").trim().slice(0, 500);
+  const btn = $("btn-save-exam-note-modal");
+  btn.disabled = true;
+  try {
+    writeLocalExamNote(examId, clean);
+    const latestEntry = getHistory().find((h) => h.examId === examId);
+    if (latestEntry) {
+      await updateHistorySelfNote(latestEntry, clean);
+    }
+    closeExamNoteModal();
+    if ($("view-subject").classList.contains("active")) {
+      renderSubjectView();
+    } else {
+      renderHome();
+    }
+    showToast(clean ? `Đã lưu nhận xét cho ${m ? m.nhan : "đề"}!` : "Đã xoá nhận xét");
+  } finally {
+    btn.disabled = false;
+  }
+}
+
 async function updateHistorySelfNote(entry, noteText) {
   if (!entry) return;
   const clean = String(noteText || "").trim().slice(0, 500);
   entry.selfNote = clean;
+  writeLocalExamNote(entry.examId, clean);
 
   if (state.user) {
     const idx = state.cloudHistory.findIndex(
@@ -1224,6 +1302,10 @@ function renderExamCardHtml(m, hist, showSubjectTag = false) {
 
   const subj = getSubjectById(getExamSubjectId(m.id));
   const subjLabel = showSubjectTag && subj ? `${subj.icon} ${subj.name}` : "";
+  const latestNote = getLatestExamSelfNote(m.id, hist);
+  const noteStripHtml = latestNote
+    ? `<div class="exam-note-strip">📝 ${escapeHtml(latestNote)}</div>`
+    : "";
 
   return `
     <div class="exam-card-wrap" role="listitem">
@@ -1239,6 +1321,10 @@ function renderExamCardHtml(m, hist, showSubjectTag = false) {
             <span class="mv">${m.soCau} câu</span>
           </div>
           <div class="exam-meta-item">
+            <span class="mk">Số lần làm</span>
+            <span class="mv ${fullAttempts > 0 ? "mv-done" : ""}">${fullAttempts} lần</span>
+          </div>
+          <div class="exam-meta-item">
             <span class="mk">Điểm cao nhất</span>
             <span class="mv">${escapeHtml(best)}</span>
           </div>
@@ -1247,13 +1333,19 @@ function renderExamCardHtml(m, hist, showSubjectTag = false) {
             <span class="mv">${escapeHtml(lastStr === "Chưa làm" ? "Chưa làm" : lastStr.split(" ")[0])}</span>
           </div>
         </div>
+        ${noteStripHtml}
         ${resumeHtml}
       </button>
       <div class="exam-card-footer">
         <span class="exam-subj-tag">${escapeHtml(subjLabel || (subj ? subj.name : m.monHoc))}</span>
-        <button class="mini-action-btn btn-move-exam" type="button" data-move-exam-id="${escapeHtml(m.id)}">
-          Chuyển môn
-        </button>
+        <div class="exam-footer-actions">
+          <button class="mini-action-btn btn-exam-note" type="button" data-note-exam-id="${escapeHtml(m.id)}">
+            📝 Nhận xét
+          </button>
+          <button class="mini-action-btn btn-move-exam" type="button" data-move-exam-id="${escapeHtml(m.id)}">
+            Chuyển môn
+          </button>
+        </div>
       </div>
     </div>
   `;
@@ -1264,6 +1356,12 @@ function bindExamCardEvents(container, returnView) {
     btn.addEventListener("click", () => {
       state.quizReturnView = returnView;
       startExam(btn.dataset.examId);
+    });
+  });
+  container.querySelectorAll(".btn-exam-note").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openExamNoteModal(btn.dataset.noteExamId);
     });
   });
   container.querySelectorAll(".btn-move-exam").forEach((btn) => {
@@ -4050,6 +4148,27 @@ function bindEvents() {
   });
   $("btn-save-assign").addEventListener("click", saveAssignChanges);
 
+  // Exam Note Modal (from exam cards)
+  $("btn-close-exam-note-modal").addEventListener("click", closeExamNoteModal);
+  $("exam-note-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("exam-note-backdrop")) closeExamNoteModal();
+  });
+  $("exam-note-modal-input").addEventListener("input", () => {
+    $("exam-note-modal-count").textContent = `${($("exam-note-modal-input").value || "").length}/500`;
+  });
+  $("exam-note-modal-chips").querySelectorAll(".ai-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const inp = $("exam-note-modal-input");
+      const add = chip.dataset.note || "";
+      const cur = (inp.value || "").trim();
+      const next = cur ? `${cur} ${add}`.slice(0, 500) : add.slice(0, 500);
+      inp.value = next;
+      $("exam-note-modal-count").textContent = `${next.length}/500`;
+      inp.focus();
+    });
+  });
+  $("form-exam-note").addEventListener("submit", saveExamNoteFromModal);
+
   // Move Exam Modal
   $("btn-close-move-modal").addEventListener("click", closeMoveExamModal);
   $("move-exam-backdrop").addEventListener("click", (e) => {
@@ -4369,6 +4488,7 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (!$("exam-note-backdrop").classList.contains("hidden")) return closeExamNoteModal();
       if (!$("practice-range-backdrop").classList.contains("hidden")) return closePracticeRangeModal();
       if (!$("exam-setup-backdrop").classList.contains("hidden")) return closeExamSetupModal();
       if (!$("ai-drawer-backdrop").classList.contains("hidden")) return closeAiDrawer();
@@ -4380,6 +4500,7 @@ function bindEvents() {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const tag = e.target && e.target.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable)) return;
+    if (!$("exam-note-backdrop").classList.contains("hidden")) return;
     if (!$("practice-range-backdrop").classList.contains("hidden")) return;
     if (!$("exam-setup-backdrop").classList.contains("hidden")) return;
     if (!$("ai-drawer-backdrop").classList.contains("hidden")) return;
