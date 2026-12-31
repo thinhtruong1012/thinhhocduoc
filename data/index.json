@@ -231,6 +231,17 @@
     "soCauCanKiemTra": 0
   },
   {
+    "id": "de23",
+    "file": "data/de23.json",
+    "nhan": "Đề kiểm tra 3",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Đề 18/01/2021 – Ôn giữa kì Sinh lý bệnh – Miễn dịch (26 câu)",
+    "nguonFile": "Đề 18-1-2021_50pages.pdf",
+    "soCau": 26,
+    "soCauCoDapAn": 4,
+    "soCauCanKiemTra": 23
+  },
+  {
     "id": "de14",
     "file": "data/de14.json",
     "nhan": "Đề 1",

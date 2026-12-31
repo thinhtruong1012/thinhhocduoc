@@ -1,0 +1,710 @@
+{
+  "id": "de23",
+  "nhan": "Đề kiểm tra 3",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Đề 18/01/2021 – Ôn giữa kì Sinh lý bệnh – Miễn dịch (26 câu)",
+  "nguonFile": "Đề 18-1-2021_50pages.pdf",
+  "soCauGoc": 50,
+  "soCauDaChuyen": 26,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Câu 1 (trang 1)",
+      "noiDung": "Hệ thống miễn dịch bẩm sinh nhận diện PAMP và DAMP bằng cấu trúc gì?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lysozyme"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "PRR"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Cytokine"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chemokine"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Câu 2 (trang 2)",
+      "noiDung": "Trên bệnh nhân nhiễm lao, người ta thấy có nhiều u hạt có tập trung các đại thực bào tại đó. Đáp ứng miễn dịch theo con đường nào được kích hoạt trên bệnh nhân?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th17"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th1 và Th17"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Lưu ý: Ảnh gốc khoanh tròn B (Th17), nhưng trong nhiễm lao hình thành u hạt tập trung đại thực bào kinh điển do Th1 (IFN-γ) hoặc phối hợp Th1 và Th17. Nên đối chiếu lại đáp án C hoặc D.",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Đáp án khoanh tròn B (Th17) đáng nghi ngờ về mặt chuyên môn (cần đối chiếu C: Th1 hoặc D: Th1 và Th17)."
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Câu 3 (trang 3)",
+      "noiDung": "Cytokine nào giúp lympho T nhân dòng?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "IL-1"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "IL-2"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IL-4"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "IL-5"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Câu 4 (trang 4)",
+      "noiDung": "Loại lipoprotein nào nếu tăng thì có giá trị trong tiên lượng giảm nguy cơ xơ vữa động mạch?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "VLDL"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "LDL"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "IDL"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "HDL"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Câu 5 (trang 5)",
+      "noiDung": "Bệnh nhân nam 60 tuổi, cao 1m60, cân nặng 80 kg, nhập viện vì sụt cân nhiều trong vài tháng nay, có chị gái mới phát hiện bị đái tháo đường týp 2. Trị số nào sau đây phù hợp để chẩn đoán bệnh đái tháo đường trên bệnh nhân này?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đường huyết ngay sau ăn > 170 mg/dl"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Đường huyết đói > 126 mg/dl"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Đường niệu (+++)"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "HbA1C > 5%"
+        }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Câu 31 (trang 6)",
+      "noiDung": "Cơ chế nào dẫn tới phù và tăng thể tích tuần hoàn hữu hiệu ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giảm áp lực keo"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng áp lực thẩm thấu"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng áp lực thủy tĩnh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tắc mạch bạch huyết"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Câu 27 (trang 7)",
+      "noiDung": "Tăng tiết aldosterol nguyên phát gặp trong bệnh lý nào sau đây ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Hội chứng Cushing"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hội chứng SIADH"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hội chứng Conn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Hội chứng thận hư"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Câu 43 (trang 12)",
+      "noiDung": "Phát biểu nào sau đây KHÔNG ĐÚNG về vai trò của lipid ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Là nguồn cung cấp năng lượng chủ yếu cho cơ thể"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Cung cấp 25-30% nhu cầu năng lượng cho cơ thể"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Thay đổi theo tuổi và giới tính"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tham gia cấu trúc màng tế bào"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Câu 24 (trang 13)",
+      "noiDung": "Chuyển hóa Glucid trong cơ thể KHÔNG có đặc điểm nào sau đây ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Glucose máu ổn định là nhờ các yếu tố cân bằng đường huyết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dạng dự trữ glucid tại gan là glycogen"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tại dạ dày tinh bột được hấp thu dễ dàng vào máu đến các tế bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Trong tế bào, acid pyruvic tham gia chu trình Krebs tạo năng lượng"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Câu 20 (trang 14)",
+      "noiDung": "Cơ chế khởi động chính yếu của phù trong xơ gan là gì?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Cản trở tuần hoàn bạch huyết"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tăng áp lực thẩm thấu muối"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng tính thấm thành mạch"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng áp lực thủy tĩnh tĩnh mạch cửa"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Câu 39 (trang 17)",
+      "noiDung": "Nguyên nhân nào thường gặp nhất trên lâm sàng gây giảm thể tích nước ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Đổ mồ hôi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tắc ruột"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiêu chảy"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Xuất huyết"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Câu 48 (trang 19)",
+      "noiDung": "Tế bào T gây độc tế bào (CTL) tiêu diệt tế bào nhiễm VSV bằng cơ chế nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phóng hạt chứa chất oxy hoá tự do"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Thực bào tế bào nhiễm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tiết IFN-gamma"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Biểu hiện FasL gắn lên Fas trên tế bào đích"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Câu 28 (trang 20)",
+      "noiDung": "Nguyên nhân nào gây mất nước ra ngoài cơ thể do thận ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Giai đoạn thiểu niệu tăng thải trừ nước ứ đọng trong giai đoạn đa niệu."
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chức năng pha loãng trong suy thận cấp hoạt động không bình thường."
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Các tế bào ống thận giảm đáp ứng với hormon ADH."
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không bù nước đủ trong giai đoạn thiểu niệu trong suy thận cấp."
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Câu 33 (trang 21)",
+      "noiDung": "Trên bệnh nhân hen, người ta thấy có thấm nhập rất nhiều eosinophil trong đường hô hấp. Đáp ứng miễn dịch theo con đường n[...] hoạt trên bệnh nhân hen?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Th1 và Th17"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Th1"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Th2"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Th17"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "Lưu ý: Cuối dòng 1 câu hỏi bị cắt mép phải ảnh (giữa 'con đường n' và 'hoạt trên bệnh nhân hen?').",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án và bị cắt mép phải cuối dòng 1."
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Câu 17 (trang 25)",
+      "noiDung": "Yếu tố bổ thể nào có vai trò trong hiện tượng opsonin hóa?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "C3a"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "C3b"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "C9"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "C8"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Câu 29 (trang 26)",
+      "noiDung": "Khi chủng ngừa, khả năng hoạt tác của bổ thể sẽ thế nào?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tăng"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Giảm"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tùy thuốc chủng ngừa"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Không đổi"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Câu 38 (trang 29)",
+      "noiDung": "Kết quả cận lâm sàng nào sau đây cho kết luận giảm Natri huyết thật sự ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Áp suất thẩm thấu huyết tương giảm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Áp suất thẩm thấu huyết tương bình thường"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tăng Protein máu"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tăng Lipid máu"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Câu 45 (trang 30)",
+      "noiDung": "Biểu hiện lâm sàng nào nặng nhất có thể xuất hiện khi đường huyết thấp < 0,6g/L ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Rối loạn ý thức"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Hoa mắt, chóng mặt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Hạ thân nhiệt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tim đập chậm"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Câu 21 (trang 32)",
+      "noiDung": "Thành phần nào sau đây thuộc hàng rào [...] của miễn dịch bẩm sinh?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lớp da"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Defensin trong lớp thượng bì"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lớp niêm mạc"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Nhu động ruột"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "Lưu ý: Dòng câu hỏi bị chồng chữ bóng mờ trên ảnh; đối chiếu chữ và đáp án (A/C/D là hàng rào vật lý/cơ học, B là chất kháng khuẩn hoá học) cho thấy cụm bị mờ khả năng là \"hóa học\".",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án và có bóng chữ chồng ở cụm sau 'hàng rào'."
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Câu 19 (trang 34)",
+      "noiDung": "Thành phần nào sau đây thuộc hàng rào sinh học của miễn dịch bẩm sinh?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Lớp nhày trên niêm mạc"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Acid béo trong tuyến bã"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vi khuẩn cộng sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Lớp keratin trên da"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Câu 15 (trang 40)",
+      "noiDung": "Thành phần nào sau đây thuộc hàng rào cơ học của miễn dịch bẩm sinh?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Phản xạ ho, hắt hơi"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Lysozyme trong nước mắt"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vi khuẩn cộng sinh"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "pH toan trong dịch âm đạo"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Câu 11 (trang 41)",
+      "noiDung": "Kháng nguyên nào sau đây định hướng biệt hoá T CD4+ sơ khai thành Th2?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Vi nấm"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Ký sinh trùng"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Vi khuẩn ngoại bào"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Virus"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Câu 36 (trang 42)",
+      "noiDung": "Thành phần nào sau đây thuộc hàng rào vật lý của miễn dịch bẩm sinh?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào biểu mô"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Dịch vị"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Lysozyme trong nước mắt"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Acid béo kháng khuẩn"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Câu 22 (trang 44)",
+      "noiDung": "Cơ chế nào làm hoạt hóa tế bào NK (Natural Killer) để diệt tế bào nhiễm virus?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Tế bào nhiễm giảm biểu lộ phối tử cho thụ thể hoạt hóa"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Tế bào nhiễm chết theo chương trình"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Tế bào nhiễm giảm biểu lộ MHC lớp I"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tế bào nhiễm bị hoại tử"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Câu 40 (trang 46)",
+      "noiDung": "Triệu chứng nào xuất hiện sớm nhất khi bệnh nhân bị hạ đường huyết nhẹ ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Mất thăng bằng, chóng mặt"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Vã mồ hôi, run tay chân"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Nhức đầu, buồn nôn"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Tim đập nhanh, khó thở"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Câu 30 (trang 49)",
+      "noiDung": "Cơ chế chính của phù trong suy dinh dưỡng là gì ?",
+      "luaChon": [
+        {
+          "kyHieu": "A",
+          "noiDung": "Chế độ ăn thiếu lipid"
+        },
+        {
+          "kyHieu": "B",
+          "noiDung": "Chế độ ăn nhiều natri"
+        },
+        {
+          "kyHieu": "C",
+          "noiDung": "Chế độ ăn thiếu glucid"
+        },
+        {
+          "kyHieu": "D",
+          "noiDung": "Chế độ ăn thiếu protein"
+        }
+      ],
+      "dapAnDung": "",
+      "giaiThich": "",
+      "canKiemTra": true,
+      "lyDoKiemTra": "Ảnh gốc không đánh dấu đáp án — Bé Dâu sẽ tự giải khi bạn chọn đáp án."
+    }
+  ]
+}
