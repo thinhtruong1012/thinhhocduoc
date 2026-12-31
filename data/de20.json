@@ -1,0 +1,1131 @@
+{
+  "id": "de20",
+  "nhan": "Đề 18",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Đề ôn tập trắc nghiệm Miễn dịch – Sinh lý bệnh (80 câu – ThS.BS Quách Thanh Lâm)",
+  "nguonFile": "De_on_tap_80_cau_MD_SLB.pdf",
+  "soCauGoc": 80,
+  "soCauDaChuyen": 80,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Câu 1",
+      "noiDung": "Đối tượng nghiên cứu cốt lõi của môn Sinh lý bệnh học là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Cấu trúc đại thể và vi thể của các cơ quan lành" },
+        { "kyHieu": "B", "noiDung": "Quy luật hoạt động của cơ thể khi mắc bệnh lý" },
+        { "kyHieu": "C", "noiDung": "Phác đồ điều trị đặc hiệu cho từng loại vi khuẩn" },
+        { "kyHieu": "D", "noiDung": "Sự phân bố dịch tễ của các bệnh truyền nhiễm" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Sinh lý bệnh học nghiên cứu quy luật hoạt động của cơ thể, cơ quan, hệ thống khi bị bệnh, cơ chế các quá trình bệnh lý điển hình và quy luật hoạt động của bệnh nói chung.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Câu 2",
+      "noiDung": "Việc khái quát hóa từ những hiện tượng riêng lẻ thành quy luật chung thể hiện tính chất nào của môn Sinh lý bệnh?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tính tổng hợp" },
+        { "kyHieu": "B", "noiDung": "Tính tích hợp" },
+        { "kyHieu": "C", "noiDung": "Tính thực nghiệm" },
+        { "kyHieu": "D", "noiDung": "Tính ứng dụng" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Tính tổng hợp của môn Sinh lý bệnh thể hiện ở việc khái quát hóa từ các hiện tượng bệnh lý cụ thể thành những quy luật hoạt động chung của cơ thể.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Câu 3",
+      "noiDung": "Khi sử dụng kỹ thuật của hóa sinh, lý sinh và hình thái để làm rõ cơ chế bệnh, môn Sinh lý bệnh thể hiện đặc trưng nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tính khách quan" },
+        { "kyHieu": "B", "noiDung": "Tính thực nghiệm" },
+        { "kyHieu": "C", "noiDung": "Tính tích hợp" },
+        { "kyHieu": "D", "noiDung": "Tính tổng hợp" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Tính tích hợp là việc kết hợp phương pháp của nhiều môn học cơ sở (hóa sinh, lý sinh, hình thái...) để giải thích các cơ chế sinh bệnh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Câu 4",
+      "noiDung": "Trong phương pháp thực nghiệm do Claude Bernard đề xuất vào thế kỷ XIX, bước nào mang tính chất chủ quan dựa trên cơ sở khoa học?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tiến hành quan sát hiện tượng" },
+        { "kyHieu": "B", "noiDung": "Đặt ra giả thuyết nghiên cứu" },
+        { "kyHieu": "C", "noiDung": "Thực hiện thí nghiệm chứng minh" },
+        { "kyHieu": "D", "noiDung": "Tổng hợp kết quả thống kê y học" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trong phương pháp thực nghiệm của Claude Bernard, bước đặt giả thuyết mang tính chất chủ quan nhưng phải dựa trên cơ sở khoa học, sau đó được kiểm chứng bằng thí nghiệm.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Câu 5",
+      "noiDung": "Hoạt động nào sau đây KHÔNG thuộc ba bước cơ bản của phương pháp thực nghiệm y học?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Quan sát tỉ mỉ và trung thực" },
+        { "kyHieu": "B", "noiDung": "Xây dựng giả thuyết khoa học" },
+        { "kyHieu": "C", "noiDung": "Tra cứu tài liệu và y văn cũ" },
+        { "kyHieu": "D", "noiDung": "Làm thí nghiệm để chứng minh" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Ba bước cơ bản của phương pháp thực nghiệm gồm: quan sát (khách quan, tỉ mỉ, chính xác, trung thực), đặt giả thuyết và làm thí nghiệm chứng minh; tra cứu y văn không nằm trong 3 bước này.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Câu 6",
+      "noiDung": "Đặc điểm nào phản ánh đúng bản chất trạng thái cân bằng của cơ thể khi bị bệnh?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thiết lập cân bằng mới bền vững và ổn định lâu dài" },
+        { "kyHieu": "B", "noiDung": "Duy trì cân bằng cũ hoàn toàn không bị xáo trộn" },
+        { "kyHieu": "C", "noiDung": "Tạo ra cân bằng mới kém bền vững và dễ thay đổi" },
+        { "kyHieu": "D", "noiDung": "Mất hoàn toàn khả năng phục hồi về trạng thái cũ" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Bệnh có tính chất là một trạng thái cân bằng mới kém bền vững, không kéo dài mà có khuynh hướng trở về cân bằng cũ (lành bệnh) hoặc nặng dần đến tử vong.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Câu 7",
+      "noiDung": "Yếu tố có hại khi tác động lên cơ thể sẽ quyết định sự phát sinh và các đặc điểm của bệnh được gọi là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Điều kiện gây bệnh" },
+        { "kyHieu": "B", "noiDung": "Nguyên nhân gây bệnh" },
+        { "kyHieu": "C", "noiDung": "Phản ứng tính cơ thể" },
+        { "kyHieu": "D", "noiDung": "Vòng xoắn bệnh lý" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Nguyên nhân gây bệnh là yếu tố có hại khi tác động lên cơ thể sẽ quyết định sự phát sinh bệnh và các đặc điểm của bệnh (ví dụ: vi khuẩn lao gây bệnh lao).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Câu 8",
+      "noiDung": "Trong bệnh lao phổi, tình trạng suy dinh dưỡng hoặc nghiện ma túy đóng vai trò nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Nguyên nhân trực tiếp" },
+        { "kyHieu": "B", "noiDung": "Điều kiện thuận lợi" },
+        { "kyHieu": "C", "noiDung": "Hậu quả toàn thân" },
+        { "kyHieu": "D", "noiDung": "Cơ chế bệnh sinh" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Suy dinh dưỡng, nghiện ma túy, tuổi già, bệnh mạn tính và suy giảm miễn dịch là các điều kiện gây bệnh giúp phát huy tác dụng của nguyên nhân (vi khuẩn lao).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Câu 9",
+      "noiDung": "Theo phân loại yếu tố bệnh nguyên, nhóm yếu tố bên trong cơ thể bao gồm thành phần nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tác nhân vật lý và cơ học" },
+        { "kyHieu": "B", "noiDung": "Tác nhân hóa học và độc chất" },
+        { "kyHieu": "C", "noiDung": "Yếu tố di truyền của cá thể" },
+        { "kyHieu": "D", "noiDung": "Môi trường sống và xã hội" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Yếu tố bệnh nguyên gồm yếu tố bên ngoài (vật lý, hóa học, cơ học, sinh học, xã hội) và yếu tố bên trong là yếu tố di truyền.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Câu 10",
+      "noiDung": "Theo quy luật nhân quả trong bệnh nguyên học, phát biểu nào sau đây là chính xác?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Hậu quả xuất hiện đồng thời với nguyên nhân" },
+        { "kyHieu": "B", "noiDung": "Nguyên nhân luôn tác động trước khi có hậu quả" },
+        { "kyHieu": "C", "noiDung": "Một nguyên nhân chỉ gây ra duy nhất một hậu quả" },
+        { "kyHieu": "D", "noiDung": "Điều kiện gây bệnh có thể thay thế cho nguyên nhân" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Theo quy luật nhân quả trong bệnh nguyên học, bệnh (hậu quả) do nguyên nhân gây ra và nguyên nhân luôn tác động trước khi có hậu quả.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Câu 11",
+      "noiDung": "Trường hợp nhiễm Helicobacter pylori có thể dẫn đến viêm dạ dày, loét tá tràng hoặc ung thư dạ dày minh họa cho quy luật nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Nhiều nguyên nhân gây ra cùng một hậu quả" },
+        { "kyHieu": "B", "noiDung": "Một nguyên nhân gây ra nhiều hậu quả khác nhau" },
+        { "kyHieu": "C", "noiDung": "Bệnh lý luôn diễn tiến theo vòng xoắn bệnh lý" },
+        { "kyHieu": "D", "noiDung": "Tổn thương cục bộ không ảnh hưởng đến toàn thân" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Cùng một nguyên nhân (nhiễm H. pylori) có thể dẫn đến nhiều hậu quả khác nhau (viêm dạ dày, loét dạ dày, loét tá tràng, lymphoma MALT, ung thư dạ dày) tùy theo điều kiện.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Câu 12",
+      "noiDung": "Trong nhiễm H. pylori mạn tính, bệnh cảnh loét tá tràng thường liên quan đến đặc điểm nào của niêm mạc dạ dày?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Mức độ sản xuất acid cao và viêm hang vị chủ yếu" },
+        { "kyHieu": "B", "noiDung": "Mức độ sản xuất acid thấp và viêm teo thân vị" },
+        { "kyHieu": "C", "noiDung": "Chuyển sản ruột lan tỏa kèm dị sản niêm mạc" },
+        { "kyHieu": "D", "noiDung": "Teo niêm mạc toàn bộ ở người cao tuổi" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Trong sơ đồ diễn tiến nhiễm H. pylori mạn tính, mức độ sản xuất acid cao kèm viêm hang vị chủ yếu thường dẫn đến loét tá tràng.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Câu 13",
+      "noiDung": "Bệnh lý loét dạ dày tá tràng do H. pylori, thuốc kháng viêm không steroid và các tác nhân khác gây ra là ví dụ cho mối quan hệ nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Một nguyên nhân dẫn đến nhiều hậu quả" },
+        { "kyHieu": "B", "noiDung": "Nhiều nguyên nhân dẫn đến một hậu quả" },
+        { "kyHieu": "C", "noiDung": "Yếu tố bên trong quyết định bệnh lý" },
+        { "kyHieu": "D", "noiDung": "Điều kiện gây bệnh trở thành nguyên nhân" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Loét dạ dày tá tràng có thể do H. pylori, thuốc kháng viêm không steroid hoặc các nguyên nhân khác gây ra, minh họa cho quy luật nhiều nguyên nhân dẫn đến một hậu quả.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Câu 14",
+      "noiDung": "Một bệnh lý diễn biến đầy đủ sẽ trải qua bốn thời kỳ theo đúng trình tự nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Ủ bệnh, toàn phát, tiệm phát, kết thúc" },
+        { "kyHieu": "B", "noiDung": "Tiệm phát, ủ bệnh, toàn phát, kết thúc" },
+        { "kyHieu": "C", "noiDung": "Ủ bệnh, tiệm phát, toàn phát, kết thúc" },
+        { "kyHieu": "D", "noiDung": "Khởi phát, ủ bệnh, toàn phát, hồi phục" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Một bệnh diễn biến đầy đủ trải qua 4 thời kỳ theo đúng trình tự: ủ bệnh, tiệm phát, toàn phát và kết thúc.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Câu 15",
+      "noiDung": "Diễn biến của một quá trình bệnh lý phụ thuộc vào ba yếu tố nào của tác nhân gây bệnh?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Cấu trúc, độc lực và khả năng lây lan" },
+        { "kyHieu": "B", "noiDung": "Cường độ, thời gian và vị trí tác dụng" },
+        { "kyHieu": "C", "noiDung": "Nguồn gốc, tốc độ và đường xâm nhập" },
+        { "kyHieu": "D", "noiDung": "Bản chất, liều lượng và tính kháng thuốc" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Vai trò của bệnh nguyên trong quá trình bệnh sinh thể hiện qua việc diễn biến bệnh tùy thuộc vào cường độ, thời gian tác dụng và vị trí tác dụng của nguyên nhân gây bệnh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Câu 16",
+      "noiDung": "Khả năng đáp ứng của cơ thể đối với mọi kích thích bình thường cũng như bệnh lý được định nghĩa là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Yếu tố thể tạng" },
+        { "kyHieu": "B", "noiDung": "Sức đề kháng" },
+        { "kyHieu": "C", "noiDung": "Phản ứng tính" },
+        { "kyHieu": "D", "noiDung": "Tính thích nghi" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Phản ứng tính là khả năng đáp ứng của cơ thể đối với mọi kích thích bình thường hay bệnh lý.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Câu 17",
+      "noiDung": "Sự tổng hợp các đặc điểm hình thái và chức năng mang tính di truyền của cơ thể được gọi là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Phản ứng tính" },
+        { "kyHieu": "B", "noiDung": "Yếu tố thể tạng" },
+        { "kyHieu": "C", "noiDung": "Yếu tố ngoại môi" },
+        { "kyHieu": "D", "noiDung": "Trạng thái cân bằng" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Yếu tố thể tạng là sự tổng hợp các đặc điểm hình thái và chức năng của cơ thể, mang tính chất di truyền và quyết định phản ứng tính.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Câu 18",
+      "noiDung": "Về mối liên quan giữa cục bộ và toàn thân trong bệnh sinh, nhận định nào sau đây là đúng?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tổn thương tại chỗ hoàn toàn độc lập với cơ thể" },
+        { "kyHieu": "B", "noiDung": "Bệnh là phản ứng toàn thân biểu hiện chủ yếu tại chỗ" },
+        { "kyHieu": "C", "noiDung": "Sức đề kháng tại chỗ không chịu ảnh hưởng hệ miễn dịch" },
+        { "kyHieu": "D", "noiDung": "Chỉ các bệnh nhiễm trùng mới gây ảnh hưởng toàn thân" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trong quá trình bệnh sinh, bệnh là phản ứng toàn thân mà biểu hiện tại chỗ là chủ yếu; toàn thân và cục bộ luôn có mối liên quan tác động qua lại.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Câu 19",
+      "noiDung": "Hiện tượng khâu sau tác động ngược trở lại khâu trước làm tình trạng bệnh ngày càng nặng thêm được gọi là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Quy luật nhân quả" },
+        { "kyHieu": "B", "noiDung": "Vòng xoắn bệnh lý" },
+        { "kyHieu": "C", "noiDung": "Quá trình thích nghi" },
+        { "kyHieu": "D", "noiDung": "Cơ chế bù trừ sinh lý" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Vòng xoắn bệnh lý là hiện tượng khâu sau tác dụng ngược trở lại khâu trước làm cho tình trạng bệnh ngày càng nặng thêm.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Câu 20",
+      "noiDung": "Trong sơ đồ cơ chế sinh bệnh của sốc chấn thương, yếu tố nào đóng vai trò trung tâm duy trì vòng xoắn bệnh lý giữa rối loạn thần kinh trung ương và rối loạn huyết động?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tình trạng thiếu oxy tổ chức" },
+        { "kyHieu": "B", "noiDung": "Phản ứng viêm cấp tại ổ dập nát" },
+        { "kyHieu": "C", "noiDung": "Sự hoạt hóa hệ thống đông máu" },
+        { "kyHieu": "D", "noiDung": "Tăng tiết các hormone tuyến giáp" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Trong cơ chế sinh bệnh của sốc chấn thương, thiếu oxy tổ chức nằm ở trung tâm vòng xoắn bệnh lý, vừa do rối loạn vận mạch/huyết động gây ra vừa làm nặng thêm rối loạn thần kinh trung ương.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Câu 21",
+      "noiDung": "Trong quá trình tiến hóa của sinh vật, hệ thống miễn dịch thích nghi bắt đầu xuất hiện từ nhóm động vật nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Sinh vật đơn bào" },
+        { "kyHieu": "B", "noiDung": "Động vật thân mềm" },
+        { "kyHieu": "C", "noiDung": "Động vật có xương sống" },
+        { "kyHieu": "D", "noiDung": "Động vật không xương sống" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Về mặt tiến hóa, miễn dịch bẩm sinh xuất hiện rất sớm từ sinh vật đơn bào, còn miễn dịch thích nghi chỉ bắt đầu xuất hiện từ động vật có xương sống.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Câu 22",
+      "noiDung": "Điểm khác biệt quan trọng nhất giúp phân biệt miễn dịch thích nghi với miễn dịch bẩm sinh là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thời gian khởi phát đáp ứng nhanh chóng" },
+        { "kyHieu": "B", "noiDung": "Khả năng hình thành trí nhớ miễn dịch" },
+        { "kyHieu": "C", "noiDung": "Sự tham gia của các yếu tố dịch thể" },
+        { "kyHieu": "D", "noiDung": "Khả năng bảo vệ chống lại vi sinh vật" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Điểm khác biệt cơ bản và quan trọng nhất giữa hai hệ thống là miễn dịch thích nghi có trí nhớ miễn dịch (đáp ứng thì hai nhanh hơn, mạnh hơn, hiệu quả hơn), còn miễn dịch bẩm sinh thì không.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Câu 23",
+      "noiDung": "Thành phần nào sau đây thuộc về hệ thống miễn dịch thích nghi?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Hệ thống bổ thể và lysozyme" },
+        { "kyHieu": "B", "noiDung": "Kháng thể và tế bào lymphô" },
+        { "kyHieu": "C", "noiDung": "Protein C phản ứng và interferon" },
+        { "kyHieu": "D", "noiDung": "Bạch cầu hạt và tế bào giết tự nhiên" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Thành phần của miễn dịch thích nghi chỉ gồm kháng thể (dịch thể) và lymphô bào (tế bào); các thành phần còn lại như bổ thể, lysozyme, CRP, IFN, bạch cầu hạt, tế bào NK đều thuộc miễn dịch bẩm sinh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Câu 24",
+      "noiDung": "Protein C phản ứng (CRP) tham gia bảo vệ cơ thể thông qua cơ chế chủ yếu nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Hoạt hóa bổ thể theo con đường cổ điển" },
+        { "kyHieu": "B", "noiDung": "Ức chế trực tiếp sự nhân lên của virus" },
+        { "kyHieu": "C", "noiDung": "Trung hòa độc tố do vi khuẩn tiết ra" },
+        { "kyHieu": "D", "noiDung": "Hoạt hóa bổ thể theo con đường tắt" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Protein C phản ứng (CRP) gắn lên vi khuẩn giúp opsonin hóa và hoạt hóa hệ thống bổ thể theo con đường cổ điển, làm vi khuẩn dễ bị ly giải hoặc thực bào hơn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Câu 25",
+      "noiDung": "Vị trí kết hợp của phân tử Protein C phản ứng (CRP) phụ thuộc vào ion nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Ion Natri (Na⁺)" },
+        { "kyHieu": "B", "noiDung": "Ion Kali (K⁺)" },
+        { "kyHieu": "C", "noiDung": "Ion Calci (Ca²⁺)" },
+        { "kyHieu": "D", "noiDung": "Ion Sắt (Fe²⁺)" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Theo cấu trúc phân tử CRP, các vị trí kết hợp của protomer đều phụ thuộc vào ion Calci (Ca²⁺).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Câu 26",
+      "noiDung": "Enzyme nào do Interferon type I cảm ứng có tác dụng hoạt hóa RNAase L nhằm thoái biến RNA của virus?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Mx GTPases" },
+        { "kyHieu": "B", "noiDung": "Protein kinase R" },
+        { "kyHieu": "C", "noiDung": "2',5'-oligo A synthetase" },
+        { "kyHieu": "D", "noiDung": "Phospholipase A2" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Interferon type I cảm ứng tổng hợp enzyme 2',5'-oligo A synthetase; khi được hoạt hóa bởi dsRNA, enzyme này tạo oligo A hoạt hóa RNAase L làm thoái biến RNA của virus.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Câu 27",
+      "noiDung": "Tác dụng nổi bật của Interferon gamma (IFN-γ) đối với tế bào trình diện kháng nguyên ở trạng thái nghỉ là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Giảm biểu lộ các thụ thể nhận diện mẫu" },
+        { "kyHieu": "B", "noiDung": "Tăng biểu lộ kháng nguyên phù hợp mô" },
+        { "kyHieu": "C", "noiDung": "Ức chế sự biệt hóa thành đại thực bào" },
+        { "kyHieu": "D", "noiDung": "Kích thích quá trình chết theo chương trình" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Interferon gamma (IFN-γ) giúp hoạt hóa đơn nhân thực bào, tế bào NK và làm tăng biểu lộ kháng nguyên phù hợp mô (MHC) trên tế bào trình diện kháng nguyên.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Câu 28",
+      "noiDung": "Phức hợp C4b2a trong hệ thống bổ thể đóng vai trò là enzyme nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "C3 convertase của đường tắt" },
+        { "kyHieu": "B", "noiDung": "C3 convertase của đường kinh điển" },
+        { "kyHieu": "C", "noiDung": "C5 convertase của đường kinh điển" },
+        { "kyHieu": "D", "noiDung": "C5 convertase của đường lectin" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trong con đường kinh điển (và đường lectin), phức hợp C4b2a là enzyme C3 convertase; khi gắn thêm C3b tạo thành C4b2a3b sẽ là C5 convertase.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Câu 29",
+      "noiDung": "Phức hợp tấn công màng gây ly giải tế bào vi khuẩn trong hệ thống bổ thể có cấu tạo gồm các thành phần nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "C1q, C1r và C1s" },
+        { "kyHieu": "B", "noiDung": "C4b, C2a và C3b" },
+        { "kyHieu": "C", "noiDung": "C3b, Bb và yếu tố P" },
+        { "kyHieu": "D", "noiDung": "C5b, C6, C7, C8 và C9" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Phức hợp tấn công màng (MAC) được hình thành từ các thành phần C5b, C6, C7, C8 và C9, tạo lỗ thủng làm ly giải màng tế bào vi khuẩn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Câu 30",
+      "noiDung": "Chức năng chính của bạch cầu ái toan trong hệ thống miễn dịch bẩm sinh là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thực bào mạnh vi khuẩn ngoại bào ở giai đoạn sớm" },
+        { "kyHieu": "B", "noiDung": "Diệt ký sinh trùng đã được bao phủ bởi kháng thể" },
+        { "kyHieu": "C", "noiDung": "Trình diện kháng nguyên cho tế bào lymphô T giúp đỡ" },
+        { "kyHieu": "D", "noiDung": "Sản xuất kháng thể trung hòa độc tố của vi sinh vật" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Bạch cầu ái toan có vai trò chính là tiêu diệt các ký sinh trùng đã được bao phủ bởi kháng thể và điều hòa phản ứng viêm dị ứng.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Câu 31",
+      "noiDung": "Đại thực bào cư trú tại hệ thần kinh trung ương có tên gọi chuyên biệt là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào Kupffer" },
+        { "kyHieu": "B", "noiDung": "Tế bào Microglia" },
+        { "kyHieu": "C", "noiDung": "Hủy cốt bào" },
+        { "kyHieu": "D", "noiDung": "Tế bào Langerhans" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Đại thực bào cư trú tại các cơ quan có tên gọi riêng: Microglia ở hệ thần kinh trung ương, tế bào Kupffer ở gan, đại thực bào phế nang ở phổi và hủy cốt bào ở xương.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Câu 32",
+      "noiDung": "Thuộc tính nào của miễn dịch thích nghi giúp cơ thể tránh phát sinh các bệnh lý tự miễn?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tính đa dạng của các thụ thể kháng nguyên" },
+        { "kyHieu": "B", "noiDung": "Tính phân biệt cấu trúc bản thân và ngoại lai" },
+        { "kyHieu": "C", "noiDung": "Khả năng ghi nhớ kháng nguyên đã tiếp xúc" },
+        { "kyHieu": "D", "noiDung": "Tính đặc hiệu cao đối với từng loại vi khuẩn" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Ba thuộc tính cơ bản của miễn dịch thích nghi là tính phân biệt cấu trúc bản thân và ngoại lai, tính đặc hiệu và trí nhớ miễn dịch; trong đó tính phân biệt bản thân giúp tránh gây bệnh tự miễn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Câu 33",
+      "noiDung": "Trong cơ chế dung nạp trung ương tại tủy xương, hiện tượng thay đổi thụ thể kháng nguyên chỉ xảy ra ở loại tế bào nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Lymphô T độc tế bào" },
+        { "kyHieu": "B", "noiDung": "Lymphô T điều hòa" },
+        { "kyHieu": "C", "noiDung": "Lymphô B chưa trưởng thành" },
+        { "kyHieu": "D", "noiDung": "Tế bào giết tự nhiên" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Trong cơ chế dung nạp trung ương, tế bào lymphô chưa trưởng thành nhận biết tự kháng nguyên có thể chết theo chương trình hoặc thay đổi thụ thể (cơ chế thay đổi thụ thể chỉ có ở lymphô B).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Câu 34",
+      "noiDung": "Yếu tố nào quyết định sự tăng sinh và biệt hóa của một dòng tế bào lymphô trưởng thành thành tương bào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Sự tiếp xúc với kháng nguyên tương ứng" },
+        { "kyHieu": "B", "noiDung": "Sự di chuyển qua tuyến ức ở thời kỳ bào thai" },
+        { "kyHieu": "C", "noiDung": "Nồng độ bổ thể tăng cao trong huyết tương" },
+        { "kyHieu": "D", "noiDung": "Sự giảm biểu lộ phân tử HLA lớp I trên màng" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Yếu tố quyết định dòng lymphô trưởng thành tăng sinh và biệt hóa thành tương bào sinh kháng thể là sự tiếp xúc với kháng nguyên tương ứng.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Câu 35",
+      "noiDung": "So với đáp ứng thì đầu, đáp ứng miễn dịch dịch thể thì hai có đặc điểm nổi bật nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Chủ yếu sản xuất kháng thể lớp IgM với hiệu giá thấp" },
+        { "kyHieu": "B", "noiDung": "Xuất hiện nhanh hơn, kéo dài hơn và ưu thế lớp IgG" },
+        { "kyHieu": "C", "noiDung": "Thời gian tiềm tàng kéo dài hơn và cường độ yếu hơn" },
+        { "kyHieu": "D", "noiDung": "Chỉ có sự tham gia của các tương bào đời sống ngắn" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Nhờ trí nhớ miễn dịch, đáp ứng thì hai xuất hiện nhanh hơn, kéo dài hơn, cường độ cao hơn và chủ yếu sản xuất kháng thể lớp IgG (khác với đáp ứng thì đầu ưu thế IgM).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Câu 36",
+      "noiDung": "Các tương bào có đời sống dài giúp duy trì nồng độ kháng thể bảo vệ lâu dài thường cư trú chủ yếu ở đâu?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tuyến ức" },
+        { "kyHieu": "B", "noiDung": "Tủy xương" },
+        { "kyHieu": "C", "noiDung": "Mạch bạch huyết" },
+        { "kyHieu": "D", "noiDung": "Biểu mô phế nang" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Các tương bào đời sống ngắn nằm ở cơ quan lymphô ngoại vi, còn tương bào có đời sống dài cư trú tại tủy xương để duy trì sản xuất kháng thể lâu dài.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Câu 37",
+      "noiDung": "Loại đáp ứng miễn dịch thích nghi nào giữ vai trò chủ đạo trong việc loại trừ vi sinh vật ngoại bào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Đáp ứng miễn dịch dịch thể" },
+        { "kyHieu": "B", "noiDung": "Đáp ứng qua trung gian tế bào" },
+        { "kyHieu": "C", "noiDung": "Đáp ứng do tế bào T độc thực hiện" },
+        { "kyHieu": "D", "noiDung": "Đáp ứng hoạt hóa tế bào giết tự nhiên" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Đáp ứng miễn dịch dịch thể do lymphô B tiết kháng thể đảm nhiệm vai trò chủ đạo trong việc loại trừ các vi sinh vật ngoại bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Câu 38",
+      "noiDung": "Đối với vi sinh vật bị thực bào nhưng vẫn sống sót bên trong đại thực bào, loại tế bào nào sẽ kích hoạt đại thực bào tiêu diệt chúng?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Lymphô B trí nhớ" },
+        { "kyHieu": "B", "noiDung": "Lymphô T giúp đỡ" },
+        { "kyHieu": "C", "noiDung": "Tương bào trưởng thành" },
+        { "kyHieu": "D", "noiDung": "Bạch cầu ái kiềm" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trong đáp ứng miễn dịch qua trung gian tế bào, lymphô T giúp đỡ (TH) lôi kéo và kích hoạt đại thực bào tiêu diệt các vi sinh vật bị thực bào nhưng vẫn sống bên trong đại thực bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Câu 39",
+      "noiDung": "Vai trò của tế bào lymphô T độc (Tc) trong đáp ứng miễn dịch qua trung gian tế bào là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tiết kháng thể trung hòa virus trong huyết tương" },
+        { "kyHieu": "B", "noiDung": "Giết trực tiếp tế bào nhiễm vi sinh vật nội bào" },
+        { "kyHieu": "C", "noiDung": "Hoạt hóa hệ thống bổ thể theo con đường lectin" },
+        { "kyHieu": "D", "noiDung": "Thực bào trực tiếp vi khuẩn có vỏ polysaccharide" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tế bào lymphô T độc (Tc) có chức năng giết trực tiếp các tế bào nhiễm vi sinh vật nội bào (như virus) nhằm loại trừ ổ chứa vi sinh vật.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Câu 40",
+      "noiDung": "Tình huống nào sau đây thuộc nhóm hậu quả có hại của đáp ứng miễn dịch?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Hình thành trí nhớ sau chủng ngừa" },
+        { "kyHieu": "B", "noiDung": "Loại trừ mầm bệnh khi tái nhiễm" },
+        { "kyHieu": "C", "noiDung": "Phản ứng thải ghép và sốc phản vệ" },
+        { "kyHieu": "D", "noiDung": "Duy trì dung nạp với tự kháng nguyên" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Hậu quả có hại của đáp ứng miễn dịch bao gồm bệnh tự miễn, phản ứng thải ghép và tình trạng quá mẫn (như sốc phản vệ).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Câu 41",
+      "noiDung": "Phương pháp nào giúp nhận diện chính xác nhất các quần thể và giai đoạn biệt hóa của tế bào lymphô?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Quan sát hình thái dưới kính hiển vi quang học" },
+        { "kyHieu": "B", "noiDung": "Phát hiện dấu ấn bề mặt bằng kháng thể đơn dòng" },
+        { "kyHieu": "C", "noiDung": "Đánh giá kích thước nhân bằng kính hiển vi điện tử" },
+        { "kyHieu": "D", "noiDung": "Đo tốc độ lắng của tế bào trong dung dịch đẳng trương" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Phương pháp nhận diện tế bào miễn dịch chính xác nhất là dựa vào dấu ấn bề mặt (CD) bằng kháng thể đơn dòng (kết hợp máy tách tế bào tự động), giúp phân biệt rõ các quần thể và giai đoạn biệt hóa.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Câu 42",
+      "noiDung": "Chất gây phân bào nào sau đây kích thích đặc hiệu sự phân chia của tế bào lymphô B?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Concanavalin A (Con A)" },
+        { "kyHieu": "B", "noiDung": "Phytohemagglutinin (PHA)" },
+        { "kyHieu": "C", "noiDung": "Lipopolysaccharide (LPS)" },
+        { "kyHieu": "D", "noiDung": "Interleukin-2 (IL-2)" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Chất gây phân bào kích thích tế bào T là Con A và PHA, còn chất kích thích đặc hiệu sự phân bào của tế bào B là Lipopolysaccharide (LPS).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Câu 43",
+      "noiDung": "Ở người trưởng thành, giai đoạn biệt hóa độc lập với kháng nguyên của tế bào lymphô B diễn ra tại cơ quan nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tuyến ức" },
+        { "kyHieu": "B", "noiDung": "Tủy xương" },
+        { "kyHieu": "C", "noiDung": "Hạch bạch huyết" },
+        { "kyHieu": "D", "noiDung": "Túi Fabricius" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Giai đoạn biệt hóa độc lập với kháng nguyên diễn ra tại cơ quan lymphô trung ương: ở người, lymphô B biệt hóa tại tủy xương (túi Fabricius chỉ có ở loài chim/gà) và lymphô T tại tuyến ức.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Câu 44",
+      "noiDung": "Sự xuất hiện đồng thời của hai phân tử nào trên màng đánh dấu tế bào lymphô B đã đạt giai đoạn trưởng thành?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "sIgM và sIgD" },
+        { "kyHieu": "B", "noiDung": "sIgM và sIgG" },
+        { "kyHieu": "C", "noiDung": "sIgA và sIgE" },
+        { "kyHieu": "D", "noiDung": "sIgG và sIgA" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Tế bào B mới chỉ có sIgM trên bề mặt là tế bào chưa trưởng thành; khi biểu lộ đồng thời cả sIgM và sIgD có cùng tính đặc hiệu kháng nguyên thì trở thành tế bào B trưởng thành.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Câu 45",
+      "noiDung": "Trong phức hợp thụ thể kháng nguyên của tế bào B (BCR), cặp phân tử nào đảm nhiệm chức năng truyền tín hiệu vào nội bào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Chuỗi nặng µ và chuỗi nhẹ κ" },
+        { "kyHieu": "B", "noiDung": "Phân tử Igα và phân tử Igβ" },
+        { "kyHieu": "C", "noiDung": "Phân tử CD16 và phân tử CD21" },
+        { "kyHieu": "D", "noiDung": "Phân tử sIgM và phân tử sIgD" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trong phức hợp BCR, sIgM và sIgD nhận diện kháng nguyên, còn hai phân tử Igα và Igβ nối với nhau bằng cầu nối disulfur (S-S) đảm nhiệm vai trò truyền tín hiệu.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 46,
+      "nhanGoc": "Câu 46",
+      "noiDung": "Loại tế bào nào thuộc dòng lymphô B KHÔNG còn biểu hiện globulin miễn dịch bề mặt (sIg âm tính)?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào B chưa chín" },
+        { "kyHieu": "B", "noiDung": "Tế bào B trưởng thành" },
+        { "kyHieu": "C", "noiDung": "Tương bào sản xuất kháng thể" },
+        { "kyHieu": "D", "noiDung": "Tế bào B trí nhớ ngoại vi" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Tế bào tiền B (Pre-B) và tương bào (tế bào đã biệt hóa chuyên tiết kháng thể) không còn biểu hiện globulin miễn dịch bề mặt (sIg âm tính).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 47,
+      "nhanGoc": "Câu 47",
+      "noiDung": "Thụ thể bề mặt nào của tế bào B là nơi gắn kết của virus Epstein-Barr (EBV)?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "CD16" },
+        { "kyHieu": "B", "noiDung": "CD19" },
+        { "kyHieu": "C", "noiDung": "CD21" },
+        { "kyHieu": "D", "noiDung": "CD40" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Thụ thể với virus Epstein-Barr (EBV-R) trên bề mặt tế bào B chính là phân tử CD21 (đồng thời là thụ thể bổ thể CR2).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 48,
+      "nhanGoc": "Câu 48",
+      "noiDung": "Trong quá trình giáo dục tế bào T tại tuyến ức, tỷ lệ tế bào không đạt yêu cầu bị loại trừ vào khoảng bao nhiêu?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Khoảng 25%" },
+        { "kyHieu": "B", "noiDung": "Khoảng 50%" },
+        { "kyHieu": "C", "noiDung": "Khoảng 75%" },
+        { "kyHieu": "D", "noiDung": "Khoảng 95%" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Quá trình giáo dục và chọn lọc tế bào T tại tuyến ức diễn ra rất khắc nghiệt, thường có khoảng 95% số tế bào không đạt yêu cầu bị loại trừ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 49,
+      "nhanGoc": "Câu 49",
+      "noiDung": "Quá trình chọn lọc dương tính giúp tế bào T học nhận diện phân tử HLA của bản thân diễn ra tại vị trí nào của tuyến ức?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Vùng vỏ tuyến ức" },
+        { "kyHieu": "B", "noiDung": "Vùng tủy tuyến ức" },
+        { "kyHieu": "C", "noiDung": "Tiểu thể Hassall" },
+        { "kyHieu": "D", "noiDung": "Vỏ bao collagen" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Chọn lọc dương tính (học nhận diện phân tử HLA của bản thân) diễn ra tại vùng vỏ tuyến ức thông qua các tế bào biểu mô vỏ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 50,
+      "nhanGoc": "Câu 50",
+      "noiDung": "Hậu quả nào sẽ xảy ra nếu quá trình chọn lọc âm tính tại vùng tủy tuyến ức bị lệch lạc?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Giảm khả năng đông máu ngoại sinh" },
+        { "kyHieu": "B", "noiDung": "Phát sinh các bệnh lý tự miễn dịch" },
+        { "kyHieu": "C", "noiDung": "Mất hoàn toàn tế bào giết tự nhiên" },
+        { "kyHieu": "D", "noiDung": "Rối loạn tổng hợp chuỗi nặng IgM" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Chọn lọc âm tính tại vùng tủy tuyến ức giúp loại bỏ các tế bào T phản ứng với tự kháng nguyên để tạo dung nạp trung ương; nếu lệch lạc sẽ dẫn đến bệnh tự miễn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 51,
+      "nhanGoc": "Câu 51",
+      "noiDung": "Trong phức hợp thụ thể kháng nguyên của tế bào T (TCR), phức hợp phân tử nào có vai trò truyền tín hiệu?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Chuỗi α và β" },
+        { "kyHieu": "B", "noiDung": "Chuỗi γ và δ" },
+        { "kyHieu": "C", "noiDung": "Phức hợp CD3" },
+        { "kyHieu": "D", "noiDung": "Phân tử CD28" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Trong phức hợp TCR, phần Ti (gồm hai chuỗi αβ hoặc γδ) nhận diện kháng nguyên, còn phức hợp CD3 (gồm 5 chuỗi polypeptid) đóng vai trò truyền tín hiệu.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 52,
+      "nhanGoc": "Câu 52",
+      "noiDung": "Tế bào lymphô T mang dấu ấn CD4⁺ nhận diện peptide kháng nguyên được trình diện trên phân tử nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Phân tử HLA lớp I" },
+        { "kyHieu": "B", "noiDung": "Phân tử HLA lớp II" },
+        { "kyHieu": "C", "noiDung": "Phân tử IgM bề mặt" },
+        { "kyHieu": "D", "noiDung": "Thụ thể bổ thể CR1" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Theo quy tắc giới hạn MHC, tế bào CD4⁺ T (TH) nhận diện kháng nguyên trình diện trên HLA lớp II (4 × 2 = 8), còn CD8⁺ T (Tc) nhận diện trên HLA lớp I (8 × 1 = 8).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 53,
+      "nhanGoc": "Câu 53",
+      "noiDung": "Dưới quần thể tế bào TH1 tiết ra cặp cytokine chủ đạo nào để thúc đẩy đáp ứng viêm và miễn dịch tế bào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "IL-2 và IFN-γ" },
+        { "kyHieu": "B", "noiDung": "IL-4 và IL-5" },
+        { "kyHieu": "C", "noiDung": "IL-6 và IL-10" },
+        { "kyHieu": "D", "noiDung": "IL-13 và VEGF" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Tế bào TH1 tiết IL-2 và IFN-γ giữ vai trò trong phản ứng viêm và miễn dịch tế bào; còn TH2 tiết IL-4, IL-5, IL-6, IL-10 kích hoạt tế bào B sản xuất kháng thể.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 54,
+      "nhanGoc": "Câu 54",
+      "noiDung": "Tế bào trình diện kháng nguyên cư trú tại lớp thượng bì của da có tên gọi là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào Kupffer" },
+        { "kyHieu": "B", "noiDung": "Tế bào Langerhans" },
+        { "kyHieu": "C", "noiDung": "Tế bào xòe ngón tay" },
+        { "kyHieu": "D", "noiDung": "Tế bào nurse" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tế bào trình diện kháng nguyên cư trú ở lớp thượng bì da có tên gọi là tế bào Langerhans.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 55,
+      "nhanGoc": "Câu 55",
+      "noiDung": "Tuyến ức có nguồn gốc phôi thai phát triển từ cấu trúc nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Túi hầu thứ nhất và thứ hai" },
+        { "kyHieu": "B", "noiDung": "Túi hầu thứ ba và thứ tư" },
+        { "kyHieu": "C", "noiDung": "Trung bì cận trục vùng cổ" },
+        { "kyHieu": "D", "noiDung": "Ngoại bì thần kinh vùng ngực" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tuyến ức phát triển từ túi hầu thứ 3 và thứ 4 trong thời kỳ phôi thai, phát triển cùng với tuyến cận giáp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 56,
+      "nhanGoc": "Câu 56",
+      "noiDung": "Hội chứng bẩm sinh nào liên quan đến sự khiếm khuyết phát triển đồng thời của tuyến ức và tuyến cận giáp?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Hội chứng DiGeorge" },
+        { "kyHieu": "B", "noiDung": "Hội chứng Sjögren" },
+        { "kyHieu": "C", "noiDung": "Hội chứng Cushing" },
+        { "kyHieu": "D", "noiDung": "Hội chứng Marfan" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Hội chứng DiGeorge là bất thường bẩm sinh do khiếm khuyết phát triển túi hầu 3 và 4, gây bất sản hoặc thiểu sản đồng thời tuyến ức và tuyến cận giáp.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 57,
+      "nhanGoc": "Câu 57",
+      "noiDung": "Trong cấu trúc mô học của hạch bạch huyết, vùng cận vỏ (paracortex) tập trung chủ yếu loại tế bào nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào lymphô B và nang thứ cấp" },
+        { "kyHieu": "B", "noiDung": "Tế bào lymphô T và tế bào xòe ngón tay" },
+        { "kyHieu": "C", "noiDung": "Tương bào sản xuất kháng thể dịch thể" },
+        { "kyHieu": "D", "noiDung": "Hồng cầu già và tiểu cầu dự trữ" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Trong hạch bạch huyết, vùng vỏ tập trung tế bào B, vùng cận vỏ tập trung tế bào T và tế bào trình diện kháng nguyên (tế bào xòe ngón tay), còn vùng tủy chứa tương bào sản xuất kháng thể.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 58,
+      "nhanGoc": "Câu 58",
+      "noiDung": "Cấu trúc nào của lách có chức năng tiếp nhận và đáp ứng miễn dịch với các kháng nguyên đi theo dòng tuần hoàn?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tủy trắng" },
+        { "kyHieu": "B", "noiDung": "Tủy đỏ" },
+        { "kyHieu": "C", "noiDung": "Xoang tĩnh mạch" },
+        { "kyHieu": "D", "noiDung": "Dây lách" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Lách gồm tủy trắng (tổ chức lymphô bao quanh mạch có tế bào T và trung tâm mầm chứa tế bào B đáp ứng với kháng nguyên từ dòng tuần hoàn) và tủy đỏ (chứa hồng cầu).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 59,
+      "nhanGoc": "Câu 59",
+      "noiDung": "Tổ chức lymphô dưới niêm mạc (MALT) tại ruột và khí quản có vai trò đặc trưng trong việc sản xuất lớp kháng thể nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Kháng thể lớp IgA" },
+        { "kyHieu": "B", "noiDung": "Kháng thể lớp IgD" },
+        { "kyHieu": "C", "noiDung": "Kháng thể lớp IgE" },
+        { "kyHieu": "D", "noiDung": "Kháng thể lớp IgG" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Tổ chức lymphô dưới niêm mạc (MALT, gồm GALT ở ruột và BALT ở khí quản) có chức năng đặc trưng là sản xuất kháng thể lớp IgA bảo vệ bề mặt niêm mạc.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 60,
+      "nhanGoc": "Câu 60",
+      "noiDung": "Tế bào lymphô từ dòng tuần hoàn máu trở vào hạch bạch huyết thông qua cấu trúc mạch máu chuyên biệt nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Ống ngực và bạch mạch đi" },
+        { "kyHieu": "B", "noiDung": "Tiểu tĩnh mạch nội mạc cao" },
+        { "kyHieu": "C", "noiDung": "Tiểu động mạch trung tâm" },
+        { "kyHieu": "D", "noiDung": "Xoang tĩnh mạch dưới vỏ" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tế bào lymphô từ dòng tuần hoàn thoát mạch trở vào hạch bạch huyết nhờ các tiểu tĩnh mạch nội mạc cao (HEVs – high endothelial venules).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 61,
+      "nhanGoc": "Câu 61",
+      "noiDung": "Các cấu trúc phân tử đặc trưng của vi sinh vật không có ở tế bào chủ được hệ miễn dịch bẩm sinh nhận diện gọi là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "PAMPs" },
+        { "kyHieu": "B", "noiDung": "DAMPs" },
+        { "kyHieu": "C", "noiDung": "PRRs" },
+        { "kyHieu": "D", "noiDung": "MHCs" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "PAMPs (pathogen-associated molecular patterns) là các kiểu mẫu phân tử liên quan đến tác nhân gây bệnh, được chia sẻ bởi nhiều vi sinh vật và không có ở tế bào chủ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 62,
+      "nhanGoc": "Câu 62",
+      "noiDung": "Vì sao quá trình chết tế bào theo chương trình (apoptosis) thường KHÔNG gây hoạt hóa phản ứng viêm mạnh mẽ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào chết không phóng thích các phân tử DAMPs" },
+        { "kyHieu": "B", "noiDung": "Tế bào chết ức chế hoạt động của đại thực bào" },
+        { "kyHieu": "C", "noiDung": "Quá trình này chỉ xảy ra bên trong tuyến ức" },
+        { "kyHieu": "D", "noiDung": "Các phân tử PAMPs bị phá hủy hoàn toàn trước đó" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Khác với hoại tử (gây vỡ tế bào và phóng thích DAMPs kích hoạt viêm), tế bào chết theo chương trình (apoptosis) không bị vỡ nên không phóng thích DAMPs ra ngoài và được đại thực bào dọn dẹp êm ả.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 63,
+      "nhanGoc": "Câu 63",
+      "noiDung": "Tín hiệu truyền từ Toll-like receptors (TLRs) hoạt hóa yếu tố chuyển mã NF-κB sẽ dẫn đến kết quả chủ yếu nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Ức chế hoàn toàn phản ứng sốt của cơ thể" },
+        { "kyHieu": "B", "noiDung": "Tăng biểu lộ cytokine gây viêm cấp tính" },
+        { "kyHieu": "C", "noiDung": "Chuyển đổi lớp kháng thể từ IgM sang IgE" },
+        { "kyHieu": "D", "noiDung": "Giảm biểu lộ phân tử đồng kích thích bề mặt" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tín hiệu từ TLRs hoạt hóa yếu tố chuyển mã NF-κB làm tăng biểu lộ các cytokine, phân tử bám dính và phân tử đồng kích thích, dẫn đến phản ứng viêm cấp và kích thích miễn dịch thích nghi.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 64,
+      "nhanGoc": "Câu 64",
+      "noiDung": "Loại thụ thể nào nằm trong bào tương chuyên nhận diện RNA của virus để cảm ứng sản xuất Interferon loại I?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "C-type lectin receptors" },
+        { "kyHieu": "B", "noiDung": "RIG-like receptors" },
+        { "kyHieu": "C", "noiDung": "Cytosolic DNA sensors" },
+        { "kyHieu": "D", "noiDung": "NOD-like receptors" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "RIG-like receptors (RLRs) nằm trong bào tương chuyên nhận diện RNA của virus để kích thích sản xuất Interferon loại I.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 65,
+      "nhanGoc": "Câu 65",
+      "noiDung": "Cơ chế diệt khuẩn của enzyme Lysozyme trong nước mắt và nước bọt là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tạo lỗ thủng trên màng lipid của virus" },
+        { "kyHieu": "B", "noiDung": "Cắt cầu nối đường trong vách tế bào vi khuẩn" },
+        { "kyHieu": "C", "noiDung": "Ức chế quá trình sao chép DNA của vi khuẩn" },
+        { "kyHieu": "D", "noiDung": "Gắn kết và trung hòa ngoại độc tố vi khuẩn" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Lysozyme trong nước mắt, nước bọt và dịch mũi có tác dụng cắt cầu nối giữa N-acetyl glucosamin và N-acetyl muramin trong vách tế bào vi khuẩn, gây ly giải một số vi khuẩn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 66,
+      "nhanGoc": "Câu 66",
+      "noiDung": "Thành phần nào sau đây thuộc hàng rào vật lý và cơ học bảo vệ cơ thể chống nhiễm khuẩn?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Độ toan cao của dịch vị dạ dày" },
+        { "kyHieu": "B", "noiDung": "Hệ vi khuẩn cộng sinh trên da" },
+        { "kyHieu": "C", "noiDung": "Lớp keratin da và lông chuyển khí đạo" },
+        { "kyHieu": "D", "noiDung": "Acid béo trong chất tiết tuyến bã" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Lớp biểu mô liên tục, keratin trên da, chất nhầy niêm mạc, lông chuyển khí đạo và nhu động tiêu hóa thuộc hàng rào vật lý – cơ học; các phương án còn lại thuộc hàng rào hóa sinh học.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 67,
+      "nhanGoc": "Câu 67",
+      "noiDung": "Việc sử dụng kháng sinh kéo dài có thể gây chứng loạn khuẩn do phá vỡ cơ chế bảo vệ nào của hàng rào hóa sinh học?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Giảm tiết chất nhầy ở niêm mạc ruột" },
+        { "kyHieu": "B", "noiDung": "Tiêu diệt hệ vi khuẩn cộng sinh có lợi" },
+        { "kyHieu": "C", "noiDung": "Làm giảm nhu động của đường tiêu hóa" },
+        { "kyHieu": "D", "noiDung": "Ức chế tổng hợp peptide kháng khuẩn" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Dùng kháng sinh kéo dài tiêu diệt luôn hệ vi khuẩn cộng sinh có lợi trên da và niêm mạc, gây chứng loạn khuẩn tạo điều kiện cho vi khuẩn gây bệnh phát triển.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 68,
+      "nhanGoc": "Câu 68",
+      "noiDung": "Trong hệ thống bổ thể, mảnh phân cắt nào đóng vai trò chủ yếu trong hiện tượng opsonin hóa thúc đẩy thực bào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Mảnh C3a" },
+        { "kyHieu": "B", "noiDung": "Mảnh C3b" },
+        { "kyHieu": "C", "noiDung": "Mảnh C4a" },
+        { "kyHieu": "D", "noiDung": "Mảnh C5a" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Mảnh bổ thể C3b bám lên bề mặt vi khuẩn đóng vai trò opsonin hóa, giúp đại thực bào và bạch cầu trung tính nhận biết và thực bào dễ dàng hơn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 69,
+      "nhanGoc": "Câu 69",
+      "noiDung": "Cặp mảnh bổ thể nào hoạt động như phản vệ tố kích thích tế bào Mast phóng hạt?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "C3a và C5a" },
+        { "kyHieu": "B", "noiDung": "C3b và C4b" },
+        { "kyHieu": "C", "noiDung": "C2a và C2b" },
+        { "kyHieu": "D", "noiDung": "C5b và C9" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Mảnh C3a và C5a hoạt động như các phản vệ tố kích thích tế bào Mast phóng hạt gây tăng đáp ứng viêm (riêng C5a còn là yếu tố hóa hướng động mạnh thu hút bạch cầu).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 70,
+      "nhanGoc": "Câu 70",
+      "noiDung": "Mạng lưới fibrin được hình thành từ hệ thống đông máu tại ổ viêm có vai trò miễn dịch nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Ly giải trực tiếp vách tế bào vi khuẩn" },
+        { "kyHieu": "B", "noiDung": "Ngăn phát tán vi khuẩn và giữ tại ổ viêm" },
+        { "kyHieu": "C", "noiDung": "Hoạt hóa trực tiếp tế bào lymphô T độc" },
+        { "kyHieu": "D", "noiDung": "Giãn mạch và tăng tính thấm thành mạch" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Mạng lưới fibrin thoát mạch từ hệ thống đông máu giúp bắt giữ dịch viêm, ngăn phát tán vi khuẩn, giữ vi khuẩn tại nơi thực bào mạnh nhất và tạo khung lành vết thương.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 71,
+      "nhanGoc": "Câu 71",
+      "noiDung": "Sản phẩm cuối cùng của hệ thống Kinin gây giãn mạch, tăng tính thấm thành mạch, co cơ trơn và gây đau là chất nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Kallikrein" },
+        { "kyHieu": "B", "noiDung": "Bradykinin" },
+        { "kyHieu": "C", "noiDung": "Thrombin" },
+        { "kyHieu": "D", "noiDung": "Plasmin" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Sản phẩm hoạt động của hệ thống Kinin là Bradykinin, gây giãn mạch, tăng tính thấm thành mạch, co cơ trơn, hóa hướng động và gây đau (phối hợp prostaglandin).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 72,
+      "nhanGoc": "Câu 72",
+      "noiDung": "Tế bào Mast và bạch cầu ái kiềm gắn được kháng thể IgE lên bề mặt nhờ sở hữu loại thụ thể nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thụ thể FcγRI" },
+        { "kyHieu": "B", "noiDung": "Thụ thể FcεRI" },
+        { "kyHieu": "C", "noiDung": "Thụ thể CR2" },
+        { "kyHieu": "D", "noiDung": "Thụ thể TLR4" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tế bào Mast và bạch cầu ái kiềm có thụ thể FcεRI trên bề mặt nên gắn chặt được kháng thể IgE; khi dị nguyên gắn vào sẽ kích thích phóng hạt.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 73,
+      "nhanGoc": "Câu 73",
+      "noiDung": "Trong đáp ứng phóng hạt tức thì của tế bào Mast, hóa chất trung gian nào được giải phóng sẵn từ các hạt dự trữ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Histamine" },
+        { "kyHieu": "B", "noiDung": "Leukotriene C4" },
+        { "kyHieu": "C", "noiDung": "Prostaglandin E2" },
+        { "kyHieu": "D", "noiDung": "Interleukin-13" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Histamine là hóa chất trung gian có sẵn trong các hạt dự trữ của tế bào Mast, được giải phóng ngay lập tức khi phóng hạt; các chất như leukotriene, prostaglandin và cytokine được tổng hợp mới ở đáp ứng chậm.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 74,
+      "nhanGoc": "Câu 74",
+      "noiDung": "Loại bạch cầu nào giữ vai trò thực bào chủ lực trong giai đoạn sớm (6–12 giờ đầu) của phản ứng viêm cấp?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Bạch cầu ái toan" },
+        { "kyHieu": "B", "noiDung": "Bạch cầu ái kiềm" },
+        { "kyHieu": "C", "noiDung": "Bạch cầu trung tính" },
+        { "kyHieu": "D", "noiDung": "Tế bào lymphô B" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "Bạch cầu trung tính (neutrophil) có khả năng thực bào chủ yếu ở giai đoạn sớm (6–12 giờ đầu) của đáp ứng viêm cấp nhờ các hạt chứa men tiêu đạm và gốc hóa học diệt khuẩn.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 75,
+      "nhanGoc": "Câu 75",
+      "noiDung": "Bạch cầu ái toan giúp điều hòa và giảm bớt hoạt tính của các hóa chất trung gian từ tế bào Mast nhờ enzyme nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Histaminase và arylsulfatase B" },
+        { "kyHieu": "B", "noiDung": "Catalase và myeloperoxidase" },
+        { "kyHieu": "C", "noiDung": "Lipoxygenase và cyclooxygenase" },
+        { "kyHieu": "D", "noiDung": "Lysozyme và phospholipase A2" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Bạch cầu ái toan tiết histaminase và arylsulfatase B giúp phân hủy và làm giảm hoạt tính các hóa chất trung gian phóng thích từ tế bào Mast, qua đó điều hòa phản ứng viêm.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 76,
+      "nhanGoc": "Câu 76",
+      "noiDung": "Vì sao tế bào giết tự nhiên (NK) KHÔNG tấn công tiêu diệt các tế bào bình thường của cơ thể?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào bình thường tiết cytokine ức chế tế bào NK" },
+        { "kyHieu": "B", "noiDung": "Thụ thể ức chế của NK nhận diện MHC lớp I tự thân" },
+        { "kyHieu": "C", "noiDung": "Tế bào NK đã trải qua chọn lọc âm tính tại tuyến ức" },
+        { "kyHieu": "D", "noiDung": "Tế bào bình thường không biểu lộ phân tử MHC lớp II" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Tế bào bình thường biểu lộ đầy đủ phân tử MHC lớp I tự thân, gắn vào thụ thể ức chế của tế bào NK nên tế bào NK không bị hoạt hóa và không tiêu diệt tế bào bình thường.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 77,
+      "nhanGoc": "Câu 77",
+      "noiDung": "Tế bào NK được kích hoạt bởi IL-12 do đại thực bào tiết ra sẽ sản xuất cytokine nào để quay lại hoạt hóa đại thực bào diệt vi khuẩn?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Interleukin-1" },
+        { "kyHieu": "B", "noiDung": "Interleukin-4" },
+        { "kyHieu": "C", "noiDung": "Interferon-α" },
+        { "kyHieu": "D", "noiDung": "Interferon-γ" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "Đại thực bào khi thực bào vi khuẩn sẽ tiết IL-12 kích thích tế bào NK; tế bào NK đáp ứng lại bằng cách tiết IFN-γ giúp hoạt hóa ngược lại đại thực bào tăng cường diệt vi khuẩn bên trong.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 78,
+      "nhanGoc": "Câu 78",
+      "noiDung": "Cơ chế lẩn tránh miễn dịch bẩm sinh đặc trưng của vi khuẩn lao (Mycobacterium tuberculosis) là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tiết enzyme catalase phá hủy gốc oxy tự do" },
+        { "kyHieu": "B", "noiDung": "Lipid vách tế bào ức chế hợp nhất phagosome và lysosome" },
+        { "kyHieu": "C", "noiDung": "Tạo protein giúp thoát khỏi bọng thực bào vào bào tương" },
+        { "kyHieu": "D", "noiDung": "Tổng hợp lớp vỏ polysaccharide ngăn cản quá trình thực bào" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "Vi khuẩn lao có thành tế bào chứa lipid giúp ức chế sự hợp nhất giữa phagosome và lysosome, nhờ đó tồn tại được bên trong đại thực bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 79,
+      "nhanGoc": "Câu 79",
+      "noiDung": "Vi khuẩn Listeria monocytogenes né tránh sự tiêu diệt bên trong đại thực bào bằng cách thức nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thoát khỏi bọng thực bào và đi vào bào tương" },
+        { "kyHieu": "B", "noiDung": "Kháng lại sự hoạt hóa bổ thể theo đường tắt" },
+        { "kyHieu": "C", "noiDung": "Tạo lipopolysaccharide kháng peptide kháng khuẩn" },
+        { "kyHieu": "D", "noiDung": "Tiết độc tố gây chết theo chương trình ở bạch cầu" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Vi khuẩn Listeria monocytogenes tạo ra protein cho phép nó thoát khỏi bọng thực bào và đi vào bào tương tế bào chủ để lẩn tránh sự tiêu diệt.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 80,
+      "nhanGoc": "Câu 80",
+      "noiDung": "Trong mối liên hệ kích thích giữa hai hệ miễn dịch, tín hiệu thứ hai (đồng kích thích) để hoạt hóa hoàn toàn tế bào lymphô có nguồn gốc từ đâu?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Các phân tử tạo ra trong đáp ứng miễn dịch bẩm sinh" },
+        { "kyHieu": "B", "noiDung": "Sự gắn kết trực tiếp của kháng nguyên lên thụ thể BCR" },
+        { "kyHieu": "C", "noiDung": "Nồng độ kháng thể IgG lưu hành sẵn trong huyết tương" },
+        { "kyHieu": "D", "noiDung": "Quá trình tái tổ hợp gen V, D, J tại cơ quan trung ương" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "Để hoạt hóa hoàn toàn tế bào lymphô cần hai tín hiệu: tín hiệu 1 từ sự nhận diện kháng nguyên qua thụ thể và tín hiệu 2 (đồng kích thích) đến từ các phân tử tạo ra trong đáp ứng miễn dịch bẩm sinh.",
+      "canKiemTra": false
+    }
+  ]
+}

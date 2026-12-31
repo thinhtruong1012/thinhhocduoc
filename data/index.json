@@ -198,6 +198,39 @@
     "soCauCanKiemTra": 0
   },
   {
+    "id": "de20",
+    "file": "data/de20.json",
+    "nhan": "Đề 18",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Đề ôn tập trắc nghiệm Miễn dịch – Sinh lý bệnh (80 câu – ThS.BS Quách Thanh Lâm)",
+    "nguonFile": "De_on_tap_80_cau_MD_SLB.pdf",
+    "soCau": 80,
+    "soCauCoDapAn": 80,
+    "soCauCanKiemTra": 0
+  },
+  {
+    "id": "de21",
+    "file": "data/de21.json",
+    "nhan": "Đề ôn tập GK",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Đề ôn tập kiểm tra Giữa kỳ chuẩn UMP (45 câu MCQ – 10 bài giảng)",
+    "nguonFile": "De_on_tap_GK_45_cau_SLB_MD_UMP.pdf",
+    "soCau": 45,
+    "soCauCoDapAn": 45,
+    "soCauCanKiemTra": 0
+  },
+  {
+    "id": "de22",
+    "file": "data/de22.json",
+    "nhan": "Đề kiểm tra 2",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Ôn giữa kì Sinh lý bệnh – Miễn dịch (61 câu)",
+    "nguonFile": "Đề kiểm tra 2.pdf",
+    "soCau": 61,
+    "soCauCoDapAn": 61,
+    "soCauCanKiemTra": 0
+  },
+  {
     "id": "de14",
     "file": "data/de14.json",
     "nhan": "Đề 1",

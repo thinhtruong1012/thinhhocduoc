@@ -1,0 +1,641 @@
+{
+  "id": "de21",
+  "nhan": "Đề ôn tập GK",
+  "monHoc": "Sinh lý bệnh - Miễn dịch",
+  "tieuDe": "Đề ôn tập kiểm tra Giữa kỳ chuẩn UMP (45 câu MCQ – 10 bài giảng)",
+  "nguonFile": "De_on_tap_GK_45_cau_SLB_MD_UMP.pdf",
+  "soCauGoc": 45,
+  "soCauDaChuyen": 45,
+  "cauHoi": [
+    {
+      "soCau": 1,
+      "nhanGoc": "Câu 1",
+      "noiDung": "Một bệnh nhân nhiễm virus sởi có 10 ngày đầu hoàn toàn không có triệu chứng dù tác nhân đã xâm nhập, sau đó xuất hiện sốt nhẹ, mệt mỏi, ho khan trước khi nổi ban đỏ điển hình. Giai đoạn sốt nhẹ và mệt mỏi trước khi nổi ban thuộc thời kỳ nào của quá trình bệnh?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thời kỳ ủ bệnh" },
+        { "kyHieu": "B", "noiDung": "Thời kỳ tiền phát" },
+        { "kyHieu": "C", "noiDung": "Thời kỳ toàn phát" },
+        { "kyHieu": "D", "noiDung": "Thời kỳ kết thúc" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(Đại cương SLB, tr. 12) Quá trình bệnh gồm 4 thời kỳ: ủ bệnh (chưa có triệu chứng), tiền phát (triệu chứng mờ nhạt, chưa đặc hiệu như sốt nhẹ, mệt mỏi), toàn phát (triệu chứng điển hình rõ rệt) và kết thúc (lành bệnh, chuyển mạn hoặc tử vong).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 2,
+      "nhanGoc": "Câu 2",
+      "noiDung": "Hai bệnh nhân cùng bị đạn bắn với vận tốc tương đương, nhưng người trúng vào cơ đùi chỉ mất máu nhẹ còn người trúng vào thành ngực tử vong nhanh chóng. Sự khác biệt kết cục giữa hai trường hợp chủ yếu chịu chi phối bởi yếu tố nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thời gian tiếp xúc tác nhân" },
+        { "kyHieu": "B", "noiDung": "Cường độ tác động cơ học" },
+        { "kyHieu": "C", "noiDung": "Vị trí tổn thương giải phẫu" },
+        { "kyHieu": "D", "noiDung": "Bản chất hóa học ngoại lai" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(Đại cương SLB, tr. 13) Vai trò của bệnh nguyên trong bệnh sinh phụ thuộc 3 yếu tố: cường độ, thời gian tác dụng và vị trí tác dụng. Ở đây cường độ và bản chất tác nhân như nhau, yếu tố quyết định là vị trí tổn thương (cơ đùi so với lồng ngực chứa tim phổi).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 3,
+      "nhanGoc": "Câu 3",
+      "noiDung": "Tại các mô đích khác nhau trong cơ thể, những tế bào chuyên biệt có nguồn gốc từ dòng bạch cầu đơn nhân trong máu đảm nhiệm vai trò thực bào tại chỗ. Tại mô gan, quần thể tế bào này có tên gọi nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào Kupffer" },
+        { "kyHieu": "B", "noiDung": "Tế bào Microglia" },
+        { "kyHieu": "C", "noiDung": "Tế bào hủy cốt" },
+        { "kyHieu": "D", "noiDung": "Tế bào Langerhans" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(Đại cương MD, tr. 12) Bạch cầu đơn nhân khi di chuyển vào mô sẽ biệt hóa thành đại thực bào đặc hiệu theo từng cơ quan: tại gan là tế bào Kupffer, tại hệ thần kinh trung ương là Microglia, tại xương là hủy cốt bào và tại phổi là đại thực bào phế nang.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 4,
+      "nhanGoc": "Câu 4",
+      "noiDung": "Sau khi trưởng thành và rời khỏi tủy xương hoặc tuyến ức, một số tế bào lympho tự phản ứng vẫn có thể lọt ra tuần hoàn. Cơ chế kiểm soát nào xảy ra tại các mô bên ngoài nhằm ngăn chúng hoạt hóa chống lại cấu trúc của chính cơ thể?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thay đổi thụ thể bề mặt" },
+        { "kyHieu": "B", "noiDung": "Chọn lọc dương vỏ tuyến" },
+        { "kyHieu": "C", "noiDung": "Hoạt hóa bổ thể đường tắt" },
+        { "kyHieu": "D", "noiDung": "Mất khả năng đáp ứng" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(Đại cương MD, tr. 15) Dung nạp ngoại biên xảy ra ở các mô ngoại biên thông qua 3 cơ chế: mất khả năng đáp ứng (anergy), chết theo chương trình (apoptosis) và ức chế bởi lympho T điều hòa (Treg). Thay đổi thụ thể chỉ thuộc dung nạp trung ương ở lympho B.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 5,
+      "nhanGoc": "Câu 5",
+      "noiDung": "Một trẻ sơ sinh bị dị tật bẩm sinh không phát triển cơ quan lympho nằm ở trung thất trước trên, dẫn đến suy giảm nặng số lượng tế bào lympho T trưởng thành trong máu ngoại biên. Cấu trúc đặc trưng nào bình thường hiện diện tại vùng tủy của cơ quan này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Trung tâm mầm nang" },
+        { "kyHieu": "B", "noiDung": "Tiểu thể Hassall" },
+        { "kyHieu": "C", "noiDung": "Tĩnh mạch nội mô cao" },
+        { "kyHieu": "D", "noiDung": "Tế bào vi nếp gấp" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(Cơ quan tế bào MD, tr. 8–10) Cơ quan lympho trung ương ở trung thất trước trên là tuyến ức (nơi lympho T trưởng thành). Vùng tủy tuyến ức có cấu trúc đặc trưng là tiểu thể Hassall và là nơi diễn ra chọn lọc âm; trung tâm mầm & HEV thuộc hạch lympho, tế bào M thuộc mảng Peyer.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 6,
+      "nhanGoc": "Câu 6",
+      "noiDung": "Một bệnh nhân bị nhiễm trùng vết thương ở bàn chân có hạch bẹn sưng to. Khi khảo sát mô học hạch này, vùng giải phẫu nào tập trung chủ yếu tế bào lympho T và có các tĩnh mạch sau mao mạch nội mô cao tiếp nhận lympho từ máu đi vào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Vùng cận vỏ" },
+        { "kyHieu": "B", "noiDung": "Vùng vỏ ngoài" },
+        { "kyHieu": "C", "noiDung": "Vùng tủy sâu" },
+        { "kyHieu": "D", "noiDung": "Xoang dưới bao" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(Cơ quan tế bào MD, tr. 12–15) Trong hạch lympho: vùng vỏ ngoài chứa nang lympho giàu lympho B; vùng cận vỏ là vùng phụ thuộc tuyến ức giàu lympho T và có tĩnh mạch sau mao mạch nội mô cao (HEV); vùng tủy chứa nhiều tương bào và đại thực bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 7,
+      "nhanGoc": "Câu 7",
+      "noiDung": "Một bệnh nhân nam 35 tuổi phải cắt bỏ hoàn toàn một cơ quan lympho ngoại biên sau chấn thương bụng kín gây vỡ nội tạng, sau đó tăng rõ rệt nguy cơ nhiễm khuẩn huyết với các vi khuẩn có vỏ như phế cầu. Cơ quan vừa bị cắt bỏ có vai trò chính nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Bắt giữ kháng nguyên qua niêm mạc ruột" },
+        { "kyHieu": "B", "noiDung": "Lọc dịch bạch huyết từ mô kẽ ngoại biên" },
+        { "kyHieu": "C", "noiDung": "Lọc máu và đáp ứng kháng nguyên tuần hoàn" },
+        { "kyHieu": "D", "noiDung": "Chọn lọc và trưởng thành tế bào lympho T" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(Cơ quan tế bào MD, tr. 16–18) Cơ quan lympho ngoại biên dễ vỡ khi chấn thương bụng kín là lách. Lách không có mạch bạch huyết đến mà lọc trực tiếp máu (tủy đỏ tiêu hủy hồng cầu già, tủy trắng đáp ứng với kháng nguyên xâm nhập theo đường máu).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 8,
+      "nhanGoc": "Câu 8",
+      "noiDung": "Tại mảng Peyer thuộc niêm mạc hồi tràng, các vi sinh vật từ lòng ruột cần được vận chuyển nguyên vẹn qua hàng rào biểu mô tới vùng giàu tế bào trình diện phía dưới. Loại tế bào biểu mô biệt hóa nào thực hiện trực tiếp nhiệm vụ này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào hình đài" },
+        { "kyHieu": "B", "noiDung": "Tế bào Paneth" },
+        { "kyHieu": "C", "noiDung": "Tế bào Kupffer" },
+        { "kyHieu": "D", "noiDung": "Tế bào vi nếp M" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(Cơ quan tế bào MD, tr. 19–20) Tại GALT (mảng Peyer), tế bào M (microfold cell – tế bào vi nếp) có bề mặt lõm không vi nhung mao điển hình, chuyên thu nhận và vận chuyển kháng nguyên từ lòng ruột qua lớp biểu mô vào vùng giàu tế bào tua và lympho bên dưới.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 9,
+      "nhanGoc": "Câu 9",
+      "noiDung": "Một tế bào bị nhiễm nấm Candida có lớp polysaccharide dày trên vách. Thụ thể nhận diện mẫu nào nằm trên màng bào tương của đại thực bào gắn trực tiếp thành phần đường này trong quá trình thực bào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "C-type lectin receptor" },
+        { "kyHieu": "B", "noiDung": "NOD-like receptor" },
+        { "kyHieu": "C", "noiDung": "RIG-like receptor" },
+        { "kyHieu": "D", "noiDung": "Cytosolic DNA sensor" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(Miễn dịch bẩm sinh, tr. 9 & 11) C-type lectin receptors (CLRs) nằm trên màng bào tương, chuyên nhận diện cấu trúc polysaccharide của nấm và vi khuẩn để khởi phát thực bào. NLRs, RLRs và CDSs đều là các thụ thể nằm trong bào tương.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 10,
+      "nhanGoc": "Câu 10",
+      "noiDung": "Khi virus xâm nhập vào hốc nội bào và giải phóng vật liệu di truyền tại màng endosome, thụ thể nhận diện mẫu tại đây kích hoạt yếu tố chuyển mã IRFs. Sản phẩm sinh học chủ yếu nào được tổng hợp theo nhánh tín hiệu này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Histamine và heparin" },
+        { "kyHieu": "B", "noiDung": "Interferon loại I" },
+        { "kyHieu": "C", "noiDung": "Lysozyme và defensin" },
+        { "kyHieu": "D", "noiDung": "Bradykinin và fibrin" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(Miễn dịch bẩm sinh, tr. 9–10) TLR nằm trên màng endosome nhận diện nucleic acid của vi sinh vật, truyền tín hiệu qua vùng TIR hoạt hóa yếu tố chuyển mã IRFs để tổng hợp Interferon loại I (IFN-α, IFN-β) tạo trạng thái kháng virus.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 11,
+      "nhanGoc": "Câu 11",
+      "noiDung": "Trong diễn biến của phản ứng viêm cấp tại mô mềm, mảnh cắt nào của hệ thống bổ thể vừa đóng vai trò phản vệ tố kích thích tế bào mast phóng hạt vừa có hoạt tính hóa hướng động mạnh thu hút bạch cầu tới ổ viêm?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Mảnh bổ thể C3b" },
+        { "kyHieu": "B", "noiDung": "Mảnh bổ thể C4b" },
+        { "kyHieu": "C", "noiDung": "Mảnh bổ thể C5a" },
+        { "kyHieu": "D", "noiDung": "Phức hợp MAC" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(Miễn dịch bẩm sinh, tr. 18–19) C5a vừa là phản vệ tố (cùng với C3a) làm tế bào mast phóng hạt gây dãn mạch và tăng tính thấm, vừa là yếu tố hóa hướng động rất mạnh thu hút bạch cầu trung tính và đơn nhân tới ổ viêm. C3b gây opsonin hóa; MAC gây ly giải tế bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 12,
+      "nhanGoc": "Câu 12",
+      "noiDung": "Trong cơ chế hợp tác hai chiều giữa đại thực bào và tế bào giết tự nhiên (NK) chống lại vi khuẩn nội bào, sau khi thực bào vi sinh vật, đại thực bào tiết cytokine nào kích thích tế bào NK sản xuất IFN-γ?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Interleukin-4" },
+        { "kyHieu": "B", "noiDung": "Interleukin-5" },
+        { "kyHieu": "C", "noiDung": "Interleukin-10" },
+        { "kyHieu": "D", "noiDung": "Interleukin-12" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(Miễn dịch bẩm sinh, tr. 30) Vòng lặp hợp tác ĐTB – NK: ĐTB khi thực bào vi sinh vật sẽ tiết IL-12 kích thích tế bào NK sản xuất IFN-γ; ngược lại IFN-γ hoạt hóa mạnh ĐTB để tiêu diệt các vi khuẩn sống bên trong bọng thực bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 13,
+      "nhanGoc": "Câu 13",
+      "noiDung": "Một bệnh nhân nhập viện vì viêm màng não mủ do Listeria monocytogenes. Cơ chế lẩn tránh miễn dịch bẩm sinh đặc trưng nào cho phép chủng vi khuẩn này tránh bị tiêu diệt sau khi đã bị đại thực bào nuốt vào bên trong?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tiết protein phá vỡ màng hốc nội bào" },
+        { "kyHieu": "B", "noiDung": "Tiết enzyme phân hủy gốc oxy diệt khuẩn" },
+        { "kyHieu": "C", "noiDung": "Tạo lớp vỏ đường dày ngăn cản bắt giữ" },
+        { "kyHieu": "D", "noiDung": "Tạo lipopolysaccharide kháng peptide diệt khuẩn" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(Miễn dịch bẩm sinh, tr. 33) Listeria monocytogenes tạo protein (listeriolysin O) giúp thoát khỏi bọng thực bào ra bào tương. Catalase là cơ chế của Staphylococci; vỏ polysaccharide là Pneumococci; LPS kháng peptide kháng khuẩn là Pseudomonas.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 14,
+      "nhanGoc": "Câu 14",
+      "noiDung": "Trong thí nghiệm nuôi cấy in vitro, tế bào lympho T ngây thơ nhận được tín hiệu gắn giữa thụ thể TCR với phức hợp MHC–peptide nhưng tế bào trình diện không biểu hiện phân tử B7. Kết quả nào sẽ xảy ra với dòng tế bào T này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Nhân dòng nhanh thành tế bào thừa hành" },
+        { "kyHieu": "B", "noiDung": "Rơi vào trạng thái không đáp ứng" },
+        { "kyHieu": "C", "noiDung": "Chuyển lớp tạo kháng thể ái lực cao" },
+        { "kyHieu": "D", "noiDung": "Biệt hóa ngay thành tế bào T gây độc" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(MD qua trung gian TB, tr. 13–14) Hoạt hóa lympho T ngây thơ cần đồng thời 2 tín hiệu: tín hiệu 1 (MHC–peptide với TCR) và tín hiệu 2 (B7 trên APC gắn CD28 trên T). Khi thiếu tín hiệu đồng kích thích B7, lympho T rơi vào trạng thái không đáp ứng (dung nạp/anergy).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 15,
+      "nhanGoc": "Câu 15",
+      "noiDung": "Sau khi được hoạt hóa đầy đủ, tế bào lympho T tiết cytokine tự kích thích và tăng cường nhân dòng mạnh mẽ. Sự biểu hiện thêm tiểu đơn vị thụ thể nào làm tăng vọt ái lực gắn của cytokine tăng sinh này lên khoảng 100 lần?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Phân tử CD40L" },
+        { "kyHieu": "B", "noiDung": "Chuỗi CD3 zeta" },
+        { "kyHieu": "C", "noiDung": "Thụ thể FcγRII" },
+        { "kyHieu": "D", "noiDung": "Chuỗi IL-2Rα" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(MD qua trung gian TB, tr. 15–16) Tế bào T nghỉ chỉ có phức hợp IL-2Rβγc ái lực trung bình (Kd ~ 10^-9 M). Khi hoạt hóa, T tiết IL-2 và biểu hiện thêm chuỗi IL-2Rα tạo phức hợp 3 chuỗi IL-2Rαβγc ái lực cao (Kd ~ 10^-11 M), thúc đẩy tăng sinh dòng mạnh mẽ.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 16,
+      "nhanGoc": "Câu 16",
+      "noiDung": "Khi tương tác với tế bào trình diện kháng nguyên chưa biểu hiện mạnh các phân tử đồng kích thích, tế bào lympho T đã nhận diện kháng nguyên sẽ bộc lộ cặp phân tử tương tác nào nhằm kích hoạt ngược lại tế bào trình diện tăng bộc lộ B7?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Fas gắn với thụ thể FasL" },
+        { "kyHieu": "B", "noiDung": "LFA-1 gắn với phân tử ICAM-1" },
+        { "kyHieu": "C", "noiDung": "CD40L gắn với phân tử CD40" },
+        { "kyHieu": "D", "noiDung": "CTLA-4 gắn với phân tử B7-2" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(MD qua trung gian TB, tr. 17) Tế bào T hoạt hóa biểu hiện CD40L (CD154) gắn vào CD40 trên bề mặt APC, kích thích APC tăng biểu hiện phân tử đồng kích thích B7 và tiết cytokine, từ đó khuếch đại ngược lại sự hoạt hóa và tăng sinh của chính tế bào T.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 17,
+      "nhanGoc": "Câu 17",
+      "noiDung": "Một bệnh nhân nhiễm giun móc mạn tính có xét nghiệm máu ghi nhận tăng rõ rệt bạch cầu ái toan và nồng độ IgE huyết thanh. Dưới sự định hướng của IL-4, nhóm tế bào hỗ trợ nào giữ vai trò chủ đạo trong đáp ứng này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Dòng lympho Th1" },
+        { "kyHieu": "B", "noiDung": "Dòng lympho Th17" },
+        { "kyHieu": "C", "noiDung": "Dòng lympho Treg" },
+        { "kyHieu": "D", "noiDung": "Dòng lympho Th2" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(MD qua trung gian TB, tr. 22–23) Tế bào Th2 biệt hóa dưới tác dụng của IL-4; chúng tiết IL-4 và IL-13 kích thích lympho B chuyển lớp tạo IgE, đồng thời tiết IL-5 huy động và hoạt hóa bạch cầu ái toan tiêu diệt ký sinh trùng giun sán.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 18,
+      "nhanGoc": "Câu 18",
+      "noiDung": "Một trẻ nhỏ có đột biến gen làm mất hoàn toàn tiểu quần thể tế bào Th17 nên thường xuyên bị nhiễm nấm Candida da–niêm mạc và áp-xe da do tụ cầu tái phát. Cytokine đặc trưng nào bị suy giảm làm kém huy động bạch cầu trung tính ở bệnh nhi này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Interferon-γ" },
+        { "kyHieu": "B", "noiDung": "Interleukin-5" },
+        { "kyHieu": "C", "noiDung": "Interleukin-17" },
+        { "kyHieu": "D", "noiDung": "Interleukin-10" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(MD qua trung gian TB, tr. 24–25) Tiểu quần thể Th17 tiết đặc trưng IL-17 và IL-22, giữ vai trò huy động bạch cầu trung tính và kích thích biểu mô tiết peptide kháng khuẩn để loại trừ vi khuẩn ngoại bào và nấm. IFN-γ thuộc Th1; IL-5 thuộc Th2; IL-10 thuộc nhóm điều hòa/ức chế.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 19,
+      "nhanGoc": "Câu 19",
+      "noiDung": "Khi tiêu diệt một tế bào gan bị nhiễm virus viêm gan B, tế bào lympho T gây độc CD8+ phóng thích hai loại protein từ các hạt bào tương vào khe tiếp hợp miễn dịch. Cặp phân tử nào phối hợp tạo lỗ thủng màng và hoạt hóa caspase gây chết theo chương trình?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Histamine và tryptase" },
+        { "kyHieu": "B", "noiDung": "Perforin và granzyme" },
+        { "kyHieu": "C", "noiDung": "Lysozyme và defensin" },
+        { "kyHieu": "D", "noiDung": "Cathepsin và ubiquitin" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(MD qua trung gian TB, tr. 26–28) Tế bào T gây độc CD8+ (CTL) phóng thích hạt chứa perforin (tạo kênh/lỗ trên màng tế bào đích) và granzyme (đi qua lỗ vào bào tương hoạt hóa chuỗi caspase gây apoptosis), bên cạnh con đường FasL–Fas.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 20,
+      "nhanGoc": "Câu 20",
+      "noiDung": "Một tế bào bị nhiễm virus tổng hợp các protein lạ ngay trong bào tương. Sau khi được gắn đuôi ubiquitin, các protein nội sinh này sẽ bị phân cắt thành các đoạn peptide ngắn bởi cấu trúc nào trước khi đi vào lưới nội chất?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Bọng phagolysosome" },
+        { "kyHieu": "B", "noiDung": "Phức hợp proteasome" },
+        { "kyHieu": "C", "noiDung": "Bơm vận chuyển TAP" },
+        { "kyHieu": "D", "noiDung": "Phân tử HLA-DM" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(Trình diện kháng nguyên, tr. 35–38) Trong con đường xử lý kháng nguyên nội sinh (MHC lớp I), protein bào tương gắn ubiquitin bị cắt bởi phức hợp proteasome thành các peptide ngắn, sau đó mới được bơm TAP vận chuyển vào lưới nội chất (ER).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 21,
+      "nhanGoc": "Câu 21",
+      "noiDung": "Một bệnh nhi có đột biến làm mất chức năng phức hợp vận chuyển TAP1/TAP2 trên màng lưới nội chất, khiến peptide từ bào tương không thể nạp vào rãnh MHC tương ứng. Dòng tế bào miễn dịch nào sẽ bị ảnh hưởng nặng nhất về phát triển và hoạt hóa?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Lympho T CD8+" },
+        { "kyHieu": "B", "noiDung": "Lympho T CD4+" },
+        { "kyHieu": "C", "noiDung": "Lympho B vùng rìa" },
+        { "kyHieu": "D", "noiDung": "Tế bào NK tuần hoàn" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(Trình diện kháng nguyên, tr. 36–38) Bơm TAP vận chuyển peptide từ bào tương vào lưới nội chất để gắn lên MHC lớp I. Khi thiếu TAP, biểu lộ MHC lớp I trên bề mặt tế bào giảm nặng, kéo theo suy giảm nghiêm trọng sự phát triển và hoạt hóa của lympho T CD8+.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 22,
+      "nhanGoc": "Câu 22",
+      "noiDung": "Trong con đường xử lý kháng nguyên ngoại sinh, sau khi chuỗi bất biến (Ii) bị cắt bớt trong endosome chỉ còn lại mảnh CLIP nằm án ngữ trong rãnh gắn peptide của MHC lớp II, phân tử nào đảm nhiệm việc tháo bỏ mảnh này cho peptide kháng nguyên gắn vào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Chuỗi β2-microglobulin" },
+        { "kyHieu": "B", "noiDung": "Protein đệm Calnexin" },
+        { "kyHieu": "C", "noiDung": "Phức hợp đệm Tapasin" },
+        { "kyHieu": "D", "noiDung": "Phân tử trao đổi HLA-DM" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(Trình diện kháng nguyên, tr. 39–43) Trong endosome/MIIC, phân tử HLA-DM xúc tác việc giải phóng mảnh CLIP khỏi rãnh MHC lớp II để các peptide có nguồn gốc ngoại sinh (10–30 acid amin) gắn ổn định vào rãnh trước khi đưa ra bề mặt tế bào.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 23,
+      "nhanGoc": "Câu 23",
+      "noiDung": "Khi một chủng virus chỉ gây nhiễm tế bào biểu mô mà không trực tiếp xâm nhập tế bào tua, cơ thể vẫn hoạt hóa được tế bào T CD8+ ngây thơ đặc hiệu virus. Hiện tượng tế bào tua bắt giữ mảnh tế bào nhiễm từ bên ngoài rồi đưa lên MHC lớp I được gọi là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Thay đổi thụ thể" },
+        { "kyHieu": "B", "noiDung": "Chọn lọc dương tính" },
+        { "kyHieu": "C", "noiDung": "Trình diện chéo" },
+        { "kyHieu": "D", "noiDung": "Chuyển lớp kháng thể" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(Trình diện kháng nguyên, tr. 44–46) Trình diện chéo (cross-presentation) là khả năng đặc biệt của tế bào tua: bắt giữ kháng nguyên ngoại sinh (từ tế bào nhiễm virus hoặc tế bào khối u) rồi chuyển vào con đường MHC lớp I để hoạt hóa lympho T CD8+.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 24,
+      "nhanGoc": "Câu 24",
+      "noiDung": "Khi xử lý phân tử kháng thể IgG bằng một men phân giải đạm cắt ngay phía trên cầu nối disulfide vùng bản lề, sản phẩm thu được gồm hai mảnh rời nhau còn khả năng gắn kháng nguyên đơn giá và một mảnh kết tinh không gắn kháng nguyên. Chất xúc tác nào đã được sử dụng?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Papain" },
+        { "kyHieu": "B", "noiDung": "Pepsin" },
+        { "kyHieu": "C", "noiDung": "Trypsin" },
+        { "kyHieu": "D", "noiDung": "Lysozyme" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(2025-MDDT (Miễn dịch dịch thể), tr. 9–11) Papain cắt phía trên cầu nối disulfide vùng bản lề tạo 2 mảnh Fab (đơn giá) và 1 mảnh Fc nguyên vẹn. Ngược lại, pepsin cắt phía dưới cầu nối disulfide tạo 1 mảnh F(ab')2 (nhị giá) và nhiều mảnh Fc nhỏ bị tiêu hủy.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 25,
+      "nhanGoc": "Câu 25",
+      "noiDung": "Một trẻ sơ sinh đủ tháng mới chào đời vẫn có khả năng đề kháng tốt với nhiều bệnh nhiễm trùng mà người mẹ đã từng tiêm phòng trước khi mang thai nhờ nguồn kháng thể truyền qua nhau thai. Lớp kháng thể nào đảm nhiệm cơ chế bảo vệ thụ động này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Kháng thể IgM" },
+        { "kyHieu": "B", "noiDung": "Kháng thể IgA" },
+        { "kyHieu": "C", "noiDung": "Kháng thể IgE" },
+        { "kyHieu": "D", "noiDung": "Kháng thể IgG" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(2025-MDDT (Miễn dịch dịch thể), tr. 15–17) IgG là lớp kháng thể duy nhất vận chuyển chủ động qua hàng rào nhau thai (nhờ thụ thể FcRn), chiếm tỷ lệ cao nhất trong huyết thanh (~75–80%) và có thời gian bán hủy dài nhất (~21–23 ngày).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 26,
+      "nhanGoc": "Câu 26",
+      "noiDung": "Một bệnh nhân nhập viện trong giai đoạn rất sớm của nhiễm khuẩn nguyên phát. Khi định lượng các lớp immunoglobulin huyết thanh, cấu trúc kháng thể dạng ngũ phân (pentamer) có khả năng hoạt hóa bổ thể mạnh nhất nào sẽ tăng đầu tiên?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Kháng thể IgD" },
+        { "kyHieu": "B", "noiDung": "Kháng thể IgM" },
+        { "kyHieu": "C", "noiDung": "Kháng thể IgG" },
+        { "kyHieu": "D", "noiDung": "Kháng thể IgA" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(2025-MDDT (Miễn dịch dịch thể), tr. 18) IgM xuất hiện đầu tiên trong đáp ứng miễn dịch nguyên phát. Trong huyết thanh, IgM tồn tại dạng pentamer (5 đơn vị nối qua chuỗi J) có 10 vị trí gắn kháng nguyên nên hoạt hóa bổ thể theo con đường cổ điển mạnh nhất.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 27,
+      "nhanGoc": "Câu 27",
+      "noiDung": "Tại bề mặt niêm mạc đường tiêu hóa và hô hấp, phân tử kháng thể tiết dạng nhị phân (dimer) vẫn duy trì được hoạt tính trung hòa vi khuẩn mà không bị các men tiêu hóa phân hủy nhanh chóng. Thành phần cấu trúc nào bao bọc bên ngoài phân tử này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Chuỗi β2-microglobulin" },
+        { "kyHieu": "B", "noiDung": "Mảnh tiết biểu mô" },
+        { "kyHieu": "C", "noiDung": "Vùng bản lề kéo dài" },
+        { "kyHieu": "D", "noiDung": "Chuỗi nhẹ kappa" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(2025-MDDT (Miễn dịch dịch thể), tr. 19) IgA tiết (sIgA) có cấu trúc dimer gắn với chuỗi J và được bao bọc thêm mảnh tiết (secretory component – SC) do tế bào biểu mô cung cấp trong quá trình vận chuyển qua niêm mạc, bảo vệ phân tử khỏi men tiêu đạm.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 28,
+      "nhanGoc": "Câu 28",
+      "noiDung": "Vaccine phế cầu thế hệ cũ chỉ chứa thành phần polysaccharide tinh khiết từ vỏ vi khuẩn mà không gắn protein tải. So với vaccine cộng hợp protein, đáp ứng kháng thể do chế phẩm đường đơn thuần này tạo ra có đặc điểm nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Chuyển lớp mạnh sang IgG ái lực cao" },
+        { "kyHieu": "B", "noiDung": "Tạo quần thể lympho B trí nhớ bền vững" },
+        { "kyHieu": "C", "noiDung": "Chủ yếu tạo IgM và ít chuyển lớp" },
+        { "kyHieu": "D", "noiDung": "Phụ thuộc hoàn toàn tế bào T hỗ trợ" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(2025-MDDT (Miễn dịch dịch thể), tr. 33–35) Polysaccharide là kháng nguyên không phụ thuộc tuyến ức (T-independent): kích thích trực tiếp lympho B mà không cần tế bào T hỗ trợ → đáp ứng chủ yếu tạo IgM, ít hoặc không chuyển lớp, ít thuần thục ái lực và ít tạo trí nhớ miễn dịch.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 29,
+      "nhanGoc": "Câu 29",
+      "noiDung": "Khi kháng thể IgG gắn đặc hiệu lên bề mặt tế bào nhiễm virus, phần đuôi Fc của chúng có thể liên kết với thụ thể FcγR trên tế bào giết tự nhiên (NK) để kích hoạt tiêu diệt tế bào đích. Cơ chế thực hiện chức năng này được gọi là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Độc tế bào phụ thuộc kháng thể" },
+        { "kyHieu": "B", "noiDung": "Trung hòa ngoại độc tố vi khuẩn" },
+        { "kyHieu": "C", "noiDung": "Phóng hạt tức thì của tế bào mast" },
+        { "kyHieu": "D", "noiDung": "Hoạt hóa bổ thể theo con đường tắt" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(2025-MDDT (Miễn dịch dịch thể), tr. 14) Độc tế bào qua trung gian tế bào phụ thuộc kháng thể (ADCC): tế bào NK dùng thụ thể FcγR nhận diện vùng Fc của IgG đang phủ trên tế bào đích (nhiễm virus hoặc ung thư) rồi phóng thích hạt gây ly giải tế bào đích.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 30,
+      "nhanGoc": "Câu 30",
+      "noiDung": "Một bệnh nhân nữ 24 tuổi xuất hiện nổi mề đay toàn thân, khò khè và tụt huyết áp chỉ 10 phút sau khi ăn tôm biển dù trước đây đã từng ăn nhiều lần. Phản ứng bệnh lý cấp tính này được khởi phát qua cơ chế bắt cầu dị nguyên trên phức hợp nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Kháng thể IgG gắn đại thực bào" },
+        { "kyHieu": "B", "noiDung": "Kháng thể IgM hoạt hóa bổ thể" },
+        { "kyHieu": "C", "noiDung": "Kháng thể IgA trên niêm mạc ruột" },
+        { "kyHieu": "D", "noiDung": "Kháng thể IgE gắn tế bào mast" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(Phản ứng quá mẫn, tr. 8–18) Bệnh cảnh điển hình của sốc phản vệ – quá mẫn type I (tức thì): dị nguyên bắt cầu hai phân tử IgE đặc hiệu đã gắn sẵn trên thụ thể FcεRI của tế bào mast và bạch cầu ái kiềm, gây phóng hạt tức thì (histamine, tryptase…).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 31,
+      "nhanGoc": "Câu 31",
+      "noiDung": "Một bệnh nhân nữ 32 tuổi đến khám vì sụt cân, hồi hộp, bướu giáp lan tỏa và lồi mắt; xét nghiệm máu dương tính với tự kháng thể gắn vào thụ thể TSH làm kích thích tuyến giáp tăng tiết hormone kéo dài mà không hủy hoại tế bào nang giáp. Đây là ví dụ của loại quá mẫn nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Quá mẫn type I" },
+        { "kyHieu": "B", "noiDung": "Quá mẫn type II" },
+        { "kyHieu": "C", "noiDung": "Quá mẫn type III" },
+        { "kyHieu": "D", "noiDung": "Quá mẫn type IV" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(Phản ứng quá mẫn, tr. 19–25) Bệnh Graves (cường giáp tự miễn) và nhược cơ (Myasthenia gravis) thuộc nhóm quá mẫn type II theo cơ chế rối loạn chức năng tế bào qua trung gian tự kháng thể gắn thụ thể bề mặt (kích thích thụ thể TSH hoặc chẹn thụ thể acetylcholine).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 32,
+      "nhanGoc": "Câu 32",
+      "noiDung": "Hai tuần sau khi điều trị bằng huyết thanh kháng độc tố có nguồn gốc từ ngựa, một bệnh nhân xuất hiện sốt, nổi ban da, đau đa khớp và tiểu đạm kèm giảm nồng độ bổ thể máu. Tổn thương mô trong hội chứng này xảy ra trực tiếp qua cơ chế nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Lắng đọng phức hợp miễn dịch lưu hành" },
+        { "kyHieu": "B", "noiDung": "Kháng thể IgE gây co thắt cơ trơn phế quản" },
+        { "kyHieu": "C", "noiDung": "Tế bào T CD8+ ly giải trực tiếp nội mô mạch" },
+        { "kyHieu": "D", "noiDung": "Tự kháng thể chẹn dẫn truyền thần kinh cơ" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(Phản ứng quá mẫn, tr. 26–33) Bệnh huyết thanh là hình mẫu kinh điển của quá mẫn type III: phức hợp kháng nguyên hòa tan – kháng thể (IgG/IgM) lưu hành lắng đọng ở thành mạch nhỏ, cầu thận, màng hoạt dịch khớp → hoạt hóa bổ thể (gây giảm bổ thể máu) và huy động bạch cầu trung tính gây viêm.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 33,
+      "nhanGoc": "Câu 33",
+      "noiDung": "Một nhân viên y tế được tiêm trong da dung dịch tinh chất vi khuẩn lao (thử nghiệm Mantoux) để tầm soát phơi nhiễm; sau 48 đến 72 giờ tại vị trí tiêm xuất hiện nốt sẩn đỏ cứng đường kính 14 mm. Thành phần miễn dịch nào đóng vai trò trung tâm gây tổn thương này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tế bào mast và kháng thể IgE" },
+        { "kyHieu": "B", "noiDung": "Phức hợp kháng nguyên – IgG hòa tan" },
+        { "kyHieu": "C", "noiDung": "Tế bào lympho T và đại thực bào" },
+        { "kyHieu": "D", "noiDung": "Bạch cầu ái kiềm và bổ thể C5a" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(Phản ứng quá mẫn, tr. 34–42) Phản ứng Mantoux (tuberculin) là ví dụ kinh điển của quá mẫn muộn type IV (xuất hiện sau 48–72 giờ), hoàn toàn không do kháng thể mà qua trung gian tế bào lympho T (chủ yếu Th1) tiết IFN-γ hoạt hóa đại thực bào tại chỗ gây phản ứng sẩn cứng.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 34,
+      "nhanGoc": "Câu 34",
+      "noiDung": "Một bệnh nhân nữ 29 tuổi chẩn đoán lupus ban đỏ hệ thống nhập viện vì phù toàn thân, tiểu máu vi thể và sinh thiết thận ghi nhận lắng đọng dạng hạt của IgG và C3 tại màng đáy cầu thận. Bệnh cảnh tổn thương thận này thuộc phân loại quá mẫn nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Quá mẫn type I" },
+        { "kyHieu": "B", "noiDung": "Quá mẫn type II" },
+        { "kyHieu": "C", "noiDung": "Quá mẫn type III" },
+        { "kyHieu": "D", "noiDung": "Quá mẫn type IV" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(Phản ứng quá mẫn, tr. 26–33) Viêm cầu thận trong lupus ban đỏ hệ thống (SLE) do lắng đọng phức hợp miễn dịch (DNA – anti-DNA) cùng bổ thể C3 dạng hạt tại cầu thận → điển hình của quá mẫn type III (phân biệt với Goodpasture lắng đọng dạng dải thẳng thuộc type II).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 35,
+      "nhanGoc": "Câu 35",
+      "noiDung": "Một bệnh nhân nam 45 tuổi nhập cấp cứu vì nôn ói liên tục suốt 3 ngày do hẹp môn vị, làm mất lượng lớn dịch vị giàu acid hydrochloric. Khí máu động mạch của bệnh nhân nhiều khả năng ghi nhận dạng rối loạn nguyên phát nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Toan chuyển hóa" },
+        { "kyHieu": "B", "noiDung": "Kiềm chuyển hóa" },
+        { "kyHieu": "C", "noiDung": "Toan hô hấp" },
+        { "kyHieu": "D", "noiDung": "Kiềm hô hấp" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(RLCB Acid-Baz, tr. 18–26) Nôn ói kéo dài do hẹp môn vị gây mất lượng lớn HCl (mất ion H⁺ và Cl⁻), làm tăng nồng độ HCO3⁻ và tăng pH máu → kiềm chuyển hóa nguyên phát (cơ thể bù trừ bằng giảm thông khí làm tăng nhẹ PaCO2).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 36,
+      "nhanGoc": "Câu 36",
+      "noiDung": "Một bệnh nhân bệnh phổi tắc nghẽn mạn tính (COPD) vào đợt cấp có tình trạng ứ đọng CO2 kéo dài trong máu động mạch với pH giảm và PaCO2 tăng cao. Cơ quan nào giữ vai trò bù trừ chủ yếu bằng cách tăng tái hấp thu HCO3⁻ và tăng bài tiết H⁺?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Cơ quan phổi" },
+        { "kyHieu": "B", "noiDung": "Cơ quan gan" },
+        { "kyHieu": "C", "noiDung": "Cơ quan lách" },
+        { "kyHieu": "D", "noiDung": "Cơ quan thận" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(RLCB Acid-Baz, tr. 9–12 & 27–30) Ứ đọng CO2 gây toan hô hấp nguyên phát. Khi phổi suy giảm khả năng thải CO2, cơ chế bù trừ chủ lực thuộc về thận (tác dụng chậm sau nhiều giờ đến ngày nhưng bền vững) bằng cách tăng tái hấp thu HCO3⁻ và tăng thải H⁺ qua nước tiểu.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 37,
+      "nhanGoc": "Câu 37",
+      "noiDung": "Một bệnh nhân cao tuổi nằm liệt giường bị sốt cao kéo dài nhiều ngày nhưng không được cho uống nước đầy đủ, dẫn đến mất nước nhiều hơn mất điện giải và nồng độ Na⁺ huyết tương tăng cao. Sự di chuyển dịch giữa các khoang sẽ gây hậu quả nào sau đây?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Dịch từ nội bào ra ngoại bào gây teo tế bào" },
+        { "kyHieu": "B", "noiDung": "Dịch từ ngoại bào vào nội bào gây phù tế bào" },
+        { "kyHieu": "C", "noiDung": "Dịch ứ đọng hoàn toàn trong lòng mạch máu" },
+        { "kyHieu": "D", "noiDung": "Thể tích dịch nội bào duy trì không thay đổi" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(RLCH MUỐI NƯỚC 2026, tr. 10 & 20–22) Mất nước ưu trương làm tăng áp lực thẩm thấu dịch ngoại bào (tăng Na⁺ máu) → nước bị kéo từ khu vực nội bào ra ngoại bào để cân bằng thẩm thấu, gây mất nước nội bào (teo tế bào) và kích thích cảm giác khát rất mạnh.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 38,
+      "nhanGoc": "Câu 38",
+      "noiDung": "Một bệnh nhân tiêu chảy cấp mất nhiều cả nước lẫn muối nhưng tự bù tại nhà bằng cách chỉ uống lượng lớn nước lọc đun sôi để nguội, dẫn đến hạ Na⁺ máu rõ rệt. Biến chứng nguy hiểm nào dễ xảy ra nhất với tình trạng mất cân bằng thẩm thấu này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Teo tế bào thần kinh trung ương" },
+        { "kyHieu": "B", "noiDung": "Phù tế bào và phù mô não nặng" },
+        { "kyHieu": "C", "noiDung": "Tăng huyết áp kịch phát kéo dài" },
+        { "kyHieu": "D", "noiDung": "Cô đặc dịch nội bào ngoại biên" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(RLCH MUỐI NƯỚC 2026, tr. 22–24) Bù nước tự do không kèm điện giải sau mất dịch gây mất nước nhược trương (giảm Na⁺ máu và giảm áp lực thẩm thấu ngoại bào) → nước đi từ ngoại bào vào nội bào gây phù tế bào, đặc biệt nguy hiểm là phù não.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 39,
+      "nhanGoc": "Câu 39",
+      "noiDung": "Một bệnh nhi 8 tuổi nhập viện vì phù trắng mềm ấn lõm toàn thân kèm tiểu nhiều bọt; xét nghiệm ghi nhận đạm niệu rất cao và albumin máu giảm nặng (18 g/L). Theo cân bằng Starling, cơ chế chính gây phù ở bệnh nhi này là gì?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tăng áp lực thủy tĩnh mao mạch" },
+        { "kyHieu": "B", "noiDung": "Tắc nghẽn hệ thống mạch bạch huyết" },
+        { "kyHieu": "C", "noiDung": "Giảm áp lực keo huyết tương" },
+        { "kyHieu": "D", "noiDung": "Tăng tính thấm thành mao mạch" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(RLCH MUỐI NƯỚC 2026, tr. 28–33) Trong hội chứng thận hư, mất lượng lớn albumin qua nước tiểu làm giảm nặng áp lực keo huyết tương → nước thoát từ lòng mạch ra mô kẽ gây phù toàn thân mềm ấn lõm (phân biệt với suy tim do tăng áp lực thủy tĩnh, giun chỉ do tắc bạch huyết).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 40,
+      "nhanGoc": "Câu 40",
+      "noiDung": "Một bệnh nhân nữ 52 tuổi bị phù cứng, ấn không lõm và căng tức kéo dài ở cánh tay phải sau phẫu thuật cắt tuyến vú kèm nạo vét hạch nách điều trị ung thư. Cơ chế bệnh sinh chủ yếu nào gây ra kiểu phù đặc trưng này?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Giảm tổng hợp albumin tại nhu mô gan" },
+        { "kyHieu": "B", "noiDung": "Tăng tiết aldosterone tại vỏ thượng thận" },
+        { "kyHieu": "C", "noiDung": "Tăng tính thấm thành mao mạch ngoại biên" },
+        { "kyHieu": "D", "noiDung": "Tắc nghẽn dòng dẫn lưu mạch bạch huyết" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(RLCH MUỐI NƯỚC 2026, tr. 34–36) Nạo hạch nách làm gián đoạn đường dẫn lưu bạch huyết chi trên, gây ứ đọng dịch kẽ giàu protein và tăng sinh xơ → biểu hiện lâm sàng là phù cứng, ấn không lõm (tương tự cơ chế phù voi do giun chỉ).",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 41,
+      "nhanGoc": "Câu 41",
+      "noiDung": "Một bệnh nhân đái tháo đường tiêm quá liều insulin trước bữa ăn, 30 phút sau đột ngột vã mồ hôi lạnh, run tay, tim đập nhanh rồi nhanh chóng lú lẫn và co giật. Triệu chứng thần kinh xuất hiện sớm gắn liền với đặc điểm chuyển hóa nào của tế bào não?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tiêu thụ chủ yếu glucose và không dự trữ glycogen" },
+        { "kyHieu": "B", "noiDung": "Phụ thuộc hoàn toàn insulin để hấp thu glucose" },
+        { "kyHieu": "C", "noiDung": "Chỉ sử dụng acid béo tự do làm nguồn năng lượng" },
+        { "kyHieu": "D", "noiDung": "Tăng tổng hợp thể ceton làm ức chế dẫn truyền" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(RLCH glucid-lipid-protid, tr. 5–9) Tế bào thần kinh trung ương sử dụng gần như duy nhất nguồn năng lượng là glucose (vận chuyển không cần insulin) và không có dự trữ glycogen nên rất nhạy cảm với hạ đường huyết, nhanh chóng gây rối loạn ý thức và co giật.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 42,
+      "nhanGoc": "Câu 42",
+      "noiDung": "Một bệnh nhân nam 15 tuổi nhập cấp cứu vì thở nhanh sâu, hơi thở có mùi trái cây chín, khát nhiều và tiểu nhiều; đường huyết đạt 460 mg/dL kèm toan chuyển hóa nặng. Hiện tượng tăng tạo thể ceton ở bệnh nhân này bắt nguồn trực tiếp từ quá trình nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Tăng tổng hợp glycogen tại cơ vân" },
+        { "kyHieu": "B", "noiDung": "Tăng mạnh thoái hóa lipid mô mỡ" },
+        { "kyHieu": "C", "noiDung": "Giảm hấp thu acid béo tại ruột non" },
+        { "kyHieu": "D", "noiDung": "Ức chế quá trình tân tạo đường gan" }
+      ],
+      "dapAnDung": "B",
+      "giaiThich": "(RLCH glucid-lipid-protid, tr. 12–17) Trong đái tháo đường type 1, thiếu insulin tuyệt đối làm mất khả năng ức chế men lipase mô mỡ → tăng ly giải triglycerid giải phóng ồ ạt acid béo tự do về gan, tạo lượng lớn acetyl-CoA vượt khả năng chu trình Krebs nên chuyển thành thể ceton gây toan ceton.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 43,
+      "nhanGoc": "Câu 43",
+      "noiDung": "Trong quá trình hình thành mảng xơ vữa động mạch ở bệnh nhân rối loạn mỡ máu, loại tiểu phân vận chuyển mỡ nào đưa cholesterol từ gan ra thành mạch, sau khi bị oxy hóa sẽ bị đại thực bào thu nhận để hình thành tế bào bọt?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Hạt Chylomicron" },
+        { "kyHieu": "B", "noiDung": "Lipoprotein VLDL" },
+        { "kyHieu": "C", "noiDung": "Lipoprotein LDL" },
+        { "kyHieu": "D", "noiDung": "Lipoprotein HDL" }
+      ],
+      "dapAnDung": "C",
+      "giaiThich": "(RLCH glucid-lipid-protid, tr. 20–26) LDL vận chuyển cholesterol từ gan đến các mô ngoại biên; khi dư thừa và thấm vào lớp nội mạc bị tổn thương, LDL bị oxy hóa (oxidized LDL) và bị đại thực bào (scavenger cells) nuốt tạo thành tế bào bọt, khởi phát mảng xơ vữa. HDL vận chuyển ngược cholesterol về gan.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 44,
+      "nhanGoc": "Câu 44",
+      "noiDung": "Khi tư vấn xét nghiệm bilan mỡ máu cho một bệnh nhân trung niên có nguy cơ tim mạch, thành phần nào càng cao càng mang ý nghĩa bảo vệ nhờ khả năng thu gom cholesterol dư thừa từ các mô ngoại biên đưa về gan đào thải?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Lipoprotein tỷ trọng rất thấp" },
+        { "kyHieu": "B", "noiDung": "Lipoprotein tỷ trọng thấp" },
+        { "kyHieu": "C", "noiDung": "Hạt dưỡng chấp ngoại sinh" },
+        { "kyHieu": "D", "noiDung": "Lipoprotein tỷ trọng cao" }
+      ],
+      "dapAnDung": "D",
+      "giaiThich": "(RLCH glucid-lipid-protid, tr. 20 & 26) HDL (lipoprotein tỷ trọng cao – High Density Lipoprotein) thực hiện vận chuyển ngược cholesterol từ mô ngoại biên và thành mạch trở về gan để chuyển hóa và đào thải qua mật, có tác dụng chống xơ vữa động mạch.",
+      "canKiemTra": false
+    },
+    {
+      "soCau": 45,
+      "nhanGoc": "Câu 45",
+      "noiDung": "Một bệnh nhân nam 56 tuổi bị xơ gan mất bù lâu năm có kết quả xét nghiệm protein toàn phần máu giảm rõ rệt cùng triệu chứng phù chân và báng bụng. Kết quả điện di huyết thanh của bệnh nhân này thường ghi nhận biến đổi đặc trưng nào?",
+      "luaChon": [
+        { "kyHieu": "A", "noiDung": "Giảm albumin và tăng γ-globulin" },
+        { "kyHieu": "B", "noiDung": "Tăng albumin và giảm γ-globulin" },
+        { "kyHieu": "C", "noiDung": "Giảm α1-globulin và tăng albumin" },
+        { "kyHieu": "D", "noiDung": "Tăng đồng đều albumin và β-globulin" }
+      ],
+      "dapAnDung": "A",
+      "giaiThich": "(RLCH glucid-lipid-protid, tr. 29–35) Trong xơ gan, tế bào gan suy giảm chức năng tổng hợp albumin (giảm mạnh albumin huyết tương gây giảm áp lực keo), đồng thời tăng phản ứng hệ võng nội mô/viêm mạn làm tăng đa dòng γ-globulin → tỷ lệ A/G giảm và đảo ngược (< 1).",
+      "canKiemTra": false
+    }
+  ]
+}
