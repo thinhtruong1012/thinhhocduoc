@@ -242,6 +242,28 @@
     "soCauCanKiemTra": 23
   },
   {
+    "id": "de24",
+    "file": "data/de24.json",
+    "nhan": "Đề kiểm tra 4",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Đề 4 đã sửa – Ôn giữa kì Sinh lý bệnh – Miễn dịch (61 câu)",
+    "nguonFile": "Đề 4 - đã sửa.pdf",
+    "soCau": 61,
+    "soCauCoDapAn": 60,
+    "soCauCanKiemTra": 16
+  },
+  {
+    "id": "de25",
+    "file": "data/de25.json",
+    "nhan": "Đề kiểm tra 5",
+    "monHoc": "Sinh lý bệnh - Miễn dịch",
+    "tieuDe": "Đề ôn SLBMD chốt đáp án – Ôn giữa kì (64 câu)",
+    "nguonFile": "Đề ôn SLBMD - chốt đáp án - 21pages.pdf",
+    "soCau": 64,
+    "soCauCoDapAn": 64,
+    "soCauCanKiemTra": 13
+  },
+  {
     "id": "de14",
     "file": "data/de14.json",
     "nhan": "Đề 1",
