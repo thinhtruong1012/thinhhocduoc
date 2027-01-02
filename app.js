@@ -131,6 +131,8 @@ const state = {
   folders: [], // [{ id, subject_id, name, icon, color, sort_order }]
   examFolders: {}, // examId -> folderId
   examTags: {}, // examId -> string[]
+  examAttemptOffsets: {}, // examId -> integer offset added to auto full-attempt count
+  editingAttemptExamId: null,
   currentSubjectId: null, // active subject when inside #view-subject
   currentFolderId: null, // null = All, "__unfiled__" = unfiled, or folderId
   currentTagFilter: null, // active #tag filter inside #view-subject
@@ -493,6 +495,10 @@ function examTagsKey() {
   return `${storageScopePrefix()}exam_tags_v1`;
 }
 
+function attemptOffsetsKey() {
+  return `${storageScopePrefix()}attempt_offsets_v1`;
+}
+
 function getActiveExamKey() {
   return `${storageScopePrefix()}${ACTIVE_SESSION_KEY}`;
 }
@@ -656,9 +662,11 @@ function loadGuestSubjects() {
   state.folders = readJSON(foldersKey(), []);
   state.examFolders = readJSON(examFoldersKey(), {});
   state.examTags = readJSON(examTagsKey(), {});
+  state.examAttemptOffsets = readJSON(attemptOffsetsKey(), {});
   if (!Array.isArray(state.folders)) state.folders = [];
   if (!state.examFolders || typeof state.examFolders !== "object") state.examFolders = {};
   if (!state.examTags || typeof state.examTags !== "object") state.examTags = {};
+  if (!state.examAttemptOffsets || typeof state.examAttemptOffsets !== "object") state.examAttemptOffsets = {};
   const saved = readJSON(subjectsKey(), null);
   if (Array.isArray(saved) && saved.length) {
     state.subjects = saved;
@@ -685,6 +693,7 @@ function persistSubjectsCache() {
   writeJSON(foldersKey(), state.folders);
   writeJSON(examFoldersKey(), state.examFolders);
   writeJSON(examTagsKey(), state.examTags);
+  writeJSON(attemptOffsetsKey(), state.examAttemptOffsets);
 }
 
 function generateUniqueSlug(name, excludeId = null) {
@@ -711,7 +720,7 @@ async function loadUserCloudData(userId, opts = {}) {
         .maybeSingle(),
       sb
         .from("user_exam_assignments")
-        .select("exam_id, subject_id, folder_id, tags")
+        .select("exam_id, subject_id, folder_id, tags, attempt_offset")
         .eq("user_id", userId),
       sb
         .from("user_folders")
@@ -754,12 +763,17 @@ async function loadUserCloudData(userId, opts = {}) {
     state.examAssignments = {};
     state.examFolders = {};
     state.examTags = {};
+    state.examAttemptOffsets = {};
     (assignRes.data || []).forEach((r) => {
       if (r.subject_id) state.examAssignments[r.exam_id] = r.subject_id;
       if (r.folder_id) state.examFolders[r.exam_id] = r.folder_id;
       if (Array.isArray(r.tags) && r.tags.length) {
         const clean = sanitizeTagList(r.tags);
         if (clean.length) state.examTags[r.exam_id] = clean;
+      }
+      const off = Math.trunc(Number(r.attempt_offset || 0));
+      if (Number.isFinite(off) && off !== 0) {
+        state.examAttemptOffsets[r.exam_id] = Math.max(-999, Math.min(999, off));
       }
     });
 
@@ -1116,9 +1130,110 @@ function isHistoryEntryFullAttempt(h, totalExamQuestions = null) {
   );
 }
 
-function countFullAttempts(examId, hist = null, totalExamQuestions = null) {
+function getAutoFullAttempts(examId, hist = null, totalExamQuestions = null) {
   const list = hist || getHistory();
   return list.filter((h) => h.examId === examId && isHistoryEntryFullAttempt(h, totalExamQuestions)).length;
+}
+
+function getExamAttemptOffset(examId) {
+  const raw = state.examAttemptOffsets ? state.examAttemptOffsets[examId] : 0;
+  const n = Math.trunc(Number(raw || 0));
+  return Number.isFinite(n) ? n : 0;
+}
+
+function countFullAttempts(examId, hist = null, totalExamQuestions = null) {
+  return Math.max(0, getAutoFullAttempts(examId, hist, totalExamQuestions) + getExamAttemptOffset(examId));
+}
+
+function updateAttemptModalHint() {
+  const examId = state.editingAttemptExamId;
+  if (!examId) return;
+  const m = state.manifest.find((x) => x.id === examId);
+  const autoCount = getAutoFullAttempts(examId, null, m?.soCau || null);
+  const desired = Math.max(0, Math.min(999, Math.trunc(Number($("attempt-count-input").value || 0)) || 0));
+  const offset = desired - autoCount;
+  const hint = $("attempt-modal-hint");
+  if (!hint) return;
+  if (offset === 0) {
+    hint.textContent = `Đang khớp với hệ thống tự đếm (${autoCount} lần).`;
+  } else {
+    const sign = offset > 0 ? `+${offset}` : String(offset);
+    hint.textContent = `Hệ thống tự đếm: ${autoCount} lần • Đang chỉnh ${sign} (lần tới làm trọn bộ sẽ tự tăng lên ${desired + 1} lần).`;
+  }
+}
+
+function openAttemptModal(examId) {
+  const m = state.manifest.find((x) => x.id === examId);
+  if (!m) return;
+  state.editingAttemptExamId = examId;
+  const autoCount = getAutoFullAttempts(examId, null, m.soCau);
+  const curCount = countFullAttempts(examId, null, m.soCau);
+  $("attempt-modal-title").textContent = `🔢 Chỉnh số lần làm — ${m.nhan}`;
+  $("attempt-modal-sub").innerHTML =
+    `<strong>${escapeHtml(m.tieuDe)}</strong><br/>` +
+    `Hệ thống tự đếm: <strong>${autoCount} lần</strong> • Đang hiển thị: <strong>${curCount} lần</strong>`;
+  $("attempt-count-input").value = String(curCount);
+  updateAttemptModalHint();
+  setBackdropVisible("attempt-modal-backdrop", true);
+}
+
+function closeAttemptModal() {
+  setBackdropVisible("attempt-modal-backdrop", false);
+  state.editingAttemptExamId = null;
+}
+
+async function saveAttemptModal(e) {
+  e.preventDefault();
+  const examId = state.editingAttemptExamId;
+  if (!examId) return;
+  const m = state.manifest.find((x) => x.id === examId);
+  const autoCount = getAutoFullAttempts(examId, null, m?.soCau || null);
+  const desired = Math.max(0, Math.min(999, Math.trunc(Number($("attempt-count-input").value || 0)) || 0));
+  const offset = Math.max(-999, Math.min(999, desired - autoCount));
+  const subjId = getExamSubjectId(examId);
+  const folderId = getExamFolderId(examId, subjId);
+  const tags = getExamTags(examId);
+
+  const btn = $("btn-save-attempt-modal");
+  btn.disabled = true;
+  try {
+    if (state.user && sb) {
+      setSyncStatus("syncing");
+      const { error } = await sb.from("user_exam_assignments").upsert(
+        {
+          user_id: state.user.id,
+          exam_id: examId,
+          subject_id: subjId,
+          folder_id: folderId || null,
+          tags,
+          attempt_offset: offset,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: "user_id,exam_id" },
+      );
+      if (error) throw error;
+      setSyncStatus("synced");
+    }
+
+    if (offset !== 0) state.examAttemptOffsets[examId] = offset;
+    else delete state.examAttemptOffsets[examId];
+    persistSubjectsCache();
+    closeAttemptModal();
+
+    if ($("view-result").classList.contains("active") && state.lastResult?.exam?.id === examId) {
+      renderResult(state.lastResult);
+    } else if ($("view-subject").classList.contains("active")) {
+      renderSubjectView();
+    } else {
+      renderHome();
+    }
+    showToast(`Đã cập nhật số lần làm: ${desired} lần`);
+  } catch {
+    showToast("Không lưu được số lần làm. Vui lòng thử lại.");
+    setSyncStatus("offline");
+  } finally {
+    btn.disabled = false;
+  }
 }
 
 function examNoteKey(examId) {
@@ -1335,6 +1450,7 @@ async function enterGuestMode() {
   state.folders = [];
   state.examFolders = {};
   state.examTags = {};
+  state.examAttemptOffsets = {};
   state.cloudProgressMap = {};
   state.cloudHistory = [];
   state.pendingUpserts = {};
@@ -1491,6 +1607,7 @@ async function handleAccountAction() {
     state.folders = [];
     state.examFolders = {};
     state.examTags = {};
+    state.examAttemptOffsets = {};
     state.currentSubjectId = null;
     state.currentFolderId = null;
     state.currentTagFilter = null;
@@ -1609,6 +1726,9 @@ function renderExamCardHtml(m, hist, showSubjectTag = false, showFolderBadge = f
       <div class="exam-card-footer">
         <span class="exam-subj-tag">${escapeHtml(subjLabel || (subj ? subj.name : m.monHoc))}</span>
         <div class="exam-footer-actions">
+          <button class="mini-action-btn btn-exam-attempts" type="button" data-attempts-exam-id="${escapeHtml(m.id)}">
+            🔢 Lần làm
+          </button>
           <button class="mini-action-btn btn-exam-tags" type="button" data-tags-exam-id="${escapeHtml(m.id)}">
             # Tag
           </button>
@@ -1632,6 +1752,12 @@ function bindExamCardEvents(container, returnView) {
     btn.addEventListener("click", () => {
       state.quizReturnView = returnView;
       startExam(btn.dataset.examId);
+    });
+  });
+  container.querySelectorAll(".btn-exam-attempts").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openAttemptModal(btn.dataset.attemptsExamId);
     });
   });
   container.querySelectorAll(".btn-exam-tags").forEach((btn) => {
@@ -1684,7 +1810,7 @@ function renderHome() {
         const exams = getExamsForSubject(s.id);
         const totalQs = exams.reduce((sum, m) => sum + (m.soCau || 0), 0);
         const doneCount = exams.filter((m) =>
-          hist.some((h) => h.examId === m.id && !h.isRetryWrong),
+          hist.some((h) => h.examId === m.id && !h.isRetryWrong) || countFullAttempts(m.id, hist, m.soCau) > 0,
         ).length;
         const pct = exams.length ? Math.round((doneCount / exams.length) * 100) : 0;
         const inProgCount = exams.filter((m) => {
@@ -1904,6 +2030,8 @@ function renderSubjectView() {
     if (att.length) {
       doneCount += 1;
       bestScores.push(Math.max(...att.map((a) => Number(a.score) || 0)));
+    } else if (countFullAttempts(m.id, hist, m.soCau) > 0) {
+      doneCount += 1;
     }
   });
   const avg = bestScores.length
@@ -5333,18 +5461,19 @@ function renderResult() {
   const attemptPill = $("result-attempt-pill");
   if (attemptPill) {
     const fullCount = countFullAttempts(exam.id, null, exam.cauHoi.length);
+    const editBtnHtml = `<button id="btn-result-edit-attempts" class="attempt-edit-inline-btn" type="button">✏️ Chỉnh số lần</button>`;
     if (entry.isFullAttempt) {
       attemptPill.className = "result-attempt-pill attempt-full";
       const fullSub = entry.completedViaSlices
         ? "Bạn đã làm đủ trọn bộ qua các phần chia nhỏ — lần làm này đã được tính (+1)!"
         : "Lần làm này đã được tính (+1) vì bạn đã làm đủ toàn bộ câu hỏi.";
       attemptPill.innerHTML =
-        `<span>🏆 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>` +
+        `<span class="attempt-pill-top"><span>🏆 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>${editBtnHtml}</span>` +
         `<span class="attempt-sub">${fullSub}</span>`;
     } else if (entry.rangeCoveredCount > 0 && entry.mode === "practice" && practiceRange) {
       attemptPill.className = "result-attempt-pill attempt-partial";
       attemptPill.innerHTML =
-        `<span>🔁 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>` +
+        `<span class="attempt-pill-top"><span>🔁 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>${editBtnHtml}</span>` +
         `<span class="attempt-sub">Đã tích lũy ${entry.rangeCoveredCount}/${exam.cauHoi.length} câu qua Chia phần — làm đủ phần còn lại sẽ tự tính +1 lần trọn bộ.</span>`;
     } else {
       const reason =
@@ -5353,8 +5482,12 @@ function renderResult() {
           : `còn bỏ trống ${entry.skip} câu`;
       attemptPill.className = "result-attempt-pill attempt-partial";
       attemptPill.innerHTML =
-        `<span>🔁 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>` +
+        `<span class="attempt-pill-top"><span>🔁 Đã hoàn thành trọn bộ đề này: <strong>${fullCount} lần</strong></span>${editBtnHtml}</span>` +
         `<span class="attempt-sub">Lần này chưa tính vì ${reason}.</span>`;
+    }
+    const editBtn = $("btn-result-edit-attempts");
+    if (editBtn) {
+      editBtn.addEventListener("click", () => openAttemptModal(exam.id));
     }
   }
 
@@ -5774,6 +5907,44 @@ function bindEvents() {
     btn.addEventListener("click", () => selectAccentColor(btn.dataset.accent));
   });
 
+  // Editable Attempt Counter Modal
+  $("btn-close-attempt-modal").addEventListener("click", closeAttemptModal);
+  $("btn-cancel-attempt-modal").addEventListener("click", closeAttemptModal);
+  $("attempt-modal-backdrop").addEventListener("click", (e) => {
+    if (e.target === $("attempt-modal-backdrop")) closeAttemptModal();
+  });
+  $("form-exam-attempts").addEventListener("submit", saveAttemptModal);
+  $("btn-attempt-dec").addEventListener("click", () => {
+    const cur = Math.max(0, Math.min(999, Math.trunc(Number($("attempt-count-input").value || 0)) || 0));
+    $("attempt-count-input").value = String(Math.max(0, cur - 1));
+    updateAttemptModalHint();
+  });
+  $("btn-attempt-inc").addEventListener("click", () => {
+    const cur = Math.max(0, Math.min(999, Math.trunc(Number($("attempt-count-input").value || 0)) || 0));
+    $("attempt-count-input").value = String(Math.min(999, cur + 1));
+    updateAttemptModalHint();
+  });
+  $("attempt-count-input").addEventListener("input", updateAttemptModalHint);
+  document.querySelectorAll(".js-attempt-preset").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (btn.dataset.set !== undefined) {
+        $("attempt-count-input").value = String(Math.max(0, Math.min(999, Number(btn.dataset.set) || 0)));
+      } else if (btn.dataset.delta !== undefined) {
+        const cur = Math.max(0, Math.min(999, Math.trunc(Number($("attempt-count-input").value || 0)) || 0));
+        $("attempt-count-input").value = String(Math.max(0, Math.min(999, cur + (Number(btn.dataset.delta) || 0))));
+      }
+      updateAttemptModalHint();
+    });
+  });
+  $("btn-attempt-reset-auto").addEventListener("click", () => {
+    const examId = state.editingAttemptExamId;
+    if (!examId) return;
+    const m = state.manifest.find((x) => x.id === examId);
+    const autoCount = getAutoFullAttempts(examId, null, m?.soCau || null);
+    $("attempt-count-input").value = String(autoCount);
+    updateAttemptModalHint();
+  });
+
   // AI Tutor (Inline Quiz)
   $("ai-auto-toggle").addEventListener("change", (e) => {
     const on = Boolean(e.target.checked);
@@ -6095,6 +6266,7 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (!$("attempt-modal-backdrop").classList.contains("hidden")) return closeAttemptModal();
       if (!$("accent-modal-backdrop").classList.contains("hidden")) return closeAccentModal();
       if (!$("exam-tags-backdrop").classList.contains("hidden")) return closeExamTagsModal();
       if (!$("folder-modal-backdrop").classList.contains("hidden")) return closeFolderModal();
@@ -6113,6 +6285,7 @@ function bindEvents() {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const tag = e.target && e.target.tagName;
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable)) return;
+    if (!$("attempt-modal-backdrop").classList.contains("hidden")) return;
     if (!$("accent-modal-backdrop").classList.contains("hidden")) return;
     if (!$("exam-tags-backdrop").classList.contains("hidden")) return;
     if (!$("folder-modal-backdrop").classList.contains("hidden")) return;

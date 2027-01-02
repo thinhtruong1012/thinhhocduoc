@@ -12,7 +12,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=20261228b" />
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=20261228b" />
   <link rel="manifest" href="./site.webmanifest?v=20261228b" />
-  <link rel="stylesheet" href="./style.css?v=20261228i" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css?v=20270102a" />
   <script>
     (function () {
       try {
@@ -1105,6 +1108,53 @@
       </div>
     </div>
 
+    <!-- ========== MODAL CHỈNH SỐ LẦN LÀM ========== -->
+    <div id="attempt-modal-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
+      <div class="sheet-panel modal-panel" role="dialog" aria-modal="true" aria-label="Chỉnh số lần làm bài">
+        <div class="sheet-handle"></div>
+        <div class="sheet-header">
+          <h3 id="attempt-modal-title">🔢 Chỉnh số lần làm</h3>
+          <button id="btn-close-attempt-modal" class="icon-btn" type="button">Đóng</button>
+        </div>
+
+        <div id="attempt-modal-sub" class="exam-setup-summary"></div>
+
+        <form id="form-exam-attempts" class="modal-form" novalidate>
+          <div class="field-group">
+            <label for="attempt-count-input">Số lần làm hiển thị theo ý bạn</label>
+            <div class="attempt-stepper">
+              <button id="btn-attempt-dec" class="attempt-step-btn" type="button" aria-label="Giảm 1 lần">−</button>
+              <input
+                id="attempt-count-input"
+                class="attempt-step-input"
+                type="number"
+                min="0"
+                max="999"
+                step="1"
+                inputmode="numeric"
+                value="0"
+              />
+              <button id="btn-attempt-inc" class="attempt-step-btn" type="button" aria-label="Tăng 1 lần">+</button>
+            </div>
+          </div>
+
+          <div class="attempt-quick-row">
+            <button class="ai-chip js-attempt-preset" type="button" data-set="0">0 lần</button>
+            <button class="ai-chip js-attempt-preset" type="button" data-delta="1">+1 lần</button>
+            <button class="ai-chip js-attempt-preset" type="button" data-delta="2">+2 lần</button>
+            <button id="btn-attempt-reset-auto" class="ai-chip" type="button">↩️ Khớp tự động</button>
+          </div>
+
+          <p id="attempt-modal-hint" class="modal-hint" style="margin:0;"></p>
+
+          <div class="modal-actions">
+            <button id="btn-cancel-attempt-modal" class="btn btn-secondary" type="button">Huỷ</button>
+            <button id="btn-save-attempt-modal" class="btn btn-primary" type="submit">Lưu số lần làm</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
     <!-- ========== MODAL ĐỔI MÀU GIAO DIỆN ========== -->
     <div id="accent-modal-backdrop" class="sheet-backdrop hidden" aria-hidden="true">
       <div class="sheet-panel modal-panel accent-modal-panel" role="dialog" aria-modal="true" aria-label="Đổi màu giao diện">
@@ -1159,6 +1209,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
   <script src="./supabase-config.js"></script>
-  <script src="./app.js?v=20261228i"></script>
+  <script src="./app.js?v=20270102a"></script>
 </body>
 </html>
